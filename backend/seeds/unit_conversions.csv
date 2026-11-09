@@ -1,0 +1,44 @@
+biomarker_code,measured_as,from_unit,multiplier,offset,source
+ALT,standard,U/L,1,0,canonical unit
+ALT,standard,IU/L,1,0,IU/L and U/L are the same unit for enzyme activity
+AST,standard,U/L,1,0,canonical unit
+AST,standard,IU/L,1,0,IU/L and U/L are the same unit for enzyme activity
+ALP,standard,U/L,1,0,canonical unit
+ALP,standard,IU/L,1,0,IU/L and U/L are the same unit for enzyme activity
+TBIL,standard,µmol/L,1,0,canonical unit
+TBIL,standard,mg/dL,17.1,0,10 / 584.66 g/mol (molar mass of bilirubin) x 1000; confirmed in expert response (D-029); Tietz page still to cite
+ALB,standard,g/L,1,0,canonical unit
+ALB,standard,g/dL,10,0,1 dL = 0.1 L
+ALB,standard,gm/dL,10,0,"g/dL written with ""gm"" for grams, as some labs print it (D-130)"
+UREA,standard,mmol/L,1,0,canonical unit
+UREA,standard,mg/dL,0.1665,0,10 / 60.06 g/mol (molar mass of urea); D-011
+UREA,urea_nitrogen,mg/dL,0.357,0,10 / 28.01 g/mol (two nitrogen atoms per urea molecule); D-011
+CREA,standard,µmol/L,1,0,canonical unit
+CREA,standard,mg/dL,88.4,0,10 / 113.12 g/mol (molar mass of creatinine) x 1000; confirmed in expert response (D-029); Tietz page still to cite
+EGFR,standard,mL/min/1.73m2,1,0,canonical unit
+EGFR,standard,mL/min/1.73m²,1,0,same unit written with a superscript 2
+EGFR,standard,mL/min/1.73m^2,1,0,"same unit written with a caret, as some report software prints it (D-130)"
+NA,standard,mmol/L,1,0,canonical unit
+NA,standard,mEq/L,1,0,monovalent ion: 1 mEq = 1 mmol
+K,standard,mmol/L,1,0,canonical unit
+K,standard,mEq/L,1,0,monovalent ion: 1 mEq = 1 mmol
+CL,standard,mmol/L,1,0,canonical unit
+CL,standard,mEq/L,1,0,monovalent ion: 1 mEq = 1 mmol
+HCO3,standard,mmol/L,1,0,canonical unit
+HCO3,standard,mEq/L,1,0,monovalent ion: 1 mEq = 1 mmol
+CHOL,standard,mmol/L,1,0,canonical unit
+CHOL,standard,mg/dL,0.02586,0,10 / 386.65 g/mol (molar mass of cholesterol); confirmed in expert response (D-029); Tietz page still to cite
+LDL,standard,mmol/L,1,0,canonical unit
+LDL,standard,mg/dL,0.02586,0,cholesterol content; 10 / 386.65 g/mol; confirmed in expert response (D-029); Tietz page still to cite
+HDL,standard,mmol/L,1,0,canonical unit
+HDL,standard,mg/dL,0.02586,0,cholesterol content; 10 / 386.65 g/mol; confirmed in expert response (D-029); Tietz page still to cite
+TG,standard,mmol/L,1,0,canonical unit
+TG,standard,mg/dL,0.01129,0,10 / 885.45 g/mol (triolein convention); confirmed in expert response (D-029); Tietz page still to cite
+GLU_F,standard,mmol/L,1,0,canonical unit
+GLU_F,standard,mg/dL,0.0555,0,10 / 180.16 g/mol (molar mass of glucose)
+GLU_R,standard,mmol/L,1,0,canonical unit
+GLU_R,standard,mg/dL,0.0555,0,10 / 180.16 g/mol (molar mass of glucose)
+HBA1C,standard,mmol/mol,1,0,canonical unit (IFCC)
+HBA1C,standard,%,10.929,-23.497,IFCC = 10.929 x (NGSP% - 2.15) (IFCC-NGSP master equation); confirmed in expert response (D-029); Tietz page still to cite
+HBA1C,ifcc,mmol/mol,1,0,name says IFCC: mmol/mol only (Gemini review 5; D-031)
+HBA1C,ngsp,%,10.929,-23.497,name says NGSP: % only; IFCC = 10.929 x (NGSP% - 2.15) (D-031)

@@ -1,0 +1,26 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 3631            POS       : A-2
+PAT ID    : SLIP-0001       SEX       : F
+AGE       : 84              DATE      : 21/01/2026
+TIME      : 08:45
+------------------------------------------
+ITEM                        RESULT  UNIT      FLAG  REF.R
+------------------------------------------
+Sodium (Na+)                142     mEq/L
+Potassium (K+)              3.9     mmol/L
+Chloride                    99      mmol/L    L
+HCO3-                       29      mmol/L    H
+SGPT                        200000  U/L       L
+Aspartate aminotransferase  39      IU/L
+Alkaline phosphatase        570000  U/L
+BIL-T                       11      µmol/L    H
+Albumin                     39      g/L
+Fasting glucose             4.6     mmol/L
+Glycated haemoglobin        49      mmol/mol
+2HPP                        6.8     mmol/L
+Coronary risk ratio         4.9     Ratio
+==========================================
+      * END OF ANALYSER PRINT-OUT *

@@ -1,0 +1,21 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9151            POS       : A-10
+PAT ID    : SLIP-0003       SEX       : M
+AGE       : 70              DATE      : 31/02/2024
+TIME      : 10:45
+------------------------------------------
+ITEM                       RESULT       UNIT           FLAG  REF.R
+------------------------------------------
+BUN (Blood Urea Nitrogen)  16           mg/dL
+Serum creatinine           750000       µmol/L         H
+eGFR (CKD-EPI)             96           mL/min/1.73m2
+Alanine transaminase       see comment  IU/L
+SGOT                       23           U/L
+Alk Phos                   89           IU/L           L
+TBIL                       0.5          mg/dL
+ALB                        40           g/L            H
+==========================================
+      * END OF ANALYSER PRINT-OUT *

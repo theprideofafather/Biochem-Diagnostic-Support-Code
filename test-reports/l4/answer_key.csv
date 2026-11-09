@@ -1,0 +1,104 @@
+file,test,unit,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+report_0001.txt,TC,mmol/L,accepted,SLIP-0001,F,,83,2024-10-16 09:45,CHOL,=,4.8,
+report_0001.txt,LDL,mmol/L,needs_review,SLIP-0001,F,,83,2024-10-16 09:45,,,,fault: non_numeric
+report_0001.txt,HDL-Chol,mmol/L,needs_review,SLIP-0001,F,,83,2024-10-16 09:45,,,,fault: decimal_slip
+report_0001.txt,TG,mg/dL,accepted,SLIP-0001,F,,83,2024-10-16 09:45,TG,=,1.74,converted from mg/dL
+report_0001.txt,Fasting blood glucose,mg/dL,accepted,SLIP-0001,F,,83,2024-10-16 09:45,GLU_F,=,5.2,converted from mg/dL
+report_0002.txt,Urea,mmol/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,UREA,=,4.2,
+report_0002.txt,CREAT,µmol/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,CREA,=,96,
+report_0002.txt,eGFR,mL/min/1.73m2,accepted,SLIP-0001,F,,83,2025-02-08 10:45,EGFR,>,90,censored value
+report_0002.txt,Serum sodium,mmol/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,NA,=,140,
+report_0002.txt,Potassium (K+),mEq/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,K,=,4.0,converted from mEq/L
+report_0002.txt,Cl-,mEq/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,CL,=,100,converted from mEq/L
+report_0002.txt,HCO3-,mEq/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,HCO3,=,29,converted from mEq/L
+report_0002.txt,Serum cholesterol,mmol/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,CHOL,=,4.9,
+report_0002.txt,LDL,mmol/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,LDL,=,2.6,
+report_0002.txt,HDL,,needs_review,SLIP-0001,F,,83,2025-02-08 10:45,,,,fault: missing_unit
+report_0002.txt,Triglyceride,mg/dL,accepted,SLIP-0001,F,,83,2025-02-08 10:45,TG,=,2.00,converted from mg/dL
+report_0002.txt,Alanine transaminase,IU/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,ALT,=,22,converted from IU/L
+report_0002.txt,SGOT (AST),U/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,AST,<,5,censored value
+report_0002.txt,Alk. Phosphatase,IU/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,ALP,=,60,converted from IU/L
+report_0002.txt,T.Bil,µmol/L,accepted,SLIP-0001,F,,83,2025-02-08 10:45,TBIL,=,9,
+report_0002.txt,Albumin,g/dL,accepted,SLIP-0001,F,,83,2025-02-08 10:45,ALB,=,38,converted from g/dL
+report_0002.txt,Uric acid,µmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0002.txt,Anion gap,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0003.txt,Fasting Blood Sugar (FS),mmol/L,needs_review,SLIP-0001,F,,84,2025-07-11 09:45,,,,fault: no_hospital_number
+report_0003.txt,HbA1c,mmol/mol,needs_review,SLIP-0001,F,,84,2025-07-11 09:45,,,,fault: no_hospital_number
+report_0003.txt,HbA1c (NGSP),%,needs_review,SLIP-0001,F,,84,2025-07-11 09:45,,,,fault: no_hospital_number
+report_0004.txt,Sodium (Na+),mEq/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,NA,=,142,converted from mEq/L
+report_0004.txt,Potassium (K+),mmol/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,K,=,3.9,
+report_0004.txt,Chloride,mmol/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,CL,=,99,
+report_0004.txt,HCO3-,mmol/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,HCO3,=,29,
+report_0004.txt,SGPT,U/L,needs_review,SLIP-0001,F,,84,2026-01-21 08:45,,,,fault: decimal_slip
+report_0004.txt,Aspartate aminotransferase,IU/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,AST,=,39,converted from IU/L
+report_0004.txt,Alkaline phosphatase,U/L,needs_review,SLIP-0001,F,,84,2026-01-21 08:45,,,,fault: decimal_slip
+report_0004.txt,BIL-T,µmol/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,TBIL,=,11,
+report_0004.txt,Albumin,g/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,ALB,=,39,
+report_0004.txt,Fasting glucose,mmol/L,accepted,SLIP-0001,F,,84,2026-01-21 08:45,GLU_F,=,4.6,
+report_0004.txt,Glycated haemoglobin,mmol/mol,accepted,SLIP-0001,F,,84,2026-01-21 08:45,HBA1C,=,49,
+report_0004.txt,2HPP,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0004.txt,Coronary risk ratio,Ratio,out_of_scope,,,,,,,,,out-of-scope test
+report_0005.txt,Total Cholesterol (TC),mmol/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,LDL,mg/dL,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,HDL-C,mmol/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,TG,mmol/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,Casual blood glucose,mmol/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,Urea nitrogen,,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,Serum creatinine,mg/dL,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,eGFR,mL/min/1.73m²,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,Alanine aminotransferase,U/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,Aspartate aminotransferase,IU/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,Alk Phos,U/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,BIL-T,µmol/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0005.txt,ALB,g/L,needs_review,SLIP-0001,F,,85,2026-03-16 11:30,,,,fault: no_hospital_number
+report_0006.txt,Urea,mmol/L,accepted,SLIP-0002,M,,67,2024-08-31,UREA,=,4.9,
+report_0006.txt,CRE,µmol/L,accepted,SLIP-0002,M,,67,2024-08-31,CREA,=,91,
+report_0006.txt,eGFR (CKD-EPI),mL/min/1.73m²,accepted,SLIP-0002,M,,67,2024-08-31,EGFR,=,104,converted from mL/min/1.73m²
+report_0006.txt,GPT,U/L,accepted,SLIP-0002,M,,67,2024-08-31,ALT,=,22,
+report_0006.txt,GOT,IU/L,accepted,SLIP-0002,M,,67,2024-08-31,AST,=,34,converted from IU/L
+report_0006.txt,Alk. Phos,U/L,accepted,SLIP-0002,M,,67,2024-08-31,ALP,=,76,
+report_0006.txt,TBIL,µmol/L,accepted,SLIP-0002,M,,67,2024-08-31,TBIL,<,2,censored value
+report_0006.txt,Albumin,g/L,accepted,SLIP-0002,M,,67,2024-08-31,ALB,=,47,
+report_0006.txt,FPG,mg/dL,accepted,SLIP-0002,M,,67,2024-08-31,GLU_F,=,5.6,converted from mg/dL
+report_0006.txt,Glycated hemoglobin,mmol/mol,accepted,SLIP-0002,M,,67,2024-08-31,HBA1C,=,35,
+report_0006.txt,CHOL,mg/dL,accepted,SLIP-0002,M,,67,2024-08-31,CHOL,=,4.9,converted from mg/dL
+report_0006.txt,LDL-C,mmol/L,accepted,SLIP-0002,M,,67,2024-08-31,LDL,=,2.4,
+report_0006.txt,HDL cholesterol,mmol/L,accepted,SLIP-0002,M,,67,2024-08-31,HDL,=,1.42,
+report_0006.txt,Triglycerides,mg/dL,accepted,SLIP-0002,M,,67,2024-08-31,TG,=,1.26,converted from mg/dL
+report_0006.txt,Na,mmol/L,accepted,SLIP-0002,M,,67,2024-08-31,NA,=,141,
+report_0006.txt,K,mmol/L,accepted,SLIP-0002,M,,67,2024-08-31,K,=,4.1,
+report_0006.txt,Cl,mEq/L,accepted,SLIP-0002,M,,67,2024-08-31,CL,=,102,converted from mEq/L
+report_0006.txt,Total CO2,mmol/L,accepted,SLIP-0002,M,,67,2024-08-31,HCO3,=,26,
+report_0007.txt,Glucose,mg/dL,accepted,SLIP-0002,M,,,2025-03-03 11:00,GLU_R,=,6.4,converted from mg/dL
+report_0007.txt,CHOL,mg/dL,accepted,SLIP-0002,M,,,2025-03-03 11:00,CHOL,=,4.8,converted from mg/dL
+report_0007.txt,LDL-C,mmol/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,LDL,=,2.4,
+report_0007.txt,HDL-C,mmol/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,HDL,=,1.36,
+report_0007.txt,Triglycerides,mg/dL,accepted,SLIP-0002,M,,,2025-03-03 11:00,TG,=,1.20,converted from mg/dL
+report_0007.txt,Sodium (Na+),mmol/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,NA,=,141,
+report_0007.txt,K+,mmol/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,K,=,3.9,
+report_0007.txt,Chloride,mmol/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,CL,=,103,
+report_0007.txt,Total CO2,mEq/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,HCO3,=,25,converted from mEq/L
+report_0007.txt,Urea nitrogen,mg/dL,accepted,SLIP-0002,M,,,2025-03-03 11:00,UREA,=,4.6,converted from mg/dL
+report_0007.txt,Cr,µmol/L,accepted,SLIP-0002,M,,,2025-03-03 11:00,CREA,=,87,
+report_0007.txt,eGFR (CKD-EPI),mL/min/1.73m²,accepted,SLIP-0002,M,,,2025-03-03 11:00,EGFR,=,96,converted from mL/min/1.73m²
+report_0007.txt,Total protein,g/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0007.txt,2HPP,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0008.txt,BUN (Blood Urea Nitrogen),mg/dL,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,Serum creatinine,µmol/L,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,eGFR (CKD-EPI),mL/min/1.73m2,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,Alanine transaminase,IU/L,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,SGOT,U/L,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,Alk Phos,IU/L,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,TBIL,mg/dL,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0008.txt,ALB,g/L,needs_review,SLIP-0003,M,,70,2024-10-29 10:45,,,,fault: impossible_date
+report_0009.txt,Sodium,mmol/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,Potassium (K+),mmol/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,Cl,mmol/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,HCO3,mEq/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,ALT,U/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,GOT,U/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,Alk. Phosphatase,IU/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,T. bilirubin,mg/dL,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,ALB,g/L,needs_review,SLIP-0003,M,,70,2025-04-01 08:30,,,,fault: missing_sex
+report_0009.txt,Anion gap,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0009.txt,Uric acid,µmol/L,out_of_scope,,,,,,,,,out-of-scope test

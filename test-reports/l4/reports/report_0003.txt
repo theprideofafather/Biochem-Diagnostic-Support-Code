@@ -1,0 +1,15 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9818            POS       : A-15
+SEX       : F               AGE       : 84
+DATE      : 11/07/2025      TIME      : 09:45
+------------------------------------------
+ITEM                      RESULT  UNIT      FLAG  REF.R
+------------------------------------------
+Fasting Blood Sugar (FS)  5.0     mmol/L
+HbA1c                     45      mmol/mol
+HbA1c (NGSP)              6.3     %
+==========================================
+      * END OF ANALYSER PRINT-OUT *

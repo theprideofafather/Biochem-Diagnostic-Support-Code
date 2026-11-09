@@ -1,0 +1,251 @@
+source_row,source_column,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+2,SGPT (ALT) [U/L],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,ALT,=,23,
+2,SGOT (AST) [U/L],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,AST,=,15,
+2,Alkaline phosphatase [U/L],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,ALP,=,86,
+2,Bilirubin [µmol/L],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,TBIL,=,9,
+2,Serum albumin [g/L],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,ALB,=,43,
+2,Urea [mg/dL],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,UREA,=,9.7,converted from mg/dL
+2,CRE [µmol/L],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,CREA,=,213,
+2,eGFR [mL/min/1.73m2],accepted,CSVB-0001,M,1996-07-15,27,2024-04-09 11:00,EGFR,=,29,
+2,2HPP [mmol/L],out_of_scope,,,,,,,,,out-of-scope test
+2,Calcium [mmol/L],out_of_scope,,,,,,,,,out-of-scope test
+3,Total cholesterol [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,CHOL,=,5.3,
+3,LDL cholesterol [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,LDL,=,2.3,
+3,HDL [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,HDL,=,1.18,
+3,TG [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,TG,=,0.94,
+3,SGPT [U/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,ALT,<,5,censored value
+3,SGOT [U/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,AST,=,14,
+3,Alkaline phosphatase [U/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,ALP,=,88,
+3,T. bilirubin [mg/dL],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,TBIL,=,12,converted from mg/dL
+3,Serum albumin [g/dL],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,ALB,=,44,converted from g/dL
+3,Casual blood glucose [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,GLU_R,=,6.6,
+3,HbA1c (Glycated Haemoglobin) [mmol/mol],accepted,CSVB-0001,M,1996-07-15,28,2024-08-15 07:00,HBA1C,=,36,
+4,Fasting blood glucose [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,GLU_F,=,5.9,
+4,Urea nitrogen [mg/dL],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,UREA,=,10.7,converted from mg/dL
+4,Creat. [mg/dL],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,CREA,=,221,converted from mg/dL
+4,eGFR [mL/min/1.73m2],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,EGFR,=,29,
+4,ALT (SGPT) [IU/L],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,ALT,=,24,converted from IU/L
+4,GOT [IU/L],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,AST,=,12,converted from IU/L
+4,ALP [U/L],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,ALP,=,77,
+4,Total bilirubin [µmol/L],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,TBIL,=,13,
+4,Serum albumin [g/dL],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,ALB,=,43,converted from g/dL
+4,Cholesterol [mg/dL],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,CHOL,=,4.9,converted from mg/dL
+4,LDL-C [mg/dL],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,LDL,=,3.1,converted from mg/dL
+4,HDL-Chol [mmol/L],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,HDL,=,1.10,
+4,Triglycerides [mg/dL],accepted,CSVB-0001,M,1996-07-15,28,2025-04-02 10:15,TG,=,1.24,converted from mg/dL
+5,Total Chol [mmol/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,CHOL,=,4.8,
+5,LDL [mg/dL],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,LDL,=,2.8,converted from mg/dL
+5,HDL-Chol [mg/dL],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,HDL,=,1.29,converted from mg/dL
+5,Triglycerides (TG) [mmol/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,TG,=,1.53,
+5,GLU (F) [mmol/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,GLU_F,=,5.5,
+5,Glycated hemoglobin [mmol/mol],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,HBA1C,=,43,
+5,Na+ [mEq/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,NA,=,140,converted from mEq/L
+5,Potassium (K+) [mmol/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,K,=,4.6,
+5,Chloride [mmol/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,CL,=,101,
+5,Bicarb [mEq/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,HCO3,=,26,converted from mEq/L
+5,SGPT [U/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,ALT,=,25,
+5,Aspartate aminotransfease [U/L],needs_review,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,,,,fault: typo
+5,Alk. Phosphatase (ALP) [U/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,ALP,=,90,
+5,T.Bil [µmol/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,TBIL,=,12,
+5,ALB [g/L],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,ALB,=,42,
+5,Blood urea [mg/dL],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,UREA,=,4.2,converted from mg/dL
+5,CRE [mg/dL],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,CREA,=,85,converted from mg/dL
+5,eGFR [mL/min/1.73m2],accepted,CSVB-0002,M,2000-05-10,24,2024-10-18 10:00,EGFR,=,70,
+5,Total protein [g/L],out_of_scope,,,,,,,,,out-of-scope test
+6,Blood urea [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,UREA,=,3.7,
+6,CREAT [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,CREA,=,60,converted from mg/dL
+6,eGFR [mL/min/1.73m²],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,EGFR,=,80,converted from mL/min/1.73m²
+6,Glucose (fasting) [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,GLU_F,=,5.4,
+6,Glycosylated haemoglobin [mmol/mol],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,HBA1C,=,41,
+6,HbA1c (NGSP) [%],duplicate,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,,,,same result in the other unit
+6,ALT [U/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,ALT,=,31,
+6,Aspartate transaminase [U/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,AST,=,16,
+6,Alk. Phos [IU/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,ALP,=,92,converted from IU/L
+6,"Bilirubin, total [µmol/L]",accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,TBIL,=,12,
+6,Serum albumin [g/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,ALB,=,41,
+6,Total cholesterol [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,CHOL,=,5.1,
+6,LDL-Chol [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,LDL,=,3.1,converted from mg/dL
+6,HDL [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,HDL,=,1.34,
+6,TRIGS [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-06-07 10:00,TG,=,1.33,converted from mg/dL
+7,Urea [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,UREA,=,3.7,converted from mg/dL
+7,CRE [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,CREA,=,83,converted from mg/dL
+7,eGFR [mL/min/1.73m²],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,EGFR,=,74,converted from mL/min/1.73m²
+7,Serum cholesterol [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,CHOL,=,4.7,
+7,LDL cholesterol [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,LDL,=,2.5,converted from mg/dL
+7,HDL [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,HDL,=,1.25,
+7,TG [mg/dL],needs_review,CSVB-0002,M,2000-05-10,25,2025-11-03,,,,fault: non_numeric
+7,Sodium (Na+) [mEq/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,NA,=,137,converted from mEq/L
+7,K [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,K,=,4.3,
+7,Serum chloride [mmol/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,CL,=,101,
+7,Bicarb [mEq/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,HCO3,=,24,converted from mEq/L
+7,Random blood sugar [mg/dL],needs_review,CSVB-0002,M,2000-05-10,25,2025-11-03,,,,fault: non_numeric
+7,Alanine aminotransferase [U/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,ALT,=,33,
+7,GOT [IU/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,AST,=,15,converted from IU/L
+7,Alkaline phosphtase [IU/L],needs_review,CSVB-0002,M,2000-05-10,25,2025-11-03,,,,fault: typo
+7,TBIL [mg/dL],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,TBIL,=,12,converted from mg/dL
+7,Serum albumin [g/L],accepted,CSVB-0002,M,2000-05-10,25,2025-11-03,ALB,=,41,
+8,"Cholesterol, total [mmol/L]",accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,CHOL,=,4.6,
+8,LDL Cholesterol (Calculated) [mmol/L],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,LDL,=,2.7,
+8,HDL-Chol [mmol/L],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,HDL,=,1.29,
+8,TGL [mg/dL],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,TG,=,1.22,converted from mg/dL
+8,Sodium (Na+) [mmol/L],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,NA,=,137,
+8,Serum potassium [mmol/L],needs_review,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,,,,fault: non_numeric
+8,Cl [mmol/L],needs_review,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,,,,fault: decimal_slip
+8,TCO2 [mmol/L],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,HCO3,=,26,
+8,Blood urea [mmol/L],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,UREA,=,2.4,
+8,Creat. [mg/dL],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,CREA,=,72,converted from mg/dL
+8,eGFR [mL/min/1.73m²],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,EGFR,=,79,converted from mL/min/1.73m²
+8,Random blood sugar [mmol/L],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,GLU_R,=,6.8,
+8,Glycosylated hemoglobin [mmol/mol],accepted,CSVB-0002,M,2000-05-10,26,2026-05-13 08:45,HBA1C,=,46,
+8,Uric acid [µmol/L],out_of_scope,,,,,,,,,out-of-scope test
+9,Fasting Blood Sugar (FBS) [mg/dL],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,GLU_F,=,5.6,converted from mg/dL
+9,NA [mEq/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,NA,=,141,converted from mEq/L
+9,K [mmol/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,K,=,4.4,
+9,Chloride [mEq/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,CL,=,101,converted from mEq/L
+9,Bicarbonate [mEq/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,HCO3,=,25,converted from mEq/L
+9,Blood urea [mg/dL],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,UREA,=,4.8,converted from mg/dL
+9,CRE [µmol/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,CREA,=,79,
+9,eGFR (CKD-EPI) [mL/min/1.73m²],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,EGFR,>,90,"censored value, converted from mL/min/1.73m²"
+9,SGPT (ALT) [U/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,ALT,=,18,
+9,SGOT [U/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-05-11,,,,fault: decimal_slip
+9,Alk. Phosphatase [IU/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,ALP,=,98,converted from IU/L
+9,Total bilirubin [µmol/L],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,TBIL,=,10,
+9,ALB [g/dL],accepted,CSVB-0003,F,1947-12-25,76,2024-05-11,ALB,=,40,converted from g/dL
+9,Total protein [g/L],out_of_scope,,,,,,,,,out-of-scope test
+10,Sodium (Na+) [mmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,Potassium (K+) [mmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,Chloride (Cl-) [mmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,Bicarb [mEq/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,GPT [U/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,GOT [U/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,ALP [IU/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,T-Bil [µmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,Albumin [g/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,CHOL [mmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,LDL [mmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,HDL-C [mmol/L],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+10,Triglycerides (TG) [mg/dL],needs_review,CSVB-0003,F,1947-12-25,76,2024-09-20 10:00,,,,fault: future_date
+11,Blood urea nitrogen [mg/dL],accepted,CSVB-0003,F,1947-12-25,77,2025-01-04 09:15,UREA,=,5.0,converted from mg/dL
+11,Serum creatinine [mg/dL],accepted,CSVB-0003,F,1947-12-25,77,2025-01-04 09:15,CREA,=,69,converted from mg/dL
+11,eGFR (CKD-EPI) [mL/min/1.73m²],accepted,CSVB-0003,F,1947-12-25,77,2025-01-04 09:15,EGFR,>,90,"censored value, converted from mL/min/1.73m²"
+11,Total protein [g/L],out_of_scope,,,,,,,,,out-of-scope test
+12,SGPT (ALT) [IU/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Aspartate aminotransferase [U/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: decimal_slip
+12,Alk. Phosphatase (ALP) [U/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,BIL-T [µmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Serum albumin [g/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Na [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,K+ [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Chloride (Cl-) [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Bicarbonate [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Total Cholesterol (TC) [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,LDL cholesterol [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,HDL [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: conflicting_age
+12,Triglyceride [mg/dL],needs_review,CSVB-0004,M,1976-01-03,48,2024-07-09,,,,fault: non_numeric
+13,NA [mEq/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: non_numeric
+13,K+ [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: conflicting_age
+13,Chloride (Cl-) [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: conflicting_age
+13,Total CO2 [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: conflicting_age
+13,Blood urea [mmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: conflicting_age
+13,CREA [µmol/L],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: conflicting_age
+13,eGFR [mL/min/1.73m²],needs_review,CSVB-0004,M,1976-01-03,48,2024-12-19 09:15,,,,fault: conflicting_age
+13,Direct bilirubin [µmol/L],out_of_scope,,,,,,,,,out-of-scope test
+14,Na [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,K+ [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Cl [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Total CO2 [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Total cholesterol [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,LDL-C [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,HDL cholesterol [mg/dL],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Triglycerides (TG) [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Fasting plasma gluose [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: typo
+14,SGPT (ALT) [U/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: non_numeric
+14,Aspartate aminotransferase [U/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Alk. Phos [U/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,"Bilirubin, total [µmol/L]",needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Albumin [g/dL],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Urea [mmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,Serum creatinine [µmol/L],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+14,eGFR (CKD-EPI) [mL/min/1.73m²],needs_review,CSVB-0004,M,1976-01-03,49,2025-06-16,,,,fault: conflicting_age
+15,Srum urea [mg/dL],needs_review,CSVB-0005,F,,,2024-07-31,,,,fault: typo
+15,Cr [µmol/L],accepted,CSVB-0005,F,,,2024-07-31,CREA,=,82,
+15,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,CSVB-0005,F,,,2024-07-31,EGFR,>,90,censored value
+15,Na [mmol/L],accepted,CSVB-0005,F,,,2024-07-31,NA,=,140,
+15,K+ [mmol/L],accepted,CSVB-0005,F,,,2024-07-31,K,=,4.1,
+15,Cl- [mEq/L],accepted,CSVB-0005,F,,,2024-07-31,CL,=,103,converted from mEq/L
+15,Bicarbonate (HCO3-) [mmol/L],accepted,CSVB-0005,F,,,2024-07-31,HCO3,=,25,
+16,Alanine aminotransferase [U/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,ALT,=,30,
+16,Aspartate aminotransferase [IU/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,AST,=,25,converted from IU/L
+16,Alk Phos [U/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,ALP,=,98,
+16,Bilirubin [µmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,TBIL,=,12,
+16,Serum albumin [g/dL],accepted,CSVB-0005,F,,,2025-03-12 10:00,ALB,=,45,converted from g/dL
+16,"Cholesterol, total [mmol/L]",accepted,CSVB-0005,F,,,2025-03-12 10:00,CHOL,=,5.2,
+16,LDL-Chol [mmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,LDL,=,2.8,
+16,HDL cholesterol [mmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,HDL,=,1.18,
+16,Triglycerides (TG) [mg/dL],accepted,CSVB-0005,F,,,2025-03-12 10:00,TG,=,2.03,converted from mg/dL
+16,Na [mmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,NA,=,141,
+16,Serum potassium [mEq/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,K,=,4.0,converted from mEq/L
+16,Cl [mmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,CL,=,103,
+16,Bicarb [mmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,HCO3,=,25,
+16,RPG [mmol/L],accepted,CSVB-0005,F,,,2025-03-12 10:00,GLU_R,=,12.2,
+17,SGPT [U/L],needs_review,CSVB-0005,F,,20,2025-04-15 10:30,,,,fault: non_numeric
+17,Aspartate aminotransferase [IU/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,AST,=,26,converted from IU/L
+17,Alk Pos [IU/L],needs_review,CSVB-0005,F,,20,2025-04-15 10:30,,,,fault: typo
+17,Bilirubin (Total) [mg/dL],accepted,CSVB-0005,F,,20,2025-04-15 10:30,TBIL,=,10,converted from mg/dL
+17,ALB [g/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,ALB,=,44,
+17,Random plasma glucose [mmol/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,GLU_R,=,13.0,
+17,NA [mEq/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,NA,=,141,converted from mEq/L
+17,K+ [mmol/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,K,=,4.3,
+17,Cl- [mmol/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,CL,=,104,
+17,Total CO2 [mmol/L],accepted,CSVB-0005,F,,20,2025-04-15 10:30,HCO3,=,25,
+17,Calcium [mmol/L],out_of_scope,,,,,,,,,out-of-scope test
+18,Serum sodium [mmol/L],needs_review,CSVB-0005,F,,,2025-07-03 09:45,,,,fault: missing_sex
+18,K+ [mmol/L],needs_review,CSVB-0005,F,,,2025-07-03 09:45,,,,fault: missing_sex
+18,Chloride (Cl-) [mEq/L],needs_review,CSVB-0005,F,,,2025-07-03 09:45,,,,fault: missing_sex
+18,Bicarbonate [mEq/L],needs_review,CSVB-0005,F,,,2025-07-03 09:45,,,,fault: missing_sex
+19,T.Chol [mg/dL],accepted,CSVB-0005,F,,,2025-08-03 08:00,CHOL,=,5.2,converted from mg/dL
+19,LDL [mmol/L],accepted,CSVB-0005,F,,,2025-08-03 08:00,LDL,=,2.7,
+19,HDL cholesterol [mmol/L],accepted,CSVB-0005,F,,,2025-08-03 08:00,HDL,=,1.21,
+19,TG [mg/dL],accepted,CSVB-0005,F,,,2025-08-03 08:00,TG,=,2.15,converted from mg/dL
+19,GPT [U/L],accepted,CSVB-0005,F,,,2025-08-03 08:00,ALT,=,26,
+19,Aspartate aminotransferase [U/L],accepted,CSVB-0005,F,,,2025-08-03 08:00,AST,=,25,
+19,Alkaline phosphatase [U/L],accepted,CSVB-0005,F,,,2025-08-03 08:00,ALP,=,91,
+19,TBIL [µmol/L],accepted,CSVB-0005,F,,,2025-08-03 08:00,TBIL,=,10,
+19,ALB [g/L],needs_review,CSVB-0005,F,,,2025-08-03 08:00,,,,fault: decimal_slip
+20,BUN [mg/dL],accepted,CSVB-0006,F,,54,2024-08-06 07:30,UREA,=,5.0,converted from mg/dL
+20,CRE [µmol/L],accepted,CSVB-0006,F,,54,2024-08-06 07:30,CREA,=,65,
+20,eGFR (CKD-EPI) [mL/min/1.73m²],accepted,CSVB-0006,F,,54,2024-08-06 07:30,EGFR,=,79,converted from mL/min/1.73m²
+20,Random Plasma Glucose (RPG) [mmol/L],accepted,CSVB-0006,F,,54,2024-08-06 07:30,GLU_R,=,5.6,
+21,GLU [mmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,HbA1c (IFCC) [mmol/mol],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,HbA1c (NGSP) [%],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,GPT [U/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,SGOT (AST) [U/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Alk. Phosphatase (ALP) [U/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Bilirubin [µmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Albumin [g/dL],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Urea [mmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Creatinine [mg/dL],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,eGFR [mL/min/1.73m²],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Na [mmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Potassium (K+) [mmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,Cl [mmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+21,HCO3 [mmol/L],needs_review,CSVB-0006,F,,,2024-12-31 10:00,,,,fault: missing_sex
+22,Alanine tansaminase [U/L],needs_review,CSVB-0006,F,,55,2025-07-06 10:15,,,,fault: typo
+22,SGOT (AST) [U/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,AST,=,66,
+22,Alk. Phosphatase [U/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,ALP,=,114,
+22,Total bilirubin [µmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,TBIL,=,8,
+22,ALB [g/dL],accepted,CSVB-0006,F,,55,2025-07-06 10:15,ALB,=,42,converted from g/dL
+22,Serum cholesterol [mmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,CHOL,=,5.1,
+22,LDL [mg/dL],accepted,CSVB-0006,F,,55,2025-07-06 10:15,LDL,=,2.5,converted from mg/dL
+22,HDL cholesterol [mmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,HDL,=,1.35,
+22,TRIGS [mg/dL],accepted,CSVB-0006,F,,55,2025-07-06 10:15,TG,=,2.11,converted from mg/dL
+22,Serum sodium [mmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,NA,=,140,
+22,K+ [mmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,K,=,4.4,
+22,Cl [mmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,CL,=,103,
+22,HCO3- [mmol/L],needs_review,CSVB-0006,F,,55,2025-07-06 10:15,,,,fault: decimal_slip
+22,Serum urea [mmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,UREA,=,4.7,
+22,Creat. [µmol/L],accepted,CSVB-0006,F,,55,2025-07-06 10:15,CREA,=,70,
+22,eGFR [mL/min/1.73m²],needs_review,CSVB-0006,F,,55,2025-07-06 10:15,,,,fault: non_numeric
+22,Glucose (fasting) [mmol/L],needs_review,CSVB-0006,F,,55,2025-07-06 10:15,,,,fault: non_numeric
+22,Glycated hemoglobin [%],accepted,CSVB-0006,F,,55,2025-07-06 10:15,HBA1C,=,40,converted from %

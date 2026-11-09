@@ -1,0 +1,30 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9466            POS       : A-15
+PAT ID    : SLIP-0002       SEX       : M
+AGE       : 67              DATE      : 31/08/2024
+------------------------------------------
+ITEM                 RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Urea                 4.9     mmol/L
+CRE                  91      µmol/L
+eGFR (CKD-EPI)       104     mL/min/1.73m²
+GPT                  22      U/L
+GOT                  34      IU/L
+Alk. Phos            76      U/L            H
+TBIL                 <2      µmol/L         H
+Albumin              47      g/L
+FPG                  100     mg/dL
+Glycated hemoglobin  35      mmol/mol
+CHOL                 189     mg/dL          H
+LDL-C                2.4     mmol/L         H
+HDL cholesterol      1.42    mmol/L
+Triglycerides        112     mg/dL
+Na                   141     mmol/L         H
+K                    4.1     mmol/L         H
+Cl                   102     mEq/L
+Total CO2            26      mmol/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

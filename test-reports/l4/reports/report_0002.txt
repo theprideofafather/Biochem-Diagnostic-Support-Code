@@ -1,0 +1,31 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9732            POS       : A-27
+PAT ID    : SLIP-0001       SEX       : F
+AGE       : 83              DATE      : 08/02/2025
+TIME      : 10:45
+------------------------------------------
+ITEM                  RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Urea                  4.2     mmol/L
+CREAT                 96      µmol/L         H
+eGFR                  >90     mL/min/1.73m2  L
+Serum sodium          140     mmol/L
+Potassium (K+)        4.0     mEq/L          H
+Cl-                   100     mEq/L
+HCO3-                 29      mEq/L
+Serum cholesterol     4.9     mmol/L
+LDL                   2.6     mmol/L
+HDL                   68                     H
+Triglyceride          177     mg/dL
+Alanine transaminase  22      IU/L
+SGOT (AST)            <5      U/L            L
+Alk. Phosphatase      60      IU/L           L
+T.Bil                 9       µmol/L
+Albumin               3.8     g/dL           L
+Uric acid             298.0   µmol/L         H
+Anion gap             13.0    mmol/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

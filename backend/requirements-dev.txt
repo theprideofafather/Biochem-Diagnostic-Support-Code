@@ -1,0 +1,6 @@
+# Development and test dependencies, pinned to exact versions (D-016).
+-r requirements.txt
+pytest==9.1.1
+httpx==0.28.1
+openpyxl==3.1.5  # writes the expert's blind-check workbook (scripts/generate_blind_set.py)
+reportlab==5.1.0  # prints synthetic PDF reports for the tests and the generator (D-070)

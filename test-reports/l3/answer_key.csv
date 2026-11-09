@@ -1,0 +1,94 @@
+file,test,unit,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+report_0001.pdf,TC,mmol/L,needs_review,PDF-0001,F,,19,2024-04-05 09:15,,,,fault: missing_sex
+report_0001.pdf,LDL-Chol,mmol/L,needs_review,PDF-0001,F,,19,2024-04-05 09:15,,,,fault: missing_sex
+report_0001.pdf,HDL cholesterol,mmol/L,needs_review,PDF-0001,F,,19,2024-04-05 09:15,,,,fault: missing_sex
+report_0001.pdf,TG,mg/dL,needs_review,PDF-0001,F,,19,2024-04-05 09:15,,,,fault: missing_sex
+report_0002.pdf,Total Cholesterol (TC),mmol/L,accepted,PDF-0001,F,,19,2024-05-08,CHOL,=,5.0,
+report_0002.pdf,LDL Cholesterol (Calculated),mg/dL,accepted,PDF-0001,F,,19,2024-05-08,LDL,=,2.6,converted from mg/dL
+report_0002.pdf,HDL,mg/dL,accepted,PDF-0001,F,,19,2024-05-08,HDL,=,1.40,converted from mg/dL
+report_0002.pdf,Triacylglycerol,mmol/L,accepted,PDF-0001,F,,19,2024-05-08,TG,=,1.01,
+report_0002.pdf,NA,mmol/L,accepted,PDF-0001,F,,19,2024-05-08,NA,=,137,
+report_0002.pdf,Serum potassium,mmol/L,accepted,PDF-0001,F,,19,2024-05-08,K,=,4.3,
+report_0002.pdf,Cl,mmol/L,accepted,PDF-0001,F,,19,2024-05-08,CL,=,102,
+report_0002.pdf,HCO3-,mmol/L,accepted,PDF-0001,F,,19,2024-05-08,HCO3,=,25,
+report_0003.pdf,Blood urea,mmol/L,needs_review,PDF-0001,F,,19,2024-07-13,,,,fault: decimal_slip
+report_0003.pdf,Cr,µmol/L,accepted,PDF-0001,F,,19,2024-07-13,CREA,=,81,
+report_0003.pdf,eGFR,mL/min/1.73m2,accepted,PDF-0001,F,,19,2024-07-13,EGFR,=,75,
+report_0003.pdf,ALT,U/L,accepted,PDF-0001,F,,19,2024-07-13,ALT,=,32,
+report_0003.pdf,Aspartate aminotransferase,U/L,accepted,PDF-0001,F,,19,2024-07-13,AST,=,28,
+report_0003.pdf,Alk Phos,U/L,accepted,PDF-0001,F,,19,2024-07-13,ALP,=,86,
+report_0003.pdf,"Bilirubin, total",µmol/L,accepted,PDF-0001,F,,19,2024-07-13,TBIL,=,11,
+report_0003.pdf,Albumin,g/L,accepted,PDF-0001,F,,19,2024-07-13,ALB,=,46,
+report_0003.pdf,CHOL,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,CHOL,=,5.3,
+report_0003.pdf,LDL,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,LDL,=,2.5,
+report_0003.pdf,HDL cholesterol,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,HDL,=,1.31,
+report_0003.pdf,Triglyceride,mg/dL,accepted,PDF-0001,F,,19,2024-07-13,TG,=,1.06,converted from mg/dL
+report_0003.pdf,Na,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,NA,=,136,
+report_0003.pdf,K+,mEq/L,accepted,PDF-0001,F,,19,2024-07-13,K,=,4.3,converted from mEq/L
+report_0003.pdf,Cl,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,CL,=,103,
+report_0003.pdf,Total CO2,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,HCO3,=,26,
+report_0003.pdf,Random glucose,mmol/L,accepted,PDF-0001,F,,19,2024-07-13,GLU_R,=,6.5,
+report_0003.pdf,A1c,mmol/mol,accepted,PDF-0001,F,,19,2024-07-13,HBA1C,=,40,
+report_0003.pdf,HbA1c (NGSP),%,duplicate,PDF-0001,F,,19,2024-07-13,,,,same result in the other unit
+report_0003.pdf,Calcium,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0004.pdf,Na+,mmol/L,needs_review,PDF-0001,F,,19,2024-08-29,,,,fault: non_numeric
+report_0004.pdf,Serum potassium,mEq/L,accepted,PDF-0001,F,,19,2024-08-29,K,=,4.4,converted from mEq/L
+report_0004.pdf,Chloride,mEq/L,accepted,PDF-0001,F,,19,2024-08-29,CL,=,102,converted from mEq/L
+report_0004.pdf,HCO3-,mmol/L,accepted,PDF-0001,F,,19,2024-08-29,HCO3,=,25,
+report_0004.pdf,Fasting Blood Sugar (FBS),mmol/L,accepted,PDF-0001,F,,19,2024-08-29,GLU_F,=,5.0,
+report_0004.pdf,Glycated haemoglobin,mmol/mol,accepted,PDF-0001,F,,19,2024-08-29,HBA1C,=,38,
+report_0004.pdf,GPT,U/L,accepted,PDF-0001,F,,19,2024-08-29,ALT,=,35,
+report_0004.pdf,GOT,U/L,accepted,PDF-0001,F,,19,2024-08-29,AST,=,28,
+report_0004.pdf,Alkaline phosphatase,IU/L,accepted,PDF-0001,F,,19,2024-08-29,ALP,=,110,converted from IU/L
+report_0004.pdf,Bilirubin total,,needs_review,PDF-0001,F,,19,2024-08-29,,,,fault: missing_unit
+report_0004.pdf,ALB,g/dL,accepted,PDF-0001,F,,19,2024-08-29,ALB,=,45,converted from g/dL
+report_0004.pdf,Urea,mmol/L,accepted,PDF-0001,F,,19,2024-08-29,UREA,=,5.4,
+report_0004.pdf,CREA,µmol/L,accepted,PDF-0001,F,,19,2024-08-29,CREA,=,69,
+report_0004.pdf,eGFR,,needs_review,PDF-0001,F,,19,2024-08-29,,,,fault: missing_unit
+report_0004.pdf,Total Chol,mg/dL,accepted,PDF-0001,F,,19,2024-08-29,CHOL,=,4.9,converted from mg/dL
+report_0004.pdf,LDL cholesterol,mmol/L,accepted,PDF-0001,F,,19,2024-08-29,LDL,=,2.6,
+report_0004.pdf,HDL cholesterol,mmol/L,accepted,PDF-0001,F,,19,2024-08-29,HDL,=,1.41,
+report_0004.pdf,TGL,mg/dL,accepted,PDF-0001,F,,19,2024-08-29,TG,=,1.13,converted from mg/dL
+report_0004.pdf,Uric acid,µmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0004.pdf,Coronary risk ratio,Ratio,out_of_scope,,,,,,,,,out-of-scope test
+report_0005.pdf,Total cholesterol,mmol/L,accepted,PDF-0002,F,1974-08-04,50,2025-04-22,CHOL,=,5.4,
+report_0005.pdf,LDL Cholesterol (Calculated),mmol/L,accepted,PDF-0002,F,1974-08-04,50,2025-04-22,LDL,=,3.1,
+report_0005.pdf,HDL-Chol,mmol/L,accepted,PDF-0002,F,1974-08-04,50,2025-04-22,HDL,=,1.43,
+report_0005.pdf,Triacylglycerol,mmol/L,accepted,PDF-0002,F,1974-08-04,50,2025-04-22,TG,=,1.17,
+report_0005.pdf,Fasting Blood Sugar (FBS),mmol/L,accepted,PDF-0002,F,1974-08-04,50,2025-04-22,GLU_F,=,5.7,
+report_0005.pdf,HbA1c (IFCC),%,needs_review,PDF-0002,F,1974-08-04,50,2025-04-22,,,,fault: a1c_wrong_scale
+report_0005.pdf,HbA1c (IFCC),mmol/mol,needs_review,PDF-0002,F,1974-08-04,50,2025-04-22,,,,its twin needs review
+report_0006.pdf,Glucose (fasting),mmol/L,accepted,PDF-0003,M,,68,2025-01-06,GLU_F,=,5.2,
+report_0006.pdf,HbA1c,mmol/mol,needs_review,PDF-0003,M,,68,2025-01-06,,,,fault: non_numeric
+report_0006.pdf,HbA1c (NGSP),%,needs_review,PDF-0003,M,,68,2025-01-06,,,,its twin needs review
+report_0006.pdf,ALT (SGPT),U/L,accepted,PDF-0003,M,,68,2025-01-06,ALT,=,25,
+report_0006.pdf,SGOT,U/L,accepted,PDF-0003,M,,68,2025-01-06,AST,=,33,
+report_0006.pdf,Alk. Phosphatase (ALP),U/L,accepted,PDF-0003,M,,68,2025-01-06,ALP,=,93,
+report_0006.pdf,BIL-T,µmol/L,accepted,PDF-0003,M,,68,2025-01-06,TBIL,=,9,
+report_0006.pdf,Albumin,g/dL,accepted,PDF-0003,M,,68,2025-01-06,ALB,=,39,converted from g/dL
+report_0006.pdf,Sodium (Na+),mmol/L,accepted,PDF-0003,M,,68,2025-01-06,NA,=,142,
+report_0006.pdf,Serum potassium,mmol/L,accepted,PDF-0003,M,,68,2025-01-06,K,=,4.3,
+report_0006.pdf,Chloride (Cl-),mmol/L,accepted,PDF-0003,M,,68,2025-01-06,CL,=,101,
+report_0006.pdf,Tota CO2,mmol/L,needs_review,PDF-0003,M,,68,2025-01-06,,,,fault: typo
+report_0006.pdf,Urea,mmol/L,accepted,PDF-0003,M,,68,2025-01-06,UREA,=,5.1,
+report_0006.pdf,Cr,µmol/L,needs_review,PDF-0003,M,,68,2025-01-06,,,,fault: non_numeric
+report_0006.pdf,eGFR (CKD-EPI),mL/min/1.73m2,accepted,PDF-0003,M,,68,2025-01-06,EGFR,>,90,censored value
+report_0006.pdf,Cholesterol,mg/dL,accepted,PDF-0003,M,,68,2025-01-06,CHOL,=,5.4,converted from mg/dL
+report_0006.pdf,LDL-C,,needs_review,PDF-0003,M,,68,2025-01-06,,,,fault: missing_unit
+report_0006.pdf,HDL-C,mmol/L,accepted,PDF-0003,M,,68,2025-01-06,HDL,=,1.46,
+report_0006.pdf,TRIGS,mmol/L,accepted,PDF-0003,M,,68,2025-01-06,TG,=,0.55,
+report_0006.pdf,Anion gap,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0006.pdf,VLDL cholesterol,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0007.pdf,Glucose (fasting),,needs_review,PDF-0003,M,,68,2025-02-22,,,,fault: missing_unit
+report_0007.pdf,HbA1c,mmol/mol,accepted,PDF-0003,M,,68,2025-02-22,HBA1C,=,37,
+report_0007.pdf,NA,mmol/L,accepted,PDF-0003,M,,68,2025-02-22,NA,=,141,
+report_0007.pdf,K+,mmol/L,accepted,PDF-0003,M,,68,2025-02-22,K,=,4.4,
+report_0007.pdf,Cl-,mmol/L,accepted,PDF-0003,M,,68,2025-02-22,CL,=,98,
+report_0007.pdf,Bicarb,mmol/L,accepted,PDF-0003,M,,68,2025-02-22,HCO3,=,26,
+report_0007.pdf,SGPT (ALT),IU/L,accepted,PDF-0003,M,,68,2025-02-22,ALT,=,20,converted from IU/L
+report_0007.pdf,AST (SGOT),U/L,accepted,PDF-0003,M,,68,2025-02-22,AST,=,31,
+report_0007.pdf,Alk. Phos,U/L,accepted,PDF-0003,M,,68,2025-02-22,ALP,=,112,
+report_0007.pdf,"Bilirubin, total",mg/dL,accepted,PDF-0003,M,,68,2025-02-22,TBIL,=,9,converted from mg/dL
+report_0007.pdf,Serum albumin,g/L,accepted,PDF-0003,M,,68,2025-02-22,ALB,=,35,
+report_0007.pdf,VLDL cholesterol,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0007.pdf,Coronary risk ratio,Ratio,out_of_scope,,,,,,,,,out-of-scope test

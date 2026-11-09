@@ -1,0 +1,18 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 0567            POS       : A-13
+PAT ID    : SLIP-0001       SEX       : F
+AGE       : 83              DATE      : 16/10/2024
+TIME      : 09:45
+------------------------------------------
+ITEM                   RESULT    UNIT    FLAG  REF.R
+------------------------------------------
+TC                     4.8       mmol/L
+LDL                    pending   mmol/L  L
+HDL-Chol               13400.00  mmol/L
+TG                     154       mg/dL
+Fasting blood glucose  93        mg/dL
+==========================================
+      * END OF ANALYSER PRINT-OUT *

@@ -1,0 +1,23 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 5084            POS       : A-35
+PAT ID    : SLIP-0003       AGE       : 70
+DATE      : 01/04/2025      TIME      : 08:30
+------------------------------------------
+ITEM              RESULT  UNIT    FLAG  REF.R
+------------------------------------------
+Sodium            140     mmol/L  H
+Potassium (K+)    4.1     mmol/L
+Cl                103     mmol/L  L
+HCO3              25      mEq/L
+ALT               43      U/L
+GOT               21      U/L     L
+Alk. Phosphatase  87      IU/L
+T. bilirubin      0.5     mg/dL
+ALB               42      g/L
+Anion gap         11.0    mmol/L
+Uric acid         314.0   µmol/L  H
+==========================================
+      * END OF ANALYSER PRINT-OUT *

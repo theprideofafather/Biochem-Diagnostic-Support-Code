@@ -1,0 +1,339 @@
+source_row,source_column,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+2,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,NA,=,139,
+3,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,K,=,4.6,
+4,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,CL,=,100,converted from mEq/L
+5,,needs_review,CSVA-0001,F,1961-08-12,62,2024-07-31,,,,fault: missing_sex
+6,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,ALT,=,22,
+7,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,AST,=,29,converted from IU/L
+8,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,ALP,=,68,
+9,,needs_review,CSVA-0001,F,1961-08-12,62,2024-07-31,,,,fault: missing_unit
+10,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,ALB,=,39,converted from g/dL
+11,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,UREA,=,5.2,converted from mg/dL
+12,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,CREA,=,87,
+13,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,EGFR,>,90,censored value
+14,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,CHOL,=,4.7,converted from mg/dL
+15,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,LDL,=,2.7,converted from mg/dL
+16,,needs_review,CSVA-0001,F,1961-08-12,62,2024-07-31,,,,fault: non_numeric
+17,,accepted,CSVA-0001,F,1961-08-12,62,2024-07-31,TG,=,1.89,
+18,,out_of_scope,,,,,,,,,out-of-scope test
+19,,out_of_scope,,,,,,,,,out-of-scope test
+20,,accepted,CSVA-0001,F,1961-08-12,63,2024-10-28,GLU_F,=,5.5,converted from mg/dL
+21,,accepted,CSVA-0001,F,1961-08-12,63,2024-10-28,HBA1C,=,36,
+22,,duplicate,CSVA-0001,F,1961-08-12,63,2024-10-28,,,,same result in the other unit
+23,,out_of_scope,,,,,,,,,out-of-scope test
+24,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,GLU_R,=,5.3,
+25,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,CHOL,=,4.7,converted from mg/dL
+26,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,LDL,=,2.6,
+27,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,HDL,=,1.11,converted from mg/dL
+28,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,TG,=,1.28,
+29,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,ALT,=,19,
+30,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,AST,=,26,
+31,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,ALP,=,59,
+32,,needs_review,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,,,,fault: year_typo
+33,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,ALB,=,41,
+34,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,NA,=,140,converted from mEq/L
+35,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,K,=,4.4,
+36,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,CL,=,102,
+37,,accepted,CSVA-0001,F,1961-08-12,63,2025-03-11 10:30,HCO3,=,27,
+38,,accepted,CSVA-0001,F,1961-08-12,63,2025-07-17 09:45,GLU_R,=,4.7,
+39,,accepted,CSVA-0001,F,1961-08-12,63,2025-07-17 09:45,HBA1C,=,37,
+40,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,ALT,=,16,converted from IU/L
+41,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,AST,=,28,converted from IU/L
+42,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,ALP,=,59,converted from IU/L
+43,,needs_review,CSVA-0001,F,1961-08-12,64,2025-11-25,,,,fault: undated copy of this test
+44,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,ALB,=,41,converted from g/dL
+45,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,NA,=,139,
+46,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,K,=,4.3,
+47,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,CL,=,100,
+48,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,HCO3,=,27,converted from mEq/L
+49,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,UREA,=,5.0,converted from mg/dL
+50,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,CREA,=,75,
+51,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,EGFR,>,90,censored value
+52,,accepted,CSVA-0001,F,1961-08-12,64,2025-11-25,GLU_R,=,6.1,converted from mg/dL
+53,,accepted,CSVA-0002,F,,,2025-02-27 10:30,NA,=,142,
+54,,accepted,CSVA-0002,F,,,2025-02-27 10:30,K,=,4.1,converted from mEq/L
+55,,accepted,CSVA-0002,F,,,2025-02-27 10:30,CL,=,103,
+56,,accepted,CSVA-0002,F,,,2025-02-27 10:30,HCO3,=,26,
+57,,accepted,CSVA-0002,F,,,2025-02-27 10:30,UREA,=,4.9,
+58,,accepted,CSVA-0002,F,,,2025-02-27 10:30,CREA,=,72,converted from mg/dL
+59,,accepted,CSVA-0002,F,,,2025-02-27 10:30,EGFR,>,90,censored value
+60,,accepted,CSVA-0002,F,,,2025-02-27 10:30,GLU_F,=,4.9,
+61,,accepted,CSVA-0002,F,,,2025-02-27 10:30,HBA1C,=,41,
+62,,out_of_scope,,,,,,,,,out-of-scope test
+63,,accepted,CSVA-0002,F,,,2025-05-02 09:00,ALT,=,28,
+64,,accepted,CSVA-0002,F,,,2025-05-02 09:00,AST,=,22,
+65,,accepted,CSVA-0002,F,,,2025-05-02 09:00,ALP,=,65,converted from IU/L
+66,,accepted,CSVA-0002,F,,,2025-05-02 09:00,TBIL,=,12,
+67,,needs_review,CSVA-0002,F,,,2025-05-02 09:00,,,,fault: year_typo
+68,,accepted,CSVA-0002,F,,,2025-05-02 09:00,CHOL,=,4.8,
+69,,accepted,CSVA-0002,F,,,2025-05-02 09:00,LDL,=,2.4,
+70,,accepted,CSVA-0002,F,,,2025-05-02 09:00,HDL,=,1.30,
+71,,accepted,CSVA-0002,F,,,2025-05-02 09:00,TG,=,1.15,
+72,,accepted,CSVA-0002,F,,,2025-05-02 09:00,GLU_R,=,5.3,
+73,,accepted,CSVA-0002,F,,,2025-05-02 09:00,NA,=,139,converted from mEq/L
+74,,needs_review,CSVA-0002,F,,,2025-05-02 09:00,,,,fault: missing_unit
+75,,accepted,CSVA-0002,F,,,2025-05-02 09:00,CL,=,103,
+76,,accepted,CSVA-0002,F,,,2025-05-02 09:00,HCO3,=,25,
+77,,accepted,CSVA-0002,F,,,2025-05-02 09:00,UREA,=,4.6,converted from mg/dL
+78,,accepted,CSVA-0002,F,,,2025-05-02 09:00,CREA,=,72,converted from mg/dL
+79,,needs_review,CSVA-0002,F,,,2025-05-02 09:00,,,,fault: missing_unit
+80,,out_of_scope,,,,,,,,,out-of-scope test
+81,,accepted,CSVA-0002,F,,,2025-07-07,ALT,=,25,
+82,,accepted,CSVA-0002,F,,,2025-07-07,AST,<,5,censored value
+83,,accepted,CSVA-0002,F,,,2025-07-07,ALP,=,64,
+84,,accepted,CSVA-0002,F,,,2025-07-07,TBIL,=,14,
+85,,needs_review,CSVA-0002,F,,,2025-07-07,,,,fault: undated copy of this test
+86,,out_of_scope,,,,,,,,,out-of-scope test
+87,,accepted,CSVA-0002,F,,,2025-10-20 10:45,GLU_R,=,5.2,
+88,,accepted,CSVA-0002,F,,,2025-10-20 10:45,HBA1C,=,43,
+89,,accepted,CSVA-0002,F,,,2025-10-20 10:45,ALT,=,21,converted from IU/L
+90,,accepted,CSVA-0002,F,,,2025-10-20 10:45,AST,=,23,
+91,,accepted,CSVA-0002,F,,,2025-10-20 10:45,ALP,=,60,
+92,,accepted,CSVA-0002,F,,,2025-10-20 10:45,TBIL,=,11,
+93,,needs_review,CSVA-0002,F,,,2025-10-20 10:45,,,,fault: undated copy of this test
+94,,accepted,CSVA-0002,F,,,2025-10-20 10:45,UREA,=,5.0,converted from mg/dL
+95,,accepted,CSVA-0002,F,,,2025-10-20 10:45,CREA,=,70,
+96,,accepted,CSVA-0002,F,,,2025-10-20 10:45,EGFR,>,90,"censored value, converted from mL/min/1.73m²"
+97,,accepted,CSVA-0003,F,1942-07-10,82,2025-03-03,UREA,=,3.8,
+98,,accepted,CSVA-0003,F,1942-07-10,82,2025-03-03,CREA,=,72,converted from mg/dL
+99,,accepted,CSVA-0003,F,1942-07-10,82,2025-03-03,EGFR,>,90,"censored value, converted from mL/min/1.73m²"
+100,,accepted,CSVA-0003,F,1942-07-10,82,2025-03-03,ALT,=,29,converted from IU/L
+101,,accepted,CSVA-0003,F,1942-07-10,82,2025-03-03,AST,=,20,
+102,,needs_review,CSVA-0003,F,1942-07-10,82,2025-03-03,,,,fault: undated copy of this test
+103,,accepted,CSVA-0003,F,1942-07-10,82,2025-03-03,TBIL,=,9,
+104,,needs_review,CSVA-0003,F,1942-07-10,82,2025-03-03,,,,fault: undated copy of this test
+105,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,GLU_F,=,8.3,
+106,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,ALT,=,23,
+107,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,AST,=,21,
+108,,needs_review,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,,,,fault: year_typo
+109,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,TBIL,=,12,
+110,,needs_review,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,,,,fault: undated copy of this test
+111,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,CHOL,=,4.9,
+112,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,LDL,=,3.2,
+113,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,HDL,=,1.42,
+114,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,TG,=,2.17,
+115,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,UREA,=,4.0,
+116,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,CREA,=,68,
+117,,accepted,CSVA-0003,F,1942-07-10,83,2025-10-06 11:30,EGFR,=,110,
+118,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,ALT,<,5,censored value
+119,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,AST,=,12,converted from IU/L
+120,,needs_review,CSVA-0003,F,1942-07-10,83,2026-01-11,,,,fault: undated copy of this test
+121,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,TBIL,=,13,
+122,,needs_review,CSVA-0003,F,1942-07-10,83,2026-01-11,,,,fault: ambiguous_date
+123,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,CHOL,=,5.5,
+124,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,LDL,=,3.5,
+125,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,HDL,=,1.27,converted from mg/dL
+126,,accepted,CSVA-0003,F,1942-07-10,83,2026-01-11,TG,=,2.03,
+127,,out_of_scope,,,,,,,,,out-of-scope test
+128,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,UREA,=,3.2,
+129,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,CREA,=,79,
+130,,needs_review,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,,,,fault: decimal_slip
+131,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,GLU_F,=,8.2,
+132,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,HBA1C,=,55,
+133,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,NA,=,141,
+134,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,K,=,4.1,
+135,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,CL,=,103,converted from mEq/L
+136,,accepted,CSVA-0003,F,1942-07-10,84,2026-08-03 08:00,HCO3,=,22,converted from mEq/L
+137,,accepted,CSVA-0004,F,1956-07-08,68,2025-03-12,ALT,=,14,
+138,,accepted,CSVA-0004,F,1956-07-08,68,2025-03-12,AST,=,31,
+139,,accepted,CSVA-0004,F,1956-07-08,68,2025-03-12,ALP,=,66,converted from IU/L
+140,,needs_review,CSVA-0004,F,1956-07-08,68,2025-03-12,,,,fault: undated copy of this test
+141,,accepted,CSVA-0004,F,1956-07-08,68,2025-03-12,ALB,=,42,
+142,,needs_review,CSVA-0004,F,1956-07-08,68,2025-03-12,,,,fault: missing_field
+143,,accepted,CSVA-0004,F,1956-07-08,68,2025-03-12,CHOL,=,3.9,converted from mg/dL
+144,,accepted,CSVA-0004,F,1956-07-08,68,2025-03-12,LDL,=,2.9,
+145,,needs_review,CSVA-0004,F,1956-07-08,68,2025-03-12,,,,fault: undated copy of this test
+146,,needs_review,CSVA-0004,F,1956-07-08,68,2025-03-12,,,,fault: year_typo
+147,,accepted,CSVA-0004,F,1956-07-08,69,2025-10-03 09:00,CHOL,=,4.4,converted from mg/dL
+148,,accepted,CSVA-0004,F,1956-07-08,69,2025-10-03 09:00,LDL,=,3.0,
+149,,needs_review,CSVA-0004,F,1956-07-08,69,2025-10-03 09:00,,,,fault: undated copy of this test
+150,,needs_review,CSVA-0004,F,1956-07-08,69,2025-10-03 09:00,,,,fault: undated copy of this test
+151,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,ALT,=,11,converted from IU/L
+152,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,AST,=,30,
+153,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,ALP,=,59,converted from IU/L
+154,,needs_review,CSVA-0004,F,1956-07-08,69,2025-11-20,,,,fault: ambiguous_date
+155,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,ALB,=,41,
+156,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,NA,=,139,
+157,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,K,=,5.1,
+158,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,CL,=,102,converted from mEq/L
+159,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,HCO3,=,24,
+160,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,CHOL,=,4.5,
+161,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,LDL,=,2.9,converted from mg/dL
+162,,needs_review,CSVA-0004,F,1956-07-08,69,2025-11-20,,,,fault: undated copy of this test
+163,,needs_review,CSVA-0004,F,1956-07-08,69,2025-11-20,,,,fault: undated copy of this test
+164,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,UREA,=,10.1,
+165,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,CREA,=,213,
+166,,accepted,CSVA-0004,F,1956-07-08,69,2025-11-20,EGFR,=,32,converted from mL/min/1.73m²
+167,,out_of_scope,,,,,,,,,out-of-scope test
+168,,out_of_scope,,,,,,,,,out-of-scope test
+169,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,UREA,=,10.3,
+170,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,CREA,=,223,
+171,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,EGFR,=,41,converted from mL/min/1.73m²
+172,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,NA,=,138,converted from mEq/L
+173,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,K,=,4.8,
+174,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,CL,=,103,
+175,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,HCO3,=,22,converted from mEq/L
+176,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,ALT,=,9,
+177,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,AST,=,29,
+178,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,ALP,=,69,
+179,,needs_review,CSVA-0004,F,1956-07-08,69,2026-05-07,,,,fault: non_numeric
+180,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,ALB,=,40,converted from g/dL
+181,,needs_review,CSVA-0004,F,1956-07-08,69,2026-05-07,,,,fault: missing_sex
+182,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,CHOL,=,4.9,
+183,,accepted,CSVA-0004,F,1956-07-08,69,2026-05-07,LDL,=,3.2,converted from mg/dL
+184,,needs_review,CSVA-0004,F,1956-07-08,69,2026-05-07,,,,fault: undated copy of this test
+185,,needs_review,CSVA-0004,F,1956-07-08,69,2026-05-07,,,,fault: undated copy of this test
+186,,accepted,CSVA-0004,F,1956-07-08,69,2026-06-10,GLU_F,=,5.6,
+187,,accepted,CSVA-0004,F,1956-07-08,69,2026-06-10,CHOL,=,5.1,converted from mg/dL
+188,,accepted,CSVA-0004,F,1956-07-08,69,2026-06-10,LDL,=,3.1,converted from mg/dL
+189,,needs_review,CSVA-0004,F,1956-07-08,69,2026-06-10,,,,fault: year_typo
+190,,needs_review,CSVA-0004,F,1956-07-08,69,2026-06-10,,,,fault: undated copy of this test
+191,,accepted,CSVA-0004,F,1956-07-08,69,2026-06-10,ALT,=,13,converted from IU/L
+192,,accepted,CSVA-0004,F,1956-07-08,69,2026-06-10,AST,=,29,converted from IU/L
+193,,accepted,CSVA-0004,F,1956-07-08,69,2026-06-10,ALP,=,59,converted from IU/L
+194,,needs_review,CSVA-0004,F,1956-07-08,69,2026-06-10,,,,fault: undated copy of this test
+195,,needs_review,CSVA-0004,F,1956-07-08,69,2026-06-10,,,,fault: decimal_slip
+196,,out_of_scope,,,,,,,,,out-of-scope test
+197,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,CHOL,=,5.4,
+198,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,LDL,=,2.3,
+199,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,HDL,=,1.13,
+200,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,TG,=,0.59,
+201,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,NA,=,140,
+202,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,K,=,4.3,
+203,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,CL,=,103,converted from mEq/L
+204,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,HCO3,=,25,
+205,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,ALT,=,26,
+206,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,AST,=,25,
+207,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,ALP,=,80,
+208,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,TBIL,=,12,converted from mg/dL
+209,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,ALB,=,41,
+210,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,UREA,=,5.7,converted from mg/dL
+211,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,CREA,=,92,converted from mg/dL
+212,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,EGFR,=,115,
+213,,accepted,CSVA-0005,M,1943-06-24,81,2024-06-26 07:45,GLU_R,=,6.3,converted from mg/dL
+214,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,NA,=,136,
+215,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,K,=,4.6,
+216,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,CL,=,104,
+217,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,HCO3,=,24,converted from mEq/L
+218,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,ALT,=,29,
+219,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,AST,=,23,
+220,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,ALP,=,79,converted from IU/L
+221,,needs_review,CSVA-0006,F,1969-08-07,54,2024-03-31,,,,fault: undated copy of this test
+222,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,ALB,=,42,
+223,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,GLU_R,=,10.6,converted from mg/dL
+224,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,HBA1C,=,53,
+225,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,CHOL,=,5.3,converted from mg/dL
+226,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,LDL,=,3.5,converted from mg/dL
+227,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,HDL,=,1.58,converted from mg/dL
+228,,accepted,CSVA-0006,F,1969-08-07,54,2024-03-31,TG,=,2.16,converted from mg/dL
+229,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,UREA,=,5.8,
+230,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,CREA,=,97,converted from mg/dL
+231,,needs_review,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,,,,fault: non_numeric
+232,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,CHOL,=,5.7,converted from mg/dL
+233,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,LDL,=,3.2,converted from mg/dL
+234,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,HDL,=,1.43,
+235,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,TG,=,2.15,
+236,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,NA,=,136,
+237,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,K,=,4.6,
+238,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,CL,=,104,
+239,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,HCO3,=,23,
+240,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,ALT,=,29,
+241,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,AST,=,27,converted from IU/L
+242,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,ALP,=,90,
+243,,needs_review,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,,,,fault: future_date
+244,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,ALB,=,43,
+245,,accepted,CSVA-0006,F,1969-08-07,54,2024-06-15 10:45,GLU_R,=,10.0,
+246,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,GLU_R,=,9.4,
+247,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,ALT,=,38,
+248,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,AST,=,24,
+249,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,ALP,=,64,
+250,,needs_review,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,,,,fault: undated copy of this test
+251,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,ALB,=,40,
+252,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,CHOL,=,5.7,
+253,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,LDL,=,3.3,converted from mg/dL
+254,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,HDL,=,1.61,
+255,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,TG,=,2.42,
+256,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,NA,=,135,
+257,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,K,=,4.7,converted from mEq/L
+258,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,CL,=,104,
+259,,needs_review,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,,,,fault: missing_field
+260,,needs_review,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,,,,fault: extra_field
+261,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,CREA,=,95,converted from mg/dL
+262,,accepted,CSVA-0006,F,1969-08-07,55,2024-09-19 10:30,EGFR,>,90,censored value
+263,,out_of_scope,,,,,,,,,out-of-scope test
+264,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,GLU_F,=,5.4,
+265,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,ALT,=,30,
+266,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,AST,=,29,
+267,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,ALP,=,119,converted from IU/L
+268,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,TBIL,=,10,converted from mg/dL
+269,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,ALB,=,39,converted from g/dL
+270,,needs_review,CSVA-0007,F,,81,2024-11-18 10:30,,,,fault: year_typo
+271,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,LDL,=,2.3,
+272,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,HDL,=,1.04,
+273,,accepted,CSVA-0007,F,,81,2024-11-18 10:30,TG,=,1.24,
+274,,needs_review,CSVA-0007,F,,81,2025-01-15 07:15,,,,fault: undated copy of this test
+275,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,LDL,=,2.2,
+276,,needs_review,CSVA-0007,F,,81,2025-01-15 07:15,,,,fault: typo
+277,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,TG,=,1.59,
+278,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,GLU_F,=,5.3,
+279,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,HBA1C,=,37,
+280,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,ALT,=,30,converted from IU/L
+281,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,AST,=,24,
+282,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,ALP,=,96,
+283,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,TBIL,=,9,
+284,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,ALB,=,40,
+285,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,UREA,=,5.5,
+286,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,CREA,=,73,
+287,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,EGFR,=,98,
+288,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,NA,=,140,
+289,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,K,=,7.1,
+290,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,CL,=,104,
+291,,accepted,CSVA-0007,F,,81,2025-01-15 07:15,HCO3,=,24,
+292,,accepted,CSVA-0007,F,,82,2025-09-02 08:15,NA,=,138,
+293,,accepted,CSVA-0007,F,,82,2025-09-02 08:15,K,=,7.1,
+294,,accepted,CSVA-0007,F,,82,2025-09-02 08:15,CL,=,103,
+295,,accepted,CSVA-0007,F,,82,2025-09-02 08:15,HCO3,=,23,converted from mEq/L
+296,,out_of_scope,,,,,,,,,out-of-scope test
+297,,needs_review,CSVA-0007,F,,82,2025-12-24 08:45,,,,fault: undated copy of this test
+298,,accepted,CSVA-0007,F,,82,2025-12-24 08:45,LDL,=,1.9,
+299,,accepted,CSVA-0007,F,,82,2025-12-24 08:45,HDL,=,1.09,
+300,,needs_review,CSVA-0007,F,,82,2025-12-24 08:45,,,,fault: missing_unit
+301,,accepted,CSVA-0007,F,,82,2025-12-24 08:45,GLU_F,=,5.3,
+302,,accepted,CSVA-0007,F,,82,2025-12-24 08:45,HBA1C,=,40,
+303,,out_of_scope,,,,,,,,,out-of-scope test
+304,,accepted,CSVA-0007,F,,83,2026-08-19 10:15,UREA,=,6.0,
+305,,accepted,CSVA-0007,F,,83,2026-08-19 10:15,CREA,=,79,converted from mg/dL
+306,,accepted,CSVA-0007,F,,83,2026-08-19 10:15,EGFR,=,102,
+307,,needs_review,CSVA-0007,F,,83,2026-08-19 10:15,,,,fault: undated copy of this test
+308,,accepted,CSVA-0007,F,,83,2026-08-19 10:15,LDL,=,2.1,
+309,,accepted,CSVA-0007,F,,83,2026-08-19 10:15,HDL,=,1.05,
+310,,accepted,CSVA-0007,F,,83,2026-08-19 10:15,TG,=,1.30,
+311,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,ALT,=,19,
+312,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,AST,=,14,converted from IU/L
+313,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,ALP,=,76,converted from IU/L
+314,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,TBIL,=,7,converted from mg/dL
+315,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,ALB,=,41,converted from g/dL
+316,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,GLU_F,=,8.0,converted from mg/dL
+317,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,HBA1C,=,57,
+318,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,CHOL,=,4.9,
+319,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,LDL,=,2.6,
+320,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,HDL,=,1.58,converted from mg/dL
+321,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,TG,=,1.99,
+322,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,UREA,=,4.0,
+323,,needs_review,CSVA-0008,M,,75,2024-03-22 10:45,,,,fault: future_date
+324,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,EGFR,>,90,censored value
+325,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,NA,=,140,
+326,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,K,=,4.5,converted from mEq/L
+327,,accepted,CSVA-0008,M,,75,2024-03-22 10:45,CL,=,102,
+328,,needs_review,CSVA-0008,M,,75,2024-03-22 10:45,,,,fault: typo
+329,,accepted,CSVA-0008,M,,75,2024-05-19,ALT,=,23,
+330,,accepted,CSVA-0008,M,,75,2024-05-19,AST,=,22,
+331,,accepted,CSVA-0008,M,,75,2024-05-19,ALP,=,85,converted from IU/L
+332,,accepted,CSVA-0008,M,,75,2024-05-19,TBIL,=,9,converted from mg/dL
+333,,accepted,CSVA-0008,M,,75,2024-05-19,ALB,=,43,
+334,,accepted,CSVA-0008,M,,75,2024-05-19,CHOL,=,5.4,
+335,,accepted,CSVA-0008,M,,75,2024-05-19,LDL,=,2.8,
+336,,accepted,CSVA-0008,M,,75,2024-05-19,HDL,=,1.52,
+337,,accepted,CSVA-0008,M,,75,2024-05-19,TG,=,1.87,
+338,,out_of_scope,,,,,,,,,out-of-scope test
+339,,out_of_scope,,,,,,,,,out-of-scope test

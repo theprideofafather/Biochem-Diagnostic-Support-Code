@@ -1,0 +1,25 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 6273            POS       : A-31
+SEX       : F               AGE       : 85
+DATE      : 16/03/2026      TIME      : 11:30
+------------------------------------------
+ITEM                        RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Total Cholesterol (TC)      5.1     mmol/L         L
+LDL                         131     mg/dL
+HDL-C                       1.78    mmol/L
+TG                          2.25    mmol/L
+Casual blood glucose        6.7     mmol/L
+Urea nitrogen               11                     L
+Serum creatinine            1.18    mg/dL
+eGFR                        86      mL/min/1.73m²
+Alanine aminotransferase    21      U/L
+Aspartate aminotransferase  33      IU/L
+Alk Phos                    550000  U/L
+BIL-T                       15      µmol/L
+ALB                         38      g/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

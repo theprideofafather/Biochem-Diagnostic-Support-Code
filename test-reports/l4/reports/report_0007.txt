@@ -1,0 +1,27 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 8755            POS       : A-34
+PAT ID    : SLIP-0002       SEX       : M
+AGE       : AD              DATE      : 03/03/2025
+TIME      : 11:00
+------------------------------------------
+ITEM            RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Glucose         116     mg/dL
+CHOL            184     mg/dL
+LDL-C           2.4     mmol/L
+HDL-C           1.36    mmol/L         H
+Triglycerides   106     mg/dL          L
+Sodium (Na+)    141     mmol/L         H
+K+              3.9     mmol/L
+Chloride        103     mmol/L
+Total CO2       25      mEq/L
+Urea nitrogen   13      mg/dL          L
+Cr              87      µmol/L
+eGFR (CKD-EPI)  96      mL/min/1.73m²
+Total protein   73.0    g/L            H
+2HPP            7.8     mmol/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *
