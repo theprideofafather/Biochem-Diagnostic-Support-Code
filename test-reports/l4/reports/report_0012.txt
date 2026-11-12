@@ -1,0 +1,14 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 1822            POS       : A-28
+PAT ID    : DEFS-0003       SEX       : M
+AGE       : 33              DOB       : 16/07/1992
+DATE      : 28/11/2025      TIME      : 09:45
+------------------------------------------
+ITEM     RESULT  UNIT    FLAG  REF.R
+------------------------------------------
+Glucose  5.8     mmol/L  H
+==========================================
+      * END OF ANALYSER PRINT-OUT *

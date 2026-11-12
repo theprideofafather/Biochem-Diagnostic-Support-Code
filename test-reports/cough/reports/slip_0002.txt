@@ -1,0 +1,15 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 0418            POS       : A-12
+PAT ID    : DEFC-0005       SEX       : M
+AGE       : 35              DATE      : 04/11/2026
+TIME      : 14:05
+------------------------------------------
+ITEM  RESULT  UNIT   FLAG  REF.R
+------------------------------------------
+CRP   2.1     mg/L
+PCT   0.04    ng/mL
+==========================================
+      * END OF ANALYSER PRINT-OUT *

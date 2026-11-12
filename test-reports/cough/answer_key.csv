@@ -1,0 +1,31 @@
+file,test,unit,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+reports/report_0001.pdf,C-reactive protein (CRP),mg/L,accepted,DEFC-0001,M,,58,2026-11-04 09:15,CRP,=,186,bacterial pneumonia pattern
+reports/report_0001.pdf,Procalcitonin (PCT),ng/mL,accepted,DEFC-0001,M,,58,2026-11-04 09:15,PCT,=,2.40,
+reports/report_0001.pdf,Urea,mmol/L,accepted,DEFC-0001,M,,58,2026-11-04 09:15,UREA,=,9.8,
+reports/report_0001.pdf,Creatinine,µmol/L,accepted,DEFC-0001,M,,58,2026-11-04 09:15,CREA,=,118,
+reports/report_0001.pdf,Sodium,mmol/L,accepted,DEFC-0001,M,,58,2026-11-04 09:15,NA,=,132,
+reports/report_0001.pdf,Potassium,mmol/L,accepted,DEFC-0001,M,,58,2026-11-04 09:15,K,=,4.1,
+reports/report_0001.pdf,Albumin,g/L,accepted,DEFC-0001,M,,58,2026-11-04 09:15,ALB,=,32,
+reports/report_0002.pdf,C-reactive protein,mg/L,accepted,DEFC-0002,F,,27,2026-11-04 10:30,CRP,=,41,viral chest infection pattern
+reports/report_0002.pdf,Procalcitonin,ng/mL,accepted,DEFC-0002,F,,27,2026-11-04 10:30,PCT,=,0.08,
+reports/report_0003.pdf,Pleural fluid ADA,U/L,accepted,DEFC-0003,M,,46,2026-11-04 11:00,ADA_PF,=,74,tuberculous pleurisy pattern
+reports/report_0003.pdf,CRP,mg/L,accepted,DEFC-0003,M,,46,2026-11-04 11:00,CRP,=,48,
+reports/report_0003.pdf,PCT,ng/mL,accepted,DEFC-0003,M,,46,2026-11-04 11:00,PCT,=,0.11,
+reports/report_0003.pdf,Albumin,g/L,accepted,DEFC-0003,M,,46,2026-11-04 11:00,ALB,=,30,
+reports/slip_0001.txt,CRP,mg/dL,accepted,DEFC-0004,F,,63,2026-11-04 13:20,CRP,=,126.0,"printed in mg/dL, stored as 126.0 mg/L"
+reports/slip_0001.txt,PCT,µg/L,accepted,DEFC-0004,F,,63,2026-11-04 13:20,PCT,=,0.92,"printed in µg/L, the same as ng/mL"
+reports/slip_0002.txt,CRP,mg/L,accepted,DEFC-0005,M,,35,2026-11-04 14:05,CRP,=,2.1,control: nothing raised
+reports/slip_0002.txt,PCT,ng/mL,accepted,DEFC-0005,M,,35,2026-11-04 14:05,PCT,=,0.04,
+tb_clinic.csv,GeneXpert MTB/RIF [result],,accepted,DEFC-0006,M,,39,2026-11-05 09:00,XPERT,=,2,"printed ""MTB DETECTED HIGH; RIF Resistance NOT DETECTED""; pulmonary TB, rifampicin-susceptible; procalcitonin low, as TB doesn't raise it"
+tb_clinic.csv,Sputum AFB smear [result],,accepted,DEFC-0006,M,,39,2026-11-05 09:00,AFB,=,5,"printed ""3+""; pulmonary TB, rifampicin-susceptible; procalcitonin low, as TB doesn't raise it"
+tb_clinic.csv,CRP [mg/L],,accepted,DEFC-0006,M,,39,2026-11-05 09:00,CRP,=,62,"printed ""62""; pulmonary TB, rifampicin-susceptible; procalcitonin low, as TB doesn't raise it"
+tb_clinic.csv,Procalcitonin [ng/mL],,accepted,DEFC-0006,M,,39,2026-11-05 09:00,PCT,=,0.14,"printed ""0.14""; pulmonary TB, rifampicin-susceptible; procalcitonin low, as TB doesn't raise it"
+tb_clinic.csv,GeneXpert MTB/RIF [result],,accepted,DEFC-0007,F,,44,2026-11-05 09:20,XPERT,=,4,"printed ""MTB DETECTED MEDIUM; RIF Resistance DETECTED""; rifampicin-resistant TB: a critical result"
+tb_clinic.csv,Sputum AFB smear [result],,accepted,DEFC-0007,F,,44,2026-11-05 09:20,AFB,=,4,"printed ""2+""; rifampicin-resistant TB: a critical result"
+tb_clinic.csv,GeneXpert MTB/RIF [result],,accepted,DEFC-0008,M,,67,2026-11-05 09:40,XPERT,=,1,"printed ""MTB NOT DETECTED""; smear positive, GeneXpert negative"
+tb_clinic.csv,Sputum AFB smear [result],,accepted,DEFC-0008,M,,67,2026-11-05 09:40,AFB,=,2,"printed ""Scanty 4""; smear positive, GeneXpert negative"
+tb_clinic.csv,GeneXpert MTB/RIF [result],,needs_review,DEFC-0009,F,,31,2026-11-05 10:00,XPERT,,,"printed ""ERROR""; the GeneXpert run failed: to review, repeat the test"
+tb_clinic.csv,Sputum AFB smear [result],,accepted,DEFC-0009,F,,31,2026-11-05 10:00,AFB,=,1,"printed ""Negative""; the GeneXpert run failed: to review, repeat the test"
+tb_clinic.csv,GeneXpert MTB/RIF [result],,accepted,DEFC-0009,F,,31,2026-11-07 10:00,XPERT,=,1,"printed ""MTB NOT DETECTED""; the repeat, two days later"
+tb_clinic.csv,GeneXpert MTB/RIF [result],,accepted,DEFC-0010,M,,52,2026-11-05 10:20,XPERT,=,3,"printed ""MTB DETECTED LOW; RIF Resistance INDETERMINATE""; rifampicin result indeterminate: abnormal, not critical"
+tb_clinic.csv,Sputum AFB smear [result],,accepted,DEFC-0010,M,,52,2026-11-05 10:20,AFB,=,3,"printed ""1+""; rifampicin result indeterminate: abnormal, not critical"
