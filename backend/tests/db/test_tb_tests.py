@@ -84,7 +84,7 @@ def test_each_pattern_raises_its_comments(db, seed_user, tmp_path):
     }
 
 
-def test_coded_results_get_no_change_or_trend_check_and_the_chart_never_opens_on_one(db, seed_user, tmp_path):
+def test_coded_results_get_no_change_or_trend_check_and_the_chart_opens_on_one_only_without_numbers(db, seed_user, tmp_path):
     _upload(db, seed_user, tmp_path)
     save_upload(db, "tb-later.csv", (
         "patient_ref,sex,dob,age,collected_at,test,value,unit,ref_range\n"
@@ -94,7 +94,14 @@ def test_coded_results_get_no_change_or_trend_check_and_the_chart_never_opens_on
     flag_types = db.scalars(select(Flag.flag_type).join(TestResult).join(Biomarker, TestResult.biomarker_id == Biomarker.id)
                             .where(Biomarker.code == "AFB")).all()
     assert set(flag_types) == {"range"}  # 2+ then Negative: no "significant change"
-    assert clinical.most_serious_test(db, _patient_id(db, "TB-0001")) is None  # only coded results
+    # Only coded results: the chart opens on the most serious finding, GeneXpert's "MTB detected",
+    # not on the later negative smear (D-155).
+    assert clinical.most_serious_test(db, _patient_id(db, "TB-0001")) == "XPERT"
+    save_upload(db, "tb-numbers.csv", (
+        "patient_ref,sex,dob,age,collected_at,test,value,unit,ref_range\n"
+        "TB-0001,M,,34,2026-11-09 10:00,Sodium,140,mmol/L,\n").encode(), seed_user,
+        today=date(2026, 11, 10), settings=Settings(upload_dir=tmp_path))
+    assert clinical.most_serious_test(db, _patient_id(db, "TB-0001")) == "NA"  # a number comes first, even a normal one
 
 
 def test_thresholds_for_a_coded_test_are_refused(ref):

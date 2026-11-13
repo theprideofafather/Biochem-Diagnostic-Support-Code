@@ -168,17 +168,21 @@ def latest_results(session: Session, patient_id: int) -> list[ResultOut]:
 
 
 def most_serious_test(session: Session, patient_id: int) -> str | None:
-    """The test the chart opens on: that of the patient's most serious latest result (critical, then
-    high or low, then normal, then no range), the first in panel and display order on a tie. The
+    """The test the chart opens on: that of the patient's most serious latest numeric result (critical,
+    then high or low, then normal, then no range), the first in panel and display order on a tie;
+    with no numeric result, that of the most serious coded one. None only for no results at all. The
     server chooses it so the page can ask for the chart with the summary, not after it (D-088)."""
     def seriousness(r: ResultOut) -> int:
         return 3 if r.range_status in CRITICAL else 2 if r.range_status in FLAGGED else int(r.range_status == Status.NORMAL)
 
-    # A coded result (D-145) is a finding, not a point on a line, so the chart never opens on one.
-    latest = [r for r in latest_results(session, patient_id) if r.answer is None]
+    # A coded result (D-145) is a finding, not a point on a line, so the chart opens on a number when
+    # the patient has one; a patient with only coded results opens on the most serious finding, which
+    # the page lists rather than draws (D-155).
+    latest = latest_results(session, patient_id)
     panels = list(Panel)
     first = min(latest, default=None,
-                key=lambda r: (-seriousness(r), panels.index(r.biomarker.panel), r.biomarker.display_order))
+                key=lambda r: (r.answer is not None, -seriousness(r), panels.index(r.biomarker.panel),
+                               r.biomarker.display_order))
     return first.biomarker.code if first else None
 
 

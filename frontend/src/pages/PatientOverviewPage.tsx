@@ -123,21 +123,21 @@ function AssistantSection({ patientId }: { patientId: number }) {
     <section aria-labelledby="ai-assistant" className="mt-10">
       <h2 id="ai-assistant" className="mb-2 text-lg font-bold">AI assistant</h2>
       <div className="surface overflow-hidden">
+        {/* Icon, text and button share one grid: on a phone the button sits under the text, lined up with
+            it rather than with the icon; from tablet width it moves to the right of the text. */}
         <div data-on-stain
-             className="flex flex-wrap items-center gap-x-6 gap-y-4 bg-stain bg-[radial-gradient(ellipse_at_100%_0%,rgb(52_70_168/0.55),transparent_60%)] px-5 py-5 text-paper sm:px-6">
-          <div className="flex min-w-0 flex-1 basis-80 items-start gap-4">
-            <AiMark className="size-11 bg-paper/10 ring-1 ring-paper/25" />
-            <div className="min-w-0">
-              <p className="text-lg font-bold leading-snug">Ask about this patient's results</p>
-              <p className="mt-1 max-w-[66ch] text-sm leading-relaxed text-stain-soft">
-                It suggests conditions the results are consistent with and answers follow-up questions.
-                Its answers are AI suggestions, not a diagnosis, and it never suggests treatment.
-              </p>
-            </div>
+             className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-4 gap-y-4 bg-stain bg-[radial-gradient(ellipse_at_100%_0%,rgb(52_70_168/0.55),transparent_60%)] px-5 py-5 text-paper sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:px-6">
+          <AiMark className="size-11 bg-paper/10 ring-1 ring-paper/25" />
+          <div className="min-w-0">
+            <p className="text-lg font-bold leading-snug">Ask about this patient's results</p>
+            <p className="mt-1 max-w-[66ch] text-sm leading-relaxed text-stain-soft">
+              It suggests conditions the results are consistent with and answers follow-up questions.
+              Its answers are AI suggestions, not a diagnosis, and it never suggests treatment.
+            </p>
           </div>
           {!open && (
             <button type="button" onClick={() => setOpen(true)}
-                    className="min-h-11 shrink-0 rounded-control bg-paper px-5 font-bold text-stain hover:bg-methylene-wash">
+                    className="col-start-2 min-h-11 justify-self-start rounded-control bg-paper px-5 font-bold text-stain hover:bg-methylene-wash sm:col-start-3 sm:ml-2 sm:self-center">
               Ask the AI assistant
             </button>
           )}
