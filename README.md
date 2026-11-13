@@ -36,7 +36,7 @@ All data in this zip is invented. No real patient appears anywhere.
 
 | Suite | Result |
 |---|---|
-| Backend, pytest | **903 passed**, 0 failed |
+| Backend, pytest | **918 passed**, 0 failed |
 | Frontend, Vitest | **105 passed**, 0 failed |
 | Frontend production build | Succeeds |
 

@@ -371,7 +371,7 @@ def test_patient_under_18_is_out_of_scope(ref):
     outcome = set_aside(raw(age="17"), ref)
 
     assert outcome.kind is SetAsideKind.OUT_OF_SCOPE
-    assert "D-019" in outcome.reason
+    assert "children's reference ranges are not configured" in outcome.reason
 
 
 def test_patient_aged_18_is_accepted(ref):

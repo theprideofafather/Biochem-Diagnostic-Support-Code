@@ -237,7 +237,7 @@ def normalise_record(
         return SetAsideRecord(
             raw,
             SetAsideKind.OUT_OF_SCOPE,
-            f"Patient is {shown}; children's reference ranges are not configured (D-019).",
+            f"Patient is {shown}; children's reference ranges are not configured.",
         )
 
     if ref.is_coded(alias.biomarker_code):

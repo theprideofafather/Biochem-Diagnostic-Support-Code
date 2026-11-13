@@ -272,7 +272,7 @@ def test_a_changed_guidance_rule_needs_a_later_check_date(db, admin, tmp_path):
     with pytest.raises(ValueError, match="R1_CRP_ABOVE_100.*not after"):
         seed_reference_data(db, tmp_path / "seeds", admin, update_rules=True)
 
-    document["checked_on"] = "2026-11-11"
+    document["checked_on"] = "2026-12-01"
     path.write_text(json.dumps(document), encoding="utf-8")
     report = seed_reference_data(db, tmp_path / "seeds", admin, update_rules=True)
     assert report.rules_replaced == 1

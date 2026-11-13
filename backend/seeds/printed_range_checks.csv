@@ -1,2 +1,2 @@
 biomarker_code,measured_as,from_unit,max_printed_upper,reason,source
-UREA,standard,mg/dL,28,"Possibly BUN mislabelled as urea: the printed reference range ends at or below 28 mg/dL, as BUN ranges do (20–26 mg/dL); urea ranges in mg/dL end at 36–50.","Tietz Fundamentals of Clinical Chemistry, 8th Ed.; Randox/Agappe urea inserts. Stage 3 sheet A2, consulting MLS (Chemical Pathology), 2026-10-28 (D-047)"
+UREA,standard,mg/dL,28,"Possibly BUN mislabelled as urea: the printed reference range ends at or below 28 mg/dL, as BUN ranges do (20–26 mg/dL); urea ranges in mg/dL end at 36–50.","Tietz Fundamentals of Clinical Chemistry, 8th Ed.; Randox/Agappe urea inserts. Stage 3 sheet A2, consulting MLS (Chemical Pathology)"

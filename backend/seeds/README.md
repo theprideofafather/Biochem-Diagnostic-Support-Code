@@ -37,9 +37,9 @@ Keeping them as files means every change is version-controlled and can be review
   (D-029). Cholesterol and LDL stay at one place while the cut-offs they are checked against are
   written to one place (5.2, 3.4); see D-023.
 - **Conversion factors** are derived from molar masses, as shown in each `source`. The expert
-  response confirmed every factor (D-029). Rows marked "Tietz page still to cite" cite no page,
-  and none will be added: Tietz is cited without page or chapter numbers, which could not be
-  checked against the book (D-135). The urea-as-BUN check in `printed_range_checks.csv` dropped its
+  response confirmed every factor (D-029); those rows say "confirmed by the consulting scientist".
+  Tietz is cited without page or chapter numbers (D-135). Source and reason text shown to users
+  carries no decision numbers or dates; this README and DECISIONS.md keep the history (D-159). The urea-as-BUN check in `printed_range_checks.csv` dropped its
   page number too (D-137).
 - **LOINC codes are blank** until each one has been checked on loinc.org.
 - **Reference ranges** (`reference_ranges.csv`) are the consulting scientist's Stage 2 adult
@@ -80,7 +80,8 @@ Keeping them as files means every change is version-controlled and can be review
   trend check. Its range is a cut-off on the ranks: GeneXpert 2 and above (MTB detected) is
   abnormal and 4 (rifampicin resistance detected) critical; smear 2 and above (scanty or more) is
   abnormal. `coded_answer_names.csv` lists the wordings: matching ignores case and punctuation and
-  the GeneXpert level words (trace, very low, low, medium, high), and is otherwise exact. A wording
+  the GeneXpert level words (very low, low, medium, high), and is otherwise exact; "trace" (Xpert
+  Ultra only) goes to review. A wording
   can instead name a reason to review, for an invalid run or a result missing its rifampicin part
   or its grade.
 - **Changing a guidance rule**: as for an expert rule, but the date to move on is `checked_on`.

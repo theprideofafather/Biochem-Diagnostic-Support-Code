@@ -11,6 +11,8 @@ from app.config import Settings
 from app.models import (
     AuditEntry,
     Biomarker,
+    Insight,
+    InsightRule,
     LabReport,
     Patient,
     QuarantinedRecord,
@@ -208,9 +210,9 @@ def _reviewed(db, stored):
         # A known adult's age mistyped as 15: the critical potassium must not hide as a child's (R11-01).
         ("PT-0001,F,1972-10-21,54,2026-10-22,ALT,40,U/L", "PT-0001,F,,15,2026-10-21,K,7.1,mmol/L",
          "(born 1972-10-21; age 54 on 2026-10-22)"),
-        # The same report again, in a different file.
-        ("PT-0001,F,,54,2026-10-20,ALT,40,U/L", "PT-0001,F,,54,2026-10-20,ALT,40,U/L\nPT-0002,M,,40,2026-10-20,K,4,mmol/L",
-         "already has a report collected at 2026-10-20 00:00:00"),
+        # The same test of the same report again, in a different file, with another value (review 71, C-01).
+        ("PT-0001,F,,54,2026-10-20,ALT,40,U/L", "PT-0001,F,,54,2026-10-20,ALT,41,U/L\nPT-0002,M,,40,2026-10-20,K,4,mmol/L",
+         "already has a different ALT result in the report collected at 2026-10-20 00:00:00"),
     ],
 )
 def test_a_second_file_that_disagrees_with_what_is_stored_goes_to_review(db, upload, first, second, reason):
@@ -233,6 +235,48 @@ def test_a_second_file_that_agrees_adds_reports_and_fills_in_the_date_of_birth(d
     patient = db.scalar(select(Patient).where(Patient.anon_ref == "PT-0001"))
     assert patient.date_of_birth == date(1972, 10, 21)
     assert db.scalar(select(func.count()).select_from(LabReport).where(LabReport.patient_id == patient.id)) == 2
+
+
+def _report_tests(db, patient_ref):
+    return db.execute(select(LabReport.id, Biomarker.code).join(Patient).join(TestResult).join(Biomarker)
+                      .where(Patient.anon_ref == patient_ref).order_by(Biomarker.code)).all()
+
+
+def test_a_corrected_row_joins_its_report_already_stored(db, upload):
+    # The AST row had no unit, so it went to review; the scientist uploads the corrected row (review 71, C-01).
+    first = upload(HEADER + "PT-0001,F,,54,2026-10-20,ALT,40,U/L\nPT-0001,F,,54,2026-10-20,AST,30,\n", filename="first.csv")
+    assert (first.accepted_count, first.quarantined_count) == (1, 1)
+
+    second = upload(HEADER + "PT-0001,F,,54,2026-10-20,AST,30,U/L\n", filename="second.csv")
+
+    assert (second.status, second.accepted_count, second.quarantined_count) == (UploadStatus.PARSED, 1, 0)
+    (report_a, alt), (report_b, ast) = _report_tests(db, "PT-0001")
+    assert (alt, ast) == ("ALT", "AST") and report_a == report_b  # one report, both results
+
+
+def test_the_corrected_whole_file_stores_the_fixed_row_and_closes_the_rest_as_already_stored(db, upload):
+    upload(HEADER + "PT-0001,F,,54,2026-10-20,ALT,40,U/L\nPT-0001,F,,54,2026-10-20,AST,30,\n", filename="first.csv")
+
+    second = upload(HEADER + "PT-0001,F,,54,2026-10-20,ALT,40,U/L\nPT-0001,F,,54,2026-10-20,AST,30,U/L\n",
+                    filename="corrected.csv")
+
+    assert (second.status, second.accepted_count, second.duplicate_count, second.quarantined_count) == (
+        UploadStatus.PARSED, 1, 1, 0)
+    (closed,) = _set_aside(db, second)
+    assert closed.status is QuarantineStatus.CLOSED
+    assert closed.reason.startswith("Already stored in the report collected at")
+    assert [code for _, code in _report_tests(db, "PT-0001")] == ["ALT", "AST"]
+
+
+def test_a_report_that_gains_a_result_gains_only_the_new_comments(db, upload):
+    upload(HEADER + "PT-0001,F,,54,2026-10-20,ALT,88,U/L\nPT-0001,F,,54,2026-10-20,EGFR,45,mL/min/1.73m2\n"
+           "PT-0001,F,,54,2026-10-20,AST,70,\n", filename="first.csv")
+
+    upload(HEADER + "PT-0001,F,,54,2026-10-20,AST,70,U/L\n", filename="second.csv")
+
+    codes = db.scalars(select(InsightRule.code).join(Insight).join(LabReport).join(Patient)
+                       .where(Patient.anon_ref == "PT-0001").order_by(InsightRule.code)).all()
+    assert codes == ["D1_HEPATOCELLULAR", "D4_EGFR_BELOW_60"]  # D1 now that AST is in; D4 not raised twice
 
 
 def test_two_wide_lines_for_one_patient_and_time_go_to_review(db, upload):
@@ -296,3 +340,16 @@ def test_today_is_the_date_in_lagos_not_on_the_server():
     from app.services.uploads import lab_today
 
     assert lab_today(Settings(), now=datetime(2026, 10, 28, 23, 30, tzinfo=timezone.utc)) == date(2026, 10, 29)
+
+
+def test_a_childs_row_that_would_be_critical_for_an_adult_goes_to_review(db, upload):
+    # A new patient's age mistyped as a child's (7 for 70) must not hide a critical potassium (review 71, C-02).
+    stored = upload(HEADER + "PT-0001,F,,7,2026-10-20,K,7.1,mmol/L\nPT-0002,F,,7,2026-10-20,K,4.2,mmol/L\n")
+
+    critical, normal = _set_aside(db, stored)
+    assert (critical.kind, critical.status) == (SetAsideKind.NEEDS_REVIEW, QuarantineStatus.PENDING)
+    assert critical.reason == ("Patient is 7; children's reference ranges are not configured. "
+                               "Read with adult limits it could be critical, so check the age.")
+    assert critical.critical_reason
+    assert (normal.kind, normal.status) == (SetAsideKind.OUT_OF_SCOPE, QuarantineStatus.CLOSED)
+    assert (stored.quarantined_count, stored.out_of_scope_count) == (1, 1)

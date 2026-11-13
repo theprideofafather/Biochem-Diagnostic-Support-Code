@@ -2,8 +2,9 @@
 (FR-ING-1 to FR-ING-8). The caller owns the transaction, so either all of it is stored or none.
 
 On top of the checks within one file (D-025, D-037), this adds the checks only the database can
-make, across uploads (D-040): a patient already stored must agree with the new file, and a report
-already stored is not stored twice. Results failing either go to review with the reason.
+make, across uploads (D-040): a patient already stored must agree with the new file, and a result
+already stored is not stored twice. Results failing either go to review with the reason; a new test
+for a report already stored joins that report.
 """
 
 import hashlib
@@ -36,7 +37,7 @@ from app.ingestion.pipeline import (
     ingest_text_slip,
 )
 from app.ingestion.records import AcceptedResult, IngestionResult, SetAsideKind, SetAsideRecord
-from app.ingestion.reference_data import ReferenceData, normalise_unit
+from app.ingestion.reference_data import ReferenceData, normalise_name, normalise_unit
 from app.models import (
     Biomarker,
     Comparator,
@@ -192,25 +193,46 @@ def _store(session: Session, upload: Upload, result: IngestionResult, ref: Refer
         if ages_conflict:
             age_conflict.add(patient_ref)
 
-    # A report already stored from an earlier upload is not stored twice.
-    report_problem: dict[tuple[str, datetime], str] = {}
+    # A report already stored from an earlier upload takes the tests it doesn't hold yet, so a row
+    # corrected after review joins its report. A test it already holds is not stored twice: the same
+    # result is closed as already stored, a different one goes to review (review 71, C-01).
+    biomarker_ids = dict(session.execute(select(Biomarker.code, Biomarker.id)).all())
+    held: dict[tuple[int, int], TestResult] = {
+        (r.report_id, r.biomarker_id): r for r in session.scalars(select(TestResult).where(
+            TestResult.report_id.in_([r.id for reports in stored_reports.values() for r in reports])))}
+    report_problem: dict[tuple[str, datetime, str], str] = {}
+    already_stored: dict[tuple[str, datetime, str], str] = {}
+    existing_reports: dict[tuple[str, datetime], LabReport] = {}
     for accepted in result.accepted:
         stored = stored_patients.get(accepted.patient_ref)
         when = accepted.collected_at.replace(tzinfo=lab_tz)
         earlier = stored and next((r for r in stored_reports[stored.id] if r.collected_at == when), None)
-        if earlier:
-            report_problem[(accepted.patient_ref, accepted.collected_at)] = (
-                f"Patient {accepted.patient_ref} already has a report collected at {accepted.collected_at} "
-                f"(upload {earlier.upload_id}).")
+        if not earlier:
+            continue
+        key = (accepted.patient_ref, accepted.collected_at, accepted.biomarker_code)
+        same_test = held.get((earlier.id, biomarker_ids[accepted.biomarker_code]))
+        where = f"the report collected at {accepted.collected_at} (upload {earlier.upload_id})"
+        if same_test is None:
+            existing_reports[(accepted.patient_ref, accepted.collected_at)] = earlier
+        elif same_test.value == accepted.value and str(same_test.comparator) == accepted.comparator:
+            already_stored[key] = f"Already stored in {where}."
+        else:
+            report_problem[key] = (f"Patient {accepted.patient_ref} already has a different "
+                                   f"{accepted.raw.test_name.strip()} result in {where}.")
 
-    def problem(patient_ref: str, collected_at: datetime | str) -> str | None:
-        return patient_problem.get(patient_ref) or report_problem.get((patient_ref, collected_at))
+    def problem(patient_ref: str, collected_at: datetime | str, code: str | None) -> str | None:
+        return patient_problem.get(patient_ref) or report_problem.get((patient_ref, collected_at, code))
 
+    codes = dict(session.execute(select(Biomarker.id, Biomarker.code)).all())
+    ranges = {codes[biomarker_id]: rows for biomarker_id, rows in active_ranges(session).items()}
     kept, set_aside = [], []
     for accepted in result.accepted:
-        reason = problem(accepted.patient_ref, accepted.collected_at)
+        key = (accepted.patient_ref, accepted.collected_at, accepted.biomarker_code)
+        reason = problem(*key)
         if reason:
             set_aside.append(SetAsideRecord(accepted.raw, SetAsideKind.NEEDS_REVIEW, reason))
+        elif key in already_stored:
+            set_aside.append(SetAsideRecord(accepted.raw, SetAsideKind.DUPLICATE, already_stored[key]))
         else:
             kept.append(accepted)
     for record in result.set_aside:
@@ -218,21 +240,24 @@ def _store(session: Session, upload: Upload, result: IngestionResult, ref: Refer
         reason = None
         if record.kind is SetAsideKind.DUPLICATE:
             # Its kept copy goes to review, so it can't stay closed as "kept once" (R11-02).
-            reason = problem(patient_ref, parse_collected_at(record.raw.collected_at, today))
+            alias = ref.aliases.get(normalise_name(record.raw.test_name))
+            reason = problem(patient_ref, parse_collected_at(record.raw.collected_at, today),
+                             alias.biomarker_code if alias else None)
         elif hidden_as_child(record, ref) and patient_ref in age_conflict:
             # Only when the ages conflict can a child's row be an adult's; a sex conflict alone
             # leaves a genuine childhood visit out of scope, as within one file (Gemini review 12, R12-01).
             reason = patient_problem[patient_ref]
+        elif hidden_as_child(record, ref) and possible_critical(record.raw, ref, ranges):
+            # An age mistyped as a child's (7 for 70) must not hide a critical result (review 71, C-02).
+            reason = f"{record.reason} Read with adult limits it could be critical, so check the age."
         set_aside.append(record if reason is None else SetAsideRecord(record.raw, SetAsideKind.NEEDS_REVIEW, reason))
     set_aside.sort(key=lambda r: r.raw.source_row)
 
     # A date of birth may sit only on a row set aside, e.g. an out-of-scope test (Gemini review 13, R13-05).
     file_dobs = {ref_: dob for ref_, rows in file_rows.items()
                  if (dob := next((r.date_of_birth for r in rows if r.date_of_birth), None))}
-    analysis = _store_results(session, upload, kept, stored_patients, stored_reports, file_dobs, lab_tz)
+    analysis = _store_results(session, upload, kept, stored_patients, stored_reports, existing_reports, file_dobs, lab_tz)
     # A record sent to review is still checked for a critical value, every way it could be read (D-078).
-    codes = dict(session.execute(select(Biomarker.id, Biomarker.code)).all())
-    ranges = {codes[biomarker_id]: rows for biomarker_id, rows in active_ranges(session).items()}
     for record in set_aside:
         closed = record.kind is not SetAsideKind.NEEDS_REVIEW
         session.add(QuarantinedRecord(
@@ -284,8 +309,8 @@ def _disagreements(stored: Patient, reports: list[LabReport], rows: list[Patient
 
 
 def _store_results(session: Session, upload: Upload, kept: list[AcceptedResult], stored_patients: dict[str, Patient],
-                   stored_reports: dict[int, list[LabReport]], file_dobs: dict[str, date],
-                   lab_tz: ZoneInfo) -> dict[str, int]:
+                   stored_reports: dict[int, list[LabReport]], existing_reports: dict[tuple[str, datetime], LabReport],
+                   file_dobs: dict[str, date], lab_tz: ZoneInfo) -> dict[str, int]:
     biomarker_ids = {code: biomarker_id for code, biomarker_id in session.execute(select(Biomarker.code, Biomarker.id))}
     conversion_ids = {
         (code, measured_as, normalise_unit(from_unit)): conversion_id
@@ -295,7 +320,10 @@ def _store_results(session: Session, upload: Upload, kept: list[AcceptedResult],
     }
 
     patients = dict(stored_patients)
-    reports: dict[tuple[str, datetime], LabReport] = {}
+    # A stored report that gains a test is analysed again with the new reports (review 71, C-01).
+    reports: dict[tuple[str, datetime], LabReport] = {
+        key: report for key, report in existing_reports.items() if any(
+            (a.patient_ref, a.collected_at) == key for a in kept)}
     for accepted in kept:
         patient = patients.get(accepted.patient_ref)
         if patient is None:

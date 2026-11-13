@@ -27,9 +27,15 @@ def test_a_synthetic_file_is_stored_exactly_as_the_answer_key_says(db, seed_user
                          today=date(2026, 10, 28), settings=Settings(upload_dir=tmp_path / "uploads"))
 
     expected = Counter(row["expected"] for row in key)
+    # The key scores the parser. Saving adds one check only the database can make: a child's row
+    # that would be critical for an adult goes to review, in case the age is mistyped (review 71, C-02).
+    records = db.scalars(select(QuarantinedRecord).where(QuarantinedRecord.upload_id == upload.id)).all()
+    age_checks = [r for r in records if r.reason.endswith("so check the age.")]
+    assert all(r.critical_reason for r in age_checks)
+    assert len(age_checks) <= sum(row["expected"] == "out_of_scope" for row in key)
     assert (upload.accepted_count, upload.quarantined_count, upload.out_of_scope_count, upload.duplicate_count) == (
-        expected["accepted"], expected["needs_review"] - _shape_fault_extra(key), expected["out_of_scope"],
-        expected["duplicate"])
+        expected["accepted"], expected["needs_review"] - _shape_fault_extra(key) + len(age_checks),
+        expected["out_of_scope"] - len(age_checks), expected["duplicate"])
     stored = Counter(db.execute(
         select(Patient.anon_ref, Biomarker.code, TestResult.comparator, TestResult.value)
         .join(LabReport, TestResult.report_id == LabReport.id).join(Patient).join(Biomarker)
@@ -37,7 +43,6 @@ def test_a_synthetic_file_is_stored_exactly_as_the_answer_key_says(db, seed_user
     assert stored == Counter(
         (row["patient_ref"], row["biomarker_code"], row["comparator"], Decimal(row["value"]))
         for row in key if row["expected"] == "accepted")
-    records = db.scalars(select(QuarantinedRecord).where(QuarantinedRecord.upload_id == upload.id)).all()
     assert len(records) == len(key) - expected["accepted"] - _shape_fault_extra(key)
 
 

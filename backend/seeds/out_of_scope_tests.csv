@@ -1,60 +1,60 @@
 name,reason
-Direct bilirubin,Not in proposal §5 panels; possible extension (D-012)
-"Bilirubin, direct",Not in proposal §5 panels; possible extension (D-012)
-Bilirubin direct,Not in proposal §5 panels; possible extension (D-012)
-Conjugated bilirubin,Not in proposal §5 panels; possible extension (D-012)
-Indirect bilirubin,Not in proposal §5 panels
-Total protein,Not in proposal §5 panels
-Globulin,Not in proposal §5 panels
-A/G ratio,Not in proposal §5 panels
-GGT,Not in proposal §5 panels
-Calcium,Not in proposal §5 panels
-Phosphate,Not in proposal §5 panels
-Magnesium,Not in proposal §5 panels
-Uric acid,Not in proposal §5 panels
-VLDL,Not in proposal §5 panels
-D.Bil,Not in proposal §5 panels; possible extension (D-012)
-D-Bil,Not in proposal §5 panels; possible extension (D-012)
-D. Bilirubin,Not in proposal §5 panels; possible extension (D-012)
-CBIL,Not in proposal §5 panels; possible extension (D-012)
-I.Bil,Not in proposal §5 panels
-Unconjugated bilirubin,Not in proposal §5 panels
-T. Protein,Not in proposal §5 panels
-TP,Not in proposal §5 panels
-GLOB,Not in proposal §5 panels
-Albumin/globulin ratio,Not in proposal §5 panels
-Gamma-GT,Not in proposal §5 panels
-γ-GT,Not in proposal §5 panels
-Gamma-GT (GGT),Not in proposal §5 panels; name from held-out template 6 added after the held-out run (D-094)
-GGT (Gamma-GT),Not in proposal §5 panels; the same name the other way round (D-094)
-UA,Not in proposal §5 panels
-Serum uric acid,Not in proposal §5 panels
-Ca,Not in proposal §5 panels
-Ca2+,Not in proposal §5 panels
-Calcium (Total),Not in proposal §5 panels
-Total calcium,Not in proposal §5 panels
-Inorganic phosphate,Not in proposal §5 panels
-PO4,Not in proposal §5 panels
-Phos,Not in proposal §5 panels
-Anion gap,Calculated from other results; not in proposal §5 panels
-VLDL-C,Calculated from other results; not in proposal §5 panels
-VLDL cholesterol,Calculated from other results; not in proposal §5 panels
-Non-HDL cholesterol,Calculated from other results; not in proposal §5 panels
-Coronary risk ratio,Calculated from other results; not in proposal §5 panels
-Coronary Risk Ratio (TC/HDL),Calculated from other results; not in proposal §5 panels
-Castelli index,Calculated from other results; not in proposal §5 panels
-TC/HDL ratio,Calculated from other results; not in proposal §5 panels
-LDL/HDL ratio,Calculated from other results; not in proposal §5 panels
-2HPP,Post-prandial glucose is not in proposal §5 panels
-2-Hr PP,Post-prandial glucose is not in proposal §5 panels
-2 Hours Post-Prandial Glucose,Post-prandial glucose is not in proposal §5 panels
-2 Hours Post-Prandial (2HPP),Post-prandial glucose is not in proposal §5 panels
-ADA,Specimen not stated; only pleural fluid ADA is covered (D-143)
-Adenosine deaminase,Specimen not stated; only pleural fluid ADA is covered (D-143)
-hs-CRP,"High-sensitivity CRP is used for cardiovascular risk, with different cut-offs (D-143)"
-hsCRP,"High-sensitivity CRP is used for cardiovascular risk, with different cut-offs (D-143)"
-High-sensitivity CRP,"High-sensitivity CRP is used for cardiovascular risk, with different cut-offs (D-143)"
-Xpert MTB/RIF Ultra,"Ultra reports ""trace"" results, which need their own interpretation (D-145)"
-GeneXpert Ultra,"Ultra reports ""trace"" results, which need their own interpretation (D-145)"
-TB culture,Culture results are not covered (D-145)
-Sputum culture,Culture results are not covered (D-145)
+Direct bilirubin,Outside the panels covered; a possible extension
+"Bilirubin, direct",Outside the panels covered; a possible extension
+Bilirubin direct,Outside the panels covered; a possible extension
+Conjugated bilirubin,Outside the panels covered; a possible extension
+Indirect bilirubin,Outside the panels covered
+Total protein,Outside the panels covered
+Globulin,Outside the panels covered
+A/G ratio,Outside the panels covered
+GGT,Outside the panels covered
+Calcium,Outside the panels covered
+Phosphate,Outside the panels covered
+Magnesium,Outside the panels covered
+Uric acid,Outside the panels covered
+VLDL,Outside the panels covered
+D.Bil,Outside the panels covered; a possible extension
+D-Bil,Outside the panels covered; a possible extension
+D. Bilirubin,Outside the panels covered; a possible extension
+CBIL,Outside the panels covered; a possible extension
+I.Bil,Outside the panels covered
+Unconjugated bilirubin,Outside the panels covered
+T. Protein,Outside the panels covered
+TP,Outside the panels covered
+GLOB,Outside the panels covered
+Albumin/globulin ratio,Outside the panels covered
+Gamma-GT,Outside the panels covered
+γ-GT,Outside the panels covered
+Gamma-GT (GGT),Outside the panels covered
+GGT (Gamma-GT),Outside the panels covered
+UA,Outside the panels covered
+Serum uric acid,Outside the panels covered
+Ca,Outside the panels covered
+Ca2+,Outside the panels covered
+Calcium (Total),Outside the panels covered
+Total calcium,Outside the panels covered
+Inorganic phosphate,Outside the panels covered
+PO4,Outside the panels covered
+Phos,Outside the panels covered
+Anion gap,Calculated from other results; outside the panels covered
+VLDL-C,Calculated from other results; outside the panels covered
+VLDL cholesterol,Calculated from other results; outside the panels covered
+Non-HDL cholesterol,Calculated from other results; outside the panels covered
+Coronary risk ratio,Calculated from other results; outside the panels covered
+Coronary Risk Ratio (TC/HDL),Calculated from other results; outside the panels covered
+Castelli index,Calculated from other results; outside the panels covered
+TC/HDL ratio,Calculated from other results; outside the panels covered
+LDL/HDL ratio,Calculated from other results; outside the panels covered
+2HPP,Post-prandial glucose is outside the panels covered
+2-Hr PP,Post-prandial glucose is outside the panels covered
+2 Hours Post-Prandial Glucose,Post-prandial glucose is outside the panels covered
+2 Hours Post-Prandial (2HPP),Post-prandial glucose is outside the panels covered
+ADA,Specimen not stated; only pleural fluid ADA is covered
+Adenosine deaminase,Specimen not stated; only pleural fluid ADA is covered
+hs-CRP,"High-sensitivity CRP is used for cardiovascular risk, with different cut-offs"
+hsCRP,"High-sensitivity CRP is used for cardiovascular risk, with different cut-offs"
+High-sensitivity CRP,"High-sensitivity CRP is used for cardiovascular risk, with different cut-offs"
+Xpert MTB/RIF Ultra,"Ultra reports ""trace"" results, which need their own interpretation"
+GeneXpert Ultra,"Ultra reports ""trace"" results, which need their own interpretation"
+TB culture,Culture results are not covered
+Sputum culture,Culture results are not covered

@@ -117,7 +117,7 @@ def test_an_insight_keeps_the_results_it_looked_at(rules):
     ({"biomarker": "XYZ", "status_in": ["high"]}, "Unknown biomarker"),
     ({"biomarker": "GLU_R", "status_in": ["critical_high"]}, "no insight rules"),  # D-014
     ({"biomarker": "K", "status_in": ["raised"]}, "Unknown status"),
-    ({"biomarker": "K", "value_above": "5"}, "Unknown or incomplete"),
+    ({"biomarker": "K", "value_over": "5"}, "Unknown or incomplete"),
     ({"biomarker": "K"}, "Unknown or incomplete"),
     ({"all": []}, "non-empty list"),
     ({"biomarker": "K", "value_at_least": "five"}, "number written as text"),
@@ -157,7 +157,30 @@ def test_an_uncertain_status_meets_no_status_condition(rules, code, facts):
     ({"biomarker": "GLU_F", "value_below": "Infinity"}, "number written as text"),
     ({"biomarker": "GLU_F", "value_at_least": "500"}, "outside GLU_F's plausible limits"),  # max 150
     ({"biomarker": "GLU_F", "value_below": "0.2"}, "outside GLU_F's plausible limits"),  # min 0.2
+    ({"biomarker": "CRP", "value_at_least": "20", "value_above": "20"}, "not both"),
+    ({"biomarker": "CRP", "value_below": "100", "value_at_most": "100"}, "not both"),
+    ({"biomarker": "CRP", "value_above": "100", "value_at_most": "20"}, "below its"),
+    ({"biomarker": "CRP", "value_above": "1000"}, "outside CRP's plausible limits"),  # max 1000: never met
 ])
 def test_value_bounds_must_be_text_and_in_order(ref, condition, message):
     with pytest.raises(ValueError, match=message):
         validate_condition(condition, ref.biomarkers)
+
+
+GUIDANCE = json.loads((SEEDS_DIR / "guidance_rules.json").read_text(encoding="utf-8"))
+CRP_RULES = {r["code"]: r["condition"] for r in GUIDANCE["rules"] if r["code"].startswith(("R1_", "R2_"))}
+
+
+@pytest.mark.parametrize(("crp", "expected"), [
+    ("19.9", set()),
+    ("20", {"R2_CRP_20_TO_100"}),
+    ("100", {"R2_CRP_20_TO_100"}),
+    ("100.05", {"R1_CRP_ABOVE_100"}),  # mg/L as printed keeps the lab's decimals (review 71, C-04)
+    (">100", {"R1_CRP_ABOVE_100"}),
+    ("<100", set()),  # could be 15 or 99: neither band is certain
+    ("150", {"R1_CRP_ABOVE_100"}),
+])
+def test_crp_bands_follow_nice_above_100_and_20_to_100(crp, expected):
+    comparator = crp[0] if crp[0] in "<>" else "="
+    fact = {"CRP": Fact("high", Decimal(crp.lstrip("<>")), comparator, "mg/L")}
+    assert {code for code, condition in CRP_RULES.items() if matches(condition, fact)} == expected

@@ -1,13 +1,13 @@
 {
- "checked_on": "2026-11-10",
- "note": "Respiratory and infection rules (D-143). Checked against the published guidance each rule cites; not expert-reviewed, so no reviewer is named. CRP is stored to one decimal place, so 'above 100 mg/L' is written as 100.1 or more. The tuberculosis rules (D-145) use the coded GeneXpert and smear results, matched on their status: abnormal is \"high\", critical is \"critical_high\".",
+ "checked_on": "2026-11-13",
+ "note": "Respiratory and infection rules (D-143). Checked against the published guidance each rule cites; not expert-reviewed, so no reviewer is named. The tuberculosis rules (D-145) use the coded GeneXpert and smear results, matched on their status: abnormal is \"high\", critical is \"critical_high\".",
  "rules": [
   {
    "code": "R1_CRP_ABOVE_100",
    "name": "CRP above 100 mg/L",
    "condition": {
     "biomarker": "CRP",
-    "value_at_least": "100.1"
+    "value_above": "100"
    },
    "message": "CRP is above 100 mg/L. In a patient with lower respiratory tract symptoms, NICE pneumonia guidance treats this level as supporting a bacterial infection such as pneumonia; interpret with the clinical picture and chest findings.",
    "source_reference": "NICE CG191, Pneumonia in adults: diagnosis and management (CRP bands: below 20, 20 to 100, above 100 mg/L in suspected lower respiratory tract infection)"
@@ -18,7 +18,7 @@
    "condition": {
     "biomarker": "CRP",
     "value_at_least": "20",
-    "value_below": "100.1"
+    "value_at_most": "100"
    },
    "message": "CRP is between 20 and 100 mg/L. In a patient with lower respiratory tract symptoms, NICE pneumonia guidance treats this band as uncertain: a bacterial infection is possible but not established; interpret with the clinical picture.",
    "source_reference": "NICE CG191, Pneumonia in adults: diagnosis and management (CRP bands: below 20, 20 to 100, above 100 mg/L in suspected lower respiratory tract infection)"

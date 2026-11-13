@@ -102,9 +102,12 @@ def _put_flag(session: Session, flag: Flag | None, result: TestResult, flag_type
 
 
 def add_insights(session: Session, reports: list[LabReport]) -> int:
-    """Evaluate every active, reviewed rule against each new report (FR-INS-2). Returns how many
+    """Evaluate every active, reviewed rule against each new report (FR-INS-2). A stored report that
+    gains a result keeps the comments it already has and gains only new ones. Returns how many
     insights were raised."""
     rules = active_rules(session)
+    raised_before = {(report_id, rule_id) for report_id, rule_id in session.execute(
+        select(Insight.report_id, Insight.rule_id).where(Insight.report_id.in_([report.id for report in reports])))}
     biomarkers = {b.id: b for b in session.scalars(select(Biomarker))}
     facts_by_report: dict[int, dict[str, Fact]] = {report.id: {} for report in reports}
     for r in session.scalars(select(TestResult).where(TestResult.report_id.in_(facts_by_report))):  # one query
@@ -115,7 +118,7 @@ def add_insights(session: Session, reports: list[LabReport]) -> int:
     for report in reports:
         facts = facts_by_report[report.id]
         for rule in rules:
-            if matches(rule.condition, facts):
+            if (report.id, rule.id) not in raised_before and matches(rule.condition, facts):
                 session.add(Insight(report_id=report.id, rule_id=rule.id, message=rule.message,
                                     evidence=evidence_for(rule.condition, facts) | {"rule_version": rule.version,
                                                                                     "source": rule.source_reference}))

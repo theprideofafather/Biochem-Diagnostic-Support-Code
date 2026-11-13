@@ -99,7 +99,9 @@ arrival order, oldest first.
 1. Read the file name, the record **exactly as read** (with its row or line), and the **Reason**.
 2. Correct the problem **in the source file** (or ask whoever produced it to). The system never
    edits a record for you, so that every stored value can be traced to a file.
-3. Upload the corrected file (section 1).
+3. Upload the corrected file (section 1), or a file holding only the corrected rows. A corrected
+   result joins its report; results already stored from the first upload are recognised and closed
+   as **already stored**, so they are not stored twice.
 4. Back in the review queue, press **Reject** on the old record, then **Reject record** in the
    dialog. It leaves the queue, marked as rejected by you.
 
