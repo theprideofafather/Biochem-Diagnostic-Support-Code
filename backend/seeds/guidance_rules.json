@@ -1,0 +1,124 @@
+{
+ "checked_on": "2026-11-10",
+ "note": "Respiratory and infection rules (D-143). Checked against the published guidance each rule cites; not expert-reviewed, so no reviewer is named. CRP is stored to one decimal place, so 'above 100 mg/L' is written as 100.1 or more. The tuberculosis rules (D-145) use the coded GeneXpert and smear results, matched on their status: abnormal is \"high\", critical is \"critical_high\".",
+ "rules": [
+  {
+   "code": "R1_CRP_ABOVE_100",
+   "name": "CRP above 100 mg/L",
+   "condition": {
+    "biomarker": "CRP",
+    "value_at_least": "100.1"
+   },
+   "message": "CRP is above 100 mg/L. In a patient with lower respiratory tract symptoms, NICE pneumonia guidance treats this level as supporting a bacterial infection such as pneumonia; interpret with the clinical picture and chest findings.",
+   "source_reference": "NICE CG191, Pneumonia in adults: diagnosis and management (CRP bands: below 20, 20 to 100, above 100 mg/L in suspected lower respiratory tract infection)"
+  },
+  {
+   "code": "R2_CRP_20_TO_100",
+   "name": "CRP 20 to 100 mg/L",
+   "condition": {
+    "biomarker": "CRP",
+    "value_at_least": "20",
+    "value_below": "100.1"
+   },
+   "message": "CRP is between 20 and 100 mg/L. In a patient with lower respiratory tract symptoms, NICE pneumonia guidance treats this band as uncertain: a bacterial infection is possible but not established; interpret with the clinical picture.",
+   "source_reference": "NICE CG191, Pneumonia in adults: diagnosis and management (CRP bands: below 20, 20 to 100, above 100 mg/L in suspected lower respiratory tract infection)"
+  },
+  {
+   "code": "R3_PCT_AT_LEAST_0_5",
+   "name": "Procalcitonin 0.5 ng/mL or higher",
+   "condition": {
+    "biomarker": "PCT",
+    "value_at_least": "0.50"
+   },
+   "message": "Procalcitonin is 0.5 ng/mL or higher. In published procalcitonin algorithms for lower respiratory tract infection, this level makes a bacterial infection likely; interpret with the clinical picture.",
+   "source_reference": "Christ-Crain M et al., Lancet 2004;363:600-7; Schuetz P et al. (ProHOSP), JAMA 2009;302(10):1059-66 (procalcitonin bands for lower respiratory tract infection: below 0.1, 0.1 to 0.25, 0.25 to 0.5, 0.5 ng/mL or higher)"
+  },
+  {
+   "code": "R4_CRP_RAISED_PCT_LOW",
+   "name": "CRP raised, procalcitonin below 0.25 ng/mL",
+   "condition": {
+    "all": [
+     {
+      "biomarker": "CRP",
+      "value_at_least": "20"
+     },
+     {
+      "biomarker": "PCT",
+      "value_below": "0.25"
+     }
+    ]
+   },
+   "message": "CRP is 20 mg/L or more but procalcitonin is below 0.25 ng/mL. A procalcitonin this low makes a typical bacterial infection less likely; consider a viral or non-infective cause. Procalcitonin does not rise with intracellular organisms, so a low value does not exclude tuberculosis.",
+   "source_reference": "Christ-Crain M et al., Lancet 2004;363:600-7; Schuetz P et al. (ProHOSP), JAMA 2009;302(10):1059-66 (procalcitonin bands for lower respiratory tract infection: below 0.1, 0.1 to 0.25, 0.25 to 0.5, 0.5 ng/mL or higher); Mayo Clinic Laboratories test catalog, Procalcitonin, Serum (PRCAL): intracellular bacteria, viruses and fungi do not raise procalcitonin"
+  },
+  {
+   "code": "R5_PLEURAL_ADA_TB",
+   "name": "Pleural fluid ADA 40 U/L or higher",
+   "condition": {
+    "biomarker": "ADA_PF",
+    "value_at_least": "40"
+   },
+   "message": "Pleural fluid ADA is 40 U/L or higher. Meta-analyses find that this level supports tuberculous pleurisy, with sensitivity and specificity of about 90%; confirm with microbiology (GeneXpert MTB/RIF, culture) or pleural biopsy.",
+   "source_reference": "Aggarwal AN et al., PLoS One 2019;14(3):e0213728; Liang QL et al., Respir Med 2008;102(5):744-54"
+  },
+  {
+   "code": "R6_XPERT_MTB_DETECTED",
+   "name": "GeneXpert: MTB detected",
+   "condition": {
+    "biomarker": "XPERT",
+    "status_in": [
+     "high",
+     "critical_high"
+    ]
+   },
+   "message": "GeneXpert MTB/RIF detected Mycobacterium tuberculosis. By the WHO definition this is bacteriologically confirmed tuberculosis; interpret with the clinical picture.",
+   "source_reference": "WHO Definitions and reporting framework for tuberculosis (2013 revision); WHO Xpert MTB/RIF implementation manual (2014): MTB detected or not detected; rifampicin resistance detected, not detected or indeterminate"
+  },
+  {
+   "code": "R7_XPERT_RIF_RESISTANCE",
+   "name": "GeneXpert: rifampicin resistance detected",
+   "condition": {
+    "biomarker": "XPERT",
+    "status_in": [
+     "critical_high"
+    ]
+   },
+   "message": "GeneXpert MTB/RIF detected rifampicin resistance: rifampicin-resistant tuberculosis (RR-TB) by the WHO definition. Further drug-susceptibility testing is used to confirm and extend it.",
+   "source_reference": "WHO Definitions and reporting framework for tuberculosis (2013 revision); WHO Xpert MTB/RIF implementation manual (2014): MTB detected or not detected; rifampicin resistance detected, not detected or indeterminate"
+  },
+  {
+   "code": "R8_AFB_SEEN",
+   "name": "Acid-fast bacilli seen on sputum smear",
+   "condition": {
+    "biomarker": "AFB",
+    "status_in": [
+     "high"
+    ]
+   },
+   "message": "Acid-fast bacilli were seen on the sputum smear. In a patient with a cough this supports pulmonary tuberculosis, but microscopy cannot tell M. tuberculosis from other mycobacteria; a rapid molecular test such as GeneXpert or culture confirms it.",
+   "source_reference": "WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4; WHO consolidated guidelines on tuberculosis, Module 3: Diagnosis"
+  },
+  {
+   "code": "R9_AFB_SEEN_XPERT_NEGATIVE",
+   "name": "Smear positive, GeneXpert negative",
+   "condition": {
+    "all": [
+     {
+      "biomarker": "AFB",
+      "status_in": [
+       "high"
+      ]
+     },
+     {
+      "biomarker": "XPERT",
+      "status_in": [
+       "normal"
+      ]
+     }
+    ]
+   },
+   "message": "Acid-fast bacilli were seen on the smear but GeneXpert did not detect M. tuberculosis. This can mean non-tuberculous mycobacteria or a false-positive smear; culture can tell them apart.",
+   "source_reference": "WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4; WHO consolidated guidelines on tuberculosis, Module 3: Diagnosis"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 0399            POS       : A-10
+PAT ID    : DEFS-0001       SEX       : F
+AGE       : 52              DOB       : 04/12/1972
+DATE      : 31/10/2025
+------------------------------------------
+ITEM                          RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Blood urea                    10.8    mmol/L
+Creatinine                    205     µmol/L
+eGFR                          33      mL/min/1.73m2  H
+T.Chol                        5.3     mmol/L
+LDL Cholesterol (Calculated)  3.2     mmol/L         L
+HDL-Chol                      1.51
+TG                            1.50    mmol/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

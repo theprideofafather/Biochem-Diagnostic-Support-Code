@@ -1,0 +1,24 @@
+file,test,unit,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+report.csv,ALP,U/L,accepted,DEFX-0001,M,,54,2026-11-06 09:00,ALP,=,310,cholestatic pattern: ALP and bilirubin both raised
+report.csv,Total bilirubin,umol/L,accepted,DEFX-0001,M,,54,2026-11-06 09:00,TBIL,=,58,
+report.csv,ALT,U/L,accepted,DEFX-0001,M,,54,2026-11-06 09:00,ALT,=,36,normal
+report.csv,AST,U/L,accepted,DEFX-0001,M,,54,2026-11-06 09:00,AST,=,31,normal
+report.csv,Total bilirubin,umol/L,accepted,DEFX-0002,F,,29,2026-11-06 09:10,TBIL,=,34,isolated raised bilirubin: liver enzymes normal
+report.csv,ALT,U/L,accepted,DEFX-0002,F,,29,2026-11-06 09:10,ALT,=,18,
+report.csv,AST,U/L,accepted,DEFX-0002,F,,29,2026-11-06 09:10,AST,=,21,
+report.csv,ALP,U/L,accepted,DEFX-0002,F,,29,2026-11-06 09:10,ALP,=,72,
+report.csv,Urea,mmol/L,accepted,DEFX-0003,M,,67,2026-11-06 09:20,UREA,=,14.2,urea raised with creatinine normal
+report.csv,Creatinine,umol/L,accepted,DEFX-0003,M,,67,2026-11-06 09:20,CREA,=,92,normal
+report.csv,eGFR,mL/min/1.73m2,accepted,DEFX-0003,M,,67,2026-11-06 09:20,EGFR,=,76,normal
+report.csv,Creatinine,umol/L,accepted,DEFX-0004,F,,71,2026-11-06 09:30,CREA,=,410,severe renal impairment
+report.csv,eGFR,mL/min/1.73m2,accepted,DEFX-0004,F,,71,2026-11-06 09:30,EGFR,=,9,critical low: 15 or below
+report.csv,Urea,mmol/L,accepted,DEFX-0004,F,,71,2026-11-06 09:30,UREA,=,26.0,
+report.csv,Potassium,mmol/L,accepted,DEFX-0004,F,,71,2026-11-06 09:30,K,=,5.8,"high, not critical"
+report.csv,Total cholesterol,mmol/L,accepted,DEFX-0005,M,,48,2026-11-06 09:40,CHOL,=,7.4,
+report.csv,Triglycerides,mmol/L,accepted,DEFX-0005,M,,48,2026-11-06 09:40,TG,=,6.8,4.52 or higher: a calculated LDL is unreliable
+report.csv,HDL cholesterol,mmol/L,accepted,DEFX-0005,M,,48,2026-11-06 09:40,HDL,=,0.85,low
+report.csv,LDL cholesterol,mmol/L,accepted,DEFX-0005,M,,48,2026-11-06 09:40,LDL,=,3.1,
+report.csv,Sodium,mmol/L,accepted,DEFX-0006,F,,62,2026-11-06 09:50,NA,=,116,critical low
+report.csv,Potassium,mmol/L,accepted,DEFX-0006,F,,62,2026-11-06 09:50,K,=,2.3,critical low
+report.csv,Chloride,mmol/L,accepted,DEFX-0006,F,,62,2026-11-06 09:50,CL,=,84,"low, not critical"
+report.csv,Random glucose,mmol/L,accepted,DEFX-0006,F,,62,2026-11-06 09:50,GLU_R,=,1.9,critical low

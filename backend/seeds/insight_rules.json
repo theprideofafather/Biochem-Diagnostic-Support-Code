@@ -1,0 +1,272 @@
+{
+  "reviewed_by": "consulting Medical Laboratory Scientist (Chemical Pathology)",
+  "reviewed_on": "2026-10-28",
+  "review": "Stage 3 sheet, Part D (docs/expert-input/Stage_3_Questions_Completed_MLS.docx, D-047). D1-D10 approved as drafted; D11-D15 added by the scientist; D4B is her refinement of D4.",
+  "rules": [
+    {
+      "code": "D1_HEPATOCELLULAR",
+      "name": "ALT and AST both raised",
+      "condition": {
+        "all": [
+          {
+            "biomarker": "ALT",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          },
+          {
+            "biomarker": "AST",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          }
+        ]
+      },
+      "message": "ALT and AST are both above the reference range. This pattern may suggest hepatocellular involvement; interpret with the clinical picture.",
+      "source_reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics, 8th Ed."
+    },
+    {
+      "code": "D2_CHOLESTATIC",
+      "name": "ALP and total bilirubin both raised",
+      "condition": {
+        "all": [
+          {
+            "biomarker": "ALP",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          },
+          {
+            "biomarker": "TBIL",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          }
+        ]
+      },
+      "message": "ALP and total bilirubin are both above the reference range. This pattern may suggest cholestasis; interpret with the clinical picture.",
+      "source_reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics, 8th Ed."
+    },
+    {
+      "code": "D3_RENAL",
+      "name": "Urea and creatinine both raised",
+      "condition": {
+        "all": [
+          {
+            "biomarker": "UREA",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          },
+          {
+            "biomarker": "CREA",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          }
+        ]
+      },
+      "message": "Urea and creatinine are both raised, which may suggest reduced kidney function. A single result does not establish chronic kidney disease.",
+      "source_reference": "KDIGO 2024 Clinical Practice Guideline for CKD (Kidney Int. 2024;105:S117–S314); Tietz, 8th Ed."
+    },
+    {
+      "code": "D4_EGFR_BELOW_60",
+      "name": "eGFR below 60, not critical",
+      "condition": {
+        "biomarker": "EGFR",
+        "status_in": [
+          "low"
+        ]
+      },
+      "message": "eGFR is below 60 mL/min/1.73 m². If this persists for more than 3 months it is consistent with chronic kidney disease stage G3a or worse.",
+      "source_reference": "KDIGO 2024 CKD Guideline, p. S139"
+    },
+    {
+      "code": "D4B_EGFR_AT_OR_BELOW_15",
+      "name": "eGFR at or below 15",
+      "condition": {
+        "biomarker": "EGFR",
+        "status_in": [
+          "critical_low"
+        ]
+      },
+      "message": "eGFR is at or below 15 mL/min/1.73 m². If persistent, this is chronic kidney disease stage G5 (kidney failure) below 15, or stage G4 at 15 itself; it may also reflect severe acute kidney injury.",
+      "source_reference": "KDIGO 2024 CKD Guideline, p. S139 (the scientist's refinement of D4, Stage 3)"
+    },
+    {
+      "code": "D5_IMPAIRED_FASTING_GLUCOSE",
+      "name": "Fasting glucose 6.1 to 6.9 mmol/L",
+      "condition": {
+        "biomarker": "GLU_F",
+        "value_at_least": "6.1",
+        "value_below": "7.0"
+      },
+      "message": "Fasting glucose is in the impaired fasting glucose range (6.1–6.9 mmol/L).",
+      "source_reference": "WHO / IDF Definition and Diagnosis of Diabetes Mellitus and Intermediate Hyperglycaemia (Geneva, 2006), pp. 1–3"
+    },
+    {
+      "code": "D6_FASTING_GLUCOSE_DIABETES_RANGE",
+      "name": "Fasting glucose 7.0 mmol/L or above",
+      "condition": {
+        "biomarker": "GLU_F",
+        "value_at_least": "7.0"
+      },
+      "message": "Fasting glucose is in the diabetes range (7.0 mmol/L or above). The diagnosis needs confirmation by a repeat test unless symptoms are present.",
+      "source_reference": "WHO / IDF Definition and Diagnosis of Diabetes Mellitus (2006), pp. 1–3"
+    },
+    {
+      "code": "D7_HBA1C_RAISED_RISK",
+      "name": "HbA1c 42 to 47 mmol/mol",
+      "condition": {
+        "biomarker": "HBA1C",
+        "value_at_least": "42",
+        "value_below": "48"
+      },
+      "message": "HbA1c is in the range associated with a raised risk of diabetes (42–47 mmol/mol, 6.0–6.4%).",
+      "source_reference": "NICE Guideline NG28 (Type 2 Diabetes in Adults: Management); International Expert Committee, Diabetes Care 2009;32:1327–1334"
+    },
+    {
+      "code": "D8_HBA1C_DIABETES_RANGE",
+      "name": "HbA1c 48 mmol/mol or above",
+      "condition": {
+        "biomarker": "HBA1C",
+        "value_at_least": "48"
+      },
+      "message": "HbA1c is in the diabetes range (48 mmol/mol, 6.5%, or above). HbA1c may be unreliable in haemoglobin variants such as HbSS.",
+      "source_reference": "WHO Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus (2011), pp. 7–9; Tietz, 8th Ed."
+    },
+    {
+      "code": "D9_POTASSIUM_HIGH",
+      "name": "Potassium raised, not critical",
+      "condition": {
+        "biomarker": "K",
+        "status_in": [
+          "high"
+        ]
+      },
+      "message": "Potassium is raised. Consider in-vitro haemolysis or delayed separation if the clinical picture does not fit.",
+      "source_reference": "Teaching Hospital Chemical Pathology Pre-Analytical SOP; Tietz, 8th Ed."
+    },
+    {
+      "code": "D10_LDL_SCREENING",
+      "name": "LDL cholesterol at or above 3.4 mmol/L",
+      "condition": {
+        "biomarker": "LDL",
+        "status_in": [
+          "high",
+          "critical_high"
+        ]
+      },
+      "message": "LDL cholesterol is at or above the NCEP screening cut-off of 3.4 mmol/L (130 mg/dL).",
+      "source_reference": "NCEP Expert Panel, ATP III Final Report (JAMA 2001;285:2486–2497)"
+    },
+    {
+      "code": "D11_ISOLATED_BILIRUBIN",
+      "name": "Bilirubin raised with normal liver enzymes",
+      "condition": {
+        "all": [
+          {
+            "biomarker": "TBIL",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          },
+          {
+            "biomarker": "ALT",
+            "status_in": [
+              "normal"
+            ]
+          },
+          {
+            "biomarker": "AST",
+            "status_in": [
+              "normal"
+            ]
+          },
+          {
+            "biomarker": "ALP",
+            "status_in": [
+              "normal"
+            ]
+          }
+        ]
+      },
+      "message": "Total bilirubin is raised with normal liver enzymes (ALT, AST, ALP). In our setting, isolated hyperbilirubinaemia may reflect increased red-cell turnover (haemolysis, e.g. malaria or sickle cell disorder) or benign unconjugated hyperbilirubinaemia; correlate with fractionated bilirubin and haematology.",
+      "source_reference": "Tietz Fundamentals of Clinical Chemistry, 8th Ed.; Nigerian Teaching Hospital Chemical Pathology SOP"
+    },
+    {
+      "code": "D12_UREA_DISPROPORTIONATE",
+      "name": "Urea raised with normal creatinine",
+      "condition": {
+        "all": [
+          {
+            "biomarker": "UREA",
+            "status_in": [
+              "high",
+              "critical_high"
+            ]
+          },
+          {
+            "biomarker": "CREA",
+            "status_in": [
+              "normal"
+            ]
+          }
+        ]
+      },
+      "message": "Urea is raised while creatinine is within the reference range. Disproportionate elevation of urea may occur in dehydration (pre-renal states), high protein intake, upper gastrointestinal bleeding, or increased tissue catabolism.",
+      "source_reference": "Tietz Fundamentals of Clinical Chemistry, 8th Ed."
+    },
+    {
+      "code": "D13_FRIEDEWALD_UNRELIABLE",
+      "name": "Triglycerides 4.52 mmol/L or above with LDL reported",
+      "condition": {
+        "all": [
+          {
+            "biomarker": "TG",
+            "value_at_least": "4.52"
+          },
+          {
+            "biomarker": "LDL",
+            "present": true
+          }
+        ]
+      },
+      "message": "Triglycerides are at or above 4.52 mmol/L (400 mg/dL). Note that if LDL cholesterol on this report was calculated using the Friedewald formula rather than measured by a direct LDL assay, the calculated LDL value is unreliable.",
+      "source_reference": "Friedewald WT et al., Clin Chem 1972;18:499–502; NCEP ATP III Guideline; Tietz, 8th Ed."
+    },
+    {
+      "code": "D14_ALBUMIN_LOW",
+      "name": "Albumin low",
+      "condition": {
+        "biomarker": "ALB",
+        "status_in": [
+          "low",
+          "critical_low"
+        ]
+      },
+      "message": "Serum albumin is below the reference range. Hypoalbuminaemia may be associated with reduced hepatic synthesis, inadequate protein nutrition, systemic inflammation (negative acute-phase response), or renal/gastrointestinal protein loss.",
+      "source_reference": "Tietz Fundamentals of Clinical Chemistry, 8th Ed."
+    },
+    {
+      "code": "D15_BICARBONATE_LOW",
+      "name": "Bicarbonate low",
+      "condition": {
+        "biomarker": "HCO3",
+        "status_in": [
+          "low",
+          "critical_low"
+        ]
+      },
+      "message": "Bicarbonate (Total CO₂) is below the reference range, which may suggest metabolic acidosis (or respiratory compensation). Note that delayed separation or an uncapped sample tube can also falsely lower measured bicarbonate due to CO₂ loss to air.",
+      "source_reference": "Tietz Fundamentals of Clinical Chemistry, 8th Ed.; Teaching Hospital Pre-Analytical SOP"
+    }
+  ]
+}

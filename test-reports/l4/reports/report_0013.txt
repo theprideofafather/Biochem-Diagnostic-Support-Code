@@ -1,0 +1,31 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 0927            POS       : A-30
+PAT ID    : DEFS-0003       SEX       : M
+AGE       : 34              DOB       : 16/07/1992
+DATE      : 25/07/2026      TIME      : 08:00
+------------------------------------------
+ITEM                          RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Serum sodim                   142     mEq/L
+Serum potassium               4.1     mmol/L         L
+Cl-                           101     mEq/L          H
+Bicarbonate (HCO3-)           22      mmol/L         H
+Urea                          32      mg/dL
+Serum creatinine              79      µmol/L
+eGFR                          99      mL/min/1.73m2
+Cholesterol                   5.8     mmol/L
+LDL Cholesterol (Calculated)  4.1     mmol/L
+HDL                           1.12    mmol/L
+Triacylglycerol               130     mg/dL          L
+FPG                           79      mg/dL          H
+Glycated hemoglobin           29      mmol/mol
+SGPT                          81      U/L            L
+SGOT (AST)                    59      U/L            H
+Alk. Phosphatase (ALP)        128     U/L            L
+TBIL                          8       µmol/L
+ALB                           4.3     g/dL           H
+==========================================
+      * END OF ANALYSER PRINT-OUT *

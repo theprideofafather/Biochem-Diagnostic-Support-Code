@@ -1,0 +1,23 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 7660            POS       : A-21
+PAT ID    : DEFS-0003       SEX       : M
+AGE       : 32              DOB       : 16/07/1992
+DATE      : 07/04/2025
+------------------------------------------
+ITEM                    RESULT  UNIT    FLAG  REF.R
+------------------------------------------
+SGPT                    83      IU/L    H
+AST                     66
+Alk. Phosphatase (ALP)  109     IU/L    H
+TBIL (Bilirubin Total)  12
+Albumin                 45      g/L
+Na                      142     mmol/L
+K                       4.2     mEq/L
+Chloride (Cl-)          101     mmol/L
+HCO3                    22      mEq/L
+Uric acid               366.0   µmol/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

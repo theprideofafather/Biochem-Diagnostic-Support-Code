@@ -1,0 +1,4 @@
+# Tool settings only. Dependencies are pinned in requirements.txt and requirements-dev.txt (D-016).
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

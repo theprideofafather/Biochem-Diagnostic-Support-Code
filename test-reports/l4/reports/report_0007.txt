@@ -1,0 +1,20 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9616            POS       : A-6
+SEX       : F               DOB       : 22/11/1977
+DATE      : 12/12/2024      TIME      : 09:45
+------------------------------------------
+ITEM                    RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+ALT                     31      U/L            H
+Aspartate transaminase  27      U/L            L
+Alk Phos                33      U/L
+BIL-T                   7       µmol/L
+Serum albumin           40      g/L            L
+Urea                    4.7     mmol/L
+Creat.                  73      µmol/L         H
+eGFR (CKD-EPI)          >90     mL/min/1.73m²
+==========================================
+      * END OF ANALYSER PRINT-OUT *

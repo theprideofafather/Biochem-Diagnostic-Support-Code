@@ -1,0 +1,25 @@
+code,name,panel,canonical_unit,canonical_places,loinc_code,plausible_min,plausible_max
+ALT,Alanine aminotransferase,liver,U/L,0,,0,30000
+AST,Aspartate aminotransferase,liver,U/L,0,,0,30000
+ALP,Alkaline phosphatase,liver,U/L,0,,0,10000
+TBIL,Total bilirubin,liver,µmol/L,0,,0,1500
+ALB,Albumin,liver,g/L,0,,5,100
+UREA,Urea,renal,mmol/L,1,,0.2,150
+CREA,Creatinine,renal,µmol/L,0,,10,5000
+EGFR,Estimated glomerular filtration rate,renal,mL/min/1.73m2,0,,0,250
+NA,Sodium,electrolytes,mmol/L,0,,80,200
+K,Potassium,electrolytes,mmol/L,1,,0.5,15
+CL,Chloride,electrolytes,mmol/L,0,,50,160
+HCO3,Bicarbonate,electrolytes,mmol/L,0,,1,60
+CHOL,Total cholesterol,lipids,mmol/L,1,,0.5,40
+LDL,LDL cholesterol,lipids,mmol/L,1,,0.1,30
+HDL,HDL cholesterol,lipids,mmol/L,2,,0.05,10
+TG,Triglycerides,lipids,mmol/L,2,,0.1,250
+GLU_F,Fasting glucose,glycaemic,mmol/L,1,,0.2,150
+GLU_R,"Glucose, random or fasting not stated",glycaemic,mmol/L,1,,0.2,150
+HBA1C,HbA1c,glycaemic,mmol/mol,0,,9,250
+CRP,C-reactive protein,respiratory,mg/L,1,,0,1000
+PCT,Procalcitonin,respiratory,ng/mL,2,,0,1000
+ADA_PF,Adenosine deaminase (pleural fluid),respiratory,U/L,0,,0,2000
+XPERT,GeneXpert MTB/RIF,respiratory,,0,,1,4
+AFB,Sputum AFB smear,respiratory,,0,,1,5

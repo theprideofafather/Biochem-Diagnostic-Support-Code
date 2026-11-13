@@ -1,0 +1,26 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 4965            POS       : A-39
+PAT ID    : DEFS-0002       SEX       : F
+DOB       : 22/11/1977      DATE      : 28/01/2025
+TIME      : 07:45
+------------------------------------------
+ITEM                        RESULT   UNIT           FLAG  REF.R
+------------------------------------------
+T.Chol                      5.3      mmol/L         H
+LDL-C                       26000.0  mmol/L
+HDL chlesterol              60       mg/dL
+TRIG                        150      mg/dL
+Glucose (fasting)           7.4      mmol/L
+Serum urea                  25       mg/dL          H
+CRE                         730000   µmol/L
+eGFR (CKD-EPI)              108      mL/min/1.73m2  H
+Alanine transaminase        28       IU/L           L
+Aspartate transaminase      26       IU/L           L
+ALP (Alkaline Phosphatase)  38       U/L
+T.Bil                       6        µmol/L
+ALB                         4.2      g/dL           H
+==========================================
+      * END OF ANALYSER PRINT-OUT *

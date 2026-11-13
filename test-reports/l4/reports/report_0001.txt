@@ -1,0 +1,23 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 6645            POS       : A-10
+PAT ID    : DEFS-0001       SEX       : F
+AGE       : 52              DOB       : 04/12/1972
+DATE      : 24/03/2025      TIME      : 07:30
+------------------------------------------
+ITEM              RESULT      UNIT    FLAG  REF.R
+------------------------------------------
+FPG               5.5         mmol/L  H
+SGPT              26          U/L     L
+SGOT              20          U/L
+Alk. Phosphatase  81          U/L
+T. bilirubin      10          µmol/L
+ALB               4.4         g/dL
+Na+               139         mmol/L
+Serum potassium   5.5         mmol/L
+Cl                haemolysed  mmol/L
+Bicarbonate       24          mEq/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

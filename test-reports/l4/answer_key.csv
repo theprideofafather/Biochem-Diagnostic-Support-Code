@@ -1,0 +1,129 @@
+file,test,unit,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+report_0001.txt,FPG,mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,GLU_F,=,5.5,
+report_0001.txt,SGPT,U/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,ALT,=,26,
+report_0001.txt,SGOT,U/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,AST,=,20,
+report_0001.txt,Alk. Phosphatase,U/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,ALP,=,81,
+report_0001.txt,T. bilirubin,µmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,TBIL,=,10,
+report_0001.txt,ALB,g/dL,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,ALB,=,44,converted from g/dL
+report_0001.txt,Na+,mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,NA,=,139,
+report_0001.txt,Serum potassium,mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,K,=,5.5,
+report_0001.txt,Cl,mmol/L,needs_review,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,,,,fault: non_numeric
+report_0001.txt,Bicarbonate,mEq/L,accepted,DEFS-0001,F,1972-12-04,52,2025-03-24 07:30,HCO3,=,24,converted from mEq/L
+report_0002.txt,Blood urea,mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-10-31,UREA,=,10.8,
+report_0002.txt,Creatinine,µmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-10-31,CREA,=,205,
+report_0002.txt,eGFR,mL/min/1.73m2,accepted,DEFS-0001,F,1972-12-04,52,2025-10-31,EGFR,=,33,
+report_0002.txt,T.Chol,mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-10-31,CHOL,=,5.3,
+report_0002.txt,LDL Cholesterol (Calculated),mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-10-31,LDL,=,3.2,
+report_0002.txt,HDL-Chol,,needs_review,DEFS-0001,F,1972-12-04,52,2025-10-31,,,,fault: missing_unit
+report_0002.txt,TG,mmol/L,accepted,DEFS-0001,F,1972-12-04,52,2025-10-31,TG,=,1.50,
+report_0003.txt,SGPT,U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,ALT,=,32,
+report_0003.txt,Aspartate transaminase,IU/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,AST,=,25,converted from IU/L
+report_0003.txt,Alk Phos,U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,ALP,=,70,
+report_0003.txt,"Bilirubin, total",µmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,TBIL,=,12,
+report_0003.txt,Serum albumin,g/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,ALB,=,43,
+report_0003.txt,Sodium (Na+),mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,NA,=,139,
+report_0003.txt,Serum potassium,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,K,=,5.5,
+report_0003.txt,Chloride (Cl-),mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,CL,=,100,
+report_0003.txt,HCO3,mmol/L,needs_review,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,,,,fault: decimal_slip
+report_0003.txt,Urea,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,UREA,=,12.5,
+report_0003.txt,CREA,µmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,CREA,=,220,
+report_0003.txt,eGFR,mL/min/1.73m2,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,EGFR,=,45,
+report_0003.txt,Glucose,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-04-16 08:00,GLU_R,=,5.5,
+report_0004.txt,GPT,U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,ALT,=,29,
+report_0004.txt,Aspartate transaminase,IU/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,AST,=,25,converted from IU/L
+report_0004.txt,ALP,U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,ALP,=,76,
+report_0004.txt,T.Bil,µmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,TBIL,=,11,
+report_0004.txt,ALB,g/dL,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,ALB,=,43,converted from g/dL
+report_0004.txt,NA,mEq/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,NA,=,139,converted from mEq/L
+report_0004.txt,Potassium,mEq/L,needs_review,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,,,,fault: non_numeric
+report_0004.txt,Serum chloride,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,CL,=,101,
+report_0004.txt,Bicarbonate,mEq/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,HCO3,=,23,converted from mEq/L
+report_0004.txt,Total Chol,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,CHOL,=,5.7,
+report_0004.txt,LDL,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,LDL,=,3.1,
+report_0004.txt,HDL-Chol,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,HDL,=,1.53,
+report_0004.txt,Triglycerides,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,TG,=,1.33,
+report_0004.txt,Glucose (fasting),mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,GLU_F,=,5.6,
+report_0004.txt,Urea nitrogen,mg/dL,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,UREA,=,12.5,converted from mg/dL
+report_0004.txt,Serum creatinine,µmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,CREA,=,205,
+report_0004.txt,eGFR (CK-EPI),mL/min/1.73m²,needs_review,DEFS-0001,F,1972-12-04,53,2026-05-26 07:00,,,,fault: typo
+report_0005.txt,Alanine transaminase,U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,ALT,=,27,
+report_0005.txt,GOT,U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,AST,<,5,censored value
+report_0005.txt,Alk. Phosphatase (ALP),U/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,ALP,=,52,
+report_0005.txt,T-Bil,µmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,TBIL,=,11,
+report_0005.txt,Serum albumin,g/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,ALB,=,45,
+report_0005.txt,BUN,mg/dL,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,UREA,=,12.1,converted from mg/dL
+report_0005.txt,Cr,µmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,CREA,=,213,
+report_0005.txt,eGFR (CKD-EPI),,needs_review,DEFS-0001,F,1972-12-04,53,2026-09-28,,,,fault: missing_unit
+report_0005.txt,Fasting blood sugar,mg/dL,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,GLU_F,=,5.7,converted from mg/dL
+report_0005.txt,"Cholesterol, total",mg/dL,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,CHOL,=,5.8,converted from mg/dL
+report_0005.txt,LDL Cholesterol (Calculated),mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,LDL,=,3.0,
+report_0005.txt,HDL,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,HDL,=,1.75,
+report_0005.txt,TRIGS,mmol/L,accepted,DEFS-0001,F,1972-12-04,53,2026-09-28,TG,=,1.40,
+report_0006.txt,Total cholesterol,mmol/L,accepted,DEFS-0002,F,1977-11-22,46,2024-07-21,CHOL,=,5.3,
+report_0006.txt,LDL cholesterol,mg/dL,accepted,DEFS-0002,F,1977-11-22,46,2024-07-21,LDL,=,2.5,converted from mg/dL
+report_0006.txt,HDL-C,mmol/L,accepted,DEFS-0002,F,1977-11-22,46,2024-07-21,HDL,=,1.40,
+report_0006.txt,Triglycerides,mmol/L,accepted,DEFS-0002,F,1977-11-22,46,2024-07-21,TG,=,1.64,
+report_0006.txt,Anion gap,mmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0006.txt,Coronary risk ratio,Ratio,out_of_scope,,,,,,,,,out-of-scope test
+report_0007.txt,ALT,U/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,Aspartate transaminase,U/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,Alk Phos,U/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,BIL-T,µmol/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,Serum albumin,g/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,Urea,mmol/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,Creat.,µmol/L,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0007.txt,eGFR (CKD-EPI),mL/min/1.73m²,needs_review,DEFS-0002,F,1977-11-22,47,2024-12-12 09:45,,,,fault: no_hospital_number
+report_0008.txt,T.Chol,mmol/L,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,CHOL,=,5.3,
+report_0008.txt,LDL-C,mmol/L,needs_review,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,,,,fault: decimal_slip
+report_0008.txt,HDL chlesterol,mg/dL,needs_review,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,,,,fault: typo
+report_0008.txt,TRIG,mg/dL,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,TG,=,1.69,converted from mg/dL
+report_0008.txt,Glucose (fasting),mmol/L,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,GLU_F,=,7.4,
+report_0008.txt,Serum urea,mg/dL,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,UREA,=,4.2,converted from mg/dL
+report_0008.txt,CRE,µmol/L,needs_review,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,,,,fault: decimal_slip
+report_0008.txt,eGFR (CKD-EPI),mL/min/1.73m2,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,EGFR,=,108,
+report_0008.txt,Alanine transaminase,IU/L,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,ALT,=,28,converted from IU/L
+report_0008.txt,Aspartate transaminase,IU/L,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,AST,=,26,converted from IU/L
+report_0008.txt,ALP (Alkaline Phosphatase),U/L,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,ALP,=,38,
+report_0008.txt,T.Bil,µmol/L,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,TBIL,=,6,
+report_0008.txt,ALB,g/dL,accepted,DEFS-0002,F,1977-11-22,47,2025-01-28 07:45,ALB,=,42,converted from g/dL
+report_0009.txt,Blood urea,mg/dL,accepted,DEFS-0002,F,1977-11-22,47,2025-06-22 07:45,UREA,=,4.2,converted from mg/dL
+report_0009.txt,CRE,µmol/L,accepted,DEFS-0002,F,1977-11-22,47,2025-06-22 07:45,CREA,=,68,
+report_0009.txt,eGFR (CKD-EPI),mL/min/1.73m²,accepted,DEFS-0002,F,1977-11-22,47,2025-06-22 07:45,EGFR,=,114,converted from mL/min/1.73m²
+report_0010.txt,Urea,mmol/L,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,UREA,=,4.2,
+report_0010.txt,CRE,mg/dL,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,CREA,=,69,converted from mg/dL
+report_0010.txt,eGFR (CKD-EPI),mL/min/1.73m2,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,EGFR,=,102,
+report_0010.txt,GPT,U/L,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,ALT,=,33,
+report_0010.txt,SGOT (AST),U/L,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,AST,=,31,
+report_0010.txt,Alk. Phosphatase,U/L,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,ALP,=,29,
+report_0010.txt,Bilirubin total,mg/dL,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,TBIL,=,5,converted from mg/dL
+report_0010.txt,Albumin,g/L,accepted,DEFS-0002,F,1977-11-22,48,2026-01-06 09:45,ALB,=,41,
+report_0010.txt,Total protein,g/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0011.txt,SGPT,IU/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,ALT,=,83,converted from IU/L
+report_0011.txt,AST,,needs_review,DEFS-0003,M,1992-07-16,32,2025-04-07,,,,fault: missing_unit
+report_0011.txt,Alk. Phosphatase (ALP),IU/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,ALP,=,109,converted from IU/L
+report_0011.txt,TBIL (Bilirubin Total),,needs_review,DEFS-0003,M,1992-07-16,32,2025-04-07,,,,fault: missing_unit
+report_0011.txt,Albumin,g/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,ALB,=,45,
+report_0011.txt,Na,mmol/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,NA,=,142,
+report_0011.txt,K,mEq/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,K,=,4.2,converted from mEq/L
+report_0011.txt,Chloride (Cl-),mmol/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,CL,=,101,
+report_0011.txt,HCO3,mEq/L,accepted,DEFS-0003,M,1992-07-16,32,2025-04-07,HCO3,=,22,converted from mEq/L
+report_0011.txt,Uric acid,µmol/L,out_of_scope,,,,,,,,,out-of-scope test
+report_0012.txt,Glucose,mmol/L,accepted,DEFS-0003,M,1992-07-16,33,2025-11-28 09:45,GLU_R,=,5.8,
+report_0013.txt,Serum sodim,mEq/L,needs_review,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,,,,fault: typo
+report_0013.txt,Serum potassium,mmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,K,=,4.1,
+report_0013.txt,Cl-,mEq/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,CL,=,101,converted from mEq/L
+report_0013.txt,Bicarbonate (HCO3-),mmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,HCO3,=,22,
+report_0013.txt,Urea,mg/dL,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,UREA,=,5.3,converted from mg/dL
+report_0013.txt,Serum creatinine,µmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,CREA,=,79,
+report_0013.txt,eGFR,mL/min/1.73m2,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,EGFR,=,99,
+report_0013.txt,Cholesterol,mmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,CHOL,=,5.8,
+report_0013.txt,LDL Cholesterol (Calculated),mmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,LDL,=,4.1,
+report_0013.txt,HDL,mmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,HDL,=,1.12,
+report_0013.txt,Triacylglycerol,mg/dL,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,TG,=,1.47,converted from mg/dL
+report_0013.txt,FPG,mg/dL,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,GLU_F,=,4.4,converted from mg/dL
+report_0013.txt,Glycated hemoglobin,mmol/mol,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,HBA1C,=,29,
+report_0013.txt,SGPT,U/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,ALT,=,81,
+report_0013.txt,SGOT (AST),U/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,AST,=,59,
+report_0013.txt,Alk. Phosphatase (ALP),U/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,ALP,=,128,
+report_0013.txt,TBIL,µmol/L,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,TBIL,=,8,
+report_0013.txt,ALB,g/dL,accepted,DEFS-0003,M,1992-07-16,34,2026-07-25 08:00,ALB,=,43,converted from g/dL

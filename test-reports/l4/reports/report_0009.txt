@@ -1,0 +1,16 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 4375            POS       : A-7
+PAT ID    : DEFS-0002       SEX       : F
+DOB       : 22/11/1977      DATE      : 22/06/2025
+TIME      : 07:45
+------------------------------------------
+ITEM            RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Blood urea      25      mg/dL
+CRE             68      µmol/L
+eGFR (CKD-EPI)  114     mL/min/1.73m²  H
+==========================================
+      * END OF ANALYSER PRINT-OUT *

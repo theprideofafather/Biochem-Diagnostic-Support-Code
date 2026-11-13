@@ -1,0 +1,274 @@
+source_row,source_column,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+2,,accepted,DEFA-0001,F,,,2024-09-15,UREA,=,5.6,
+3,,accepted,DEFA-0001,F,,,2024-09-15,CREA,=,85,
+4,,accepted,DEFA-0001,F,,,2024-09-15,EGFR,=,86,
+5,,out_of_scope,,,,,,,,,out-of-scope test
+6,,out_of_scope,,,,,,,,,out-of-scope test
+7,,needs_review,DEFA-0001,F,,54,2025-01-06,,,,fault: undated copy of this test
+8,,accepted,DEFA-0001,F,,54,2025-01-06,K,=,4.2,
+9,,accepted,DEFA-0001,F,,54,2025-01-06,CL,=,103,
+10,,accepted,DEFA-0001,F,,54,2025-01-06,HCO3,=,23,converted from mEq/L
+11,,accepted,DEFA-0001,F,,54,2025-01-06,ALT,=,17,
+12,,accepted,DEFA-0001,F,,54,2025-01-06,AST,=,21,
+13,,accepted,DEFA-0001,F,,54,2025-01-06,ALP,=,83,
+14,,accepted,DEFA-0001,F,,54,2025-01-06,TBIL,=,7,converted from mg/dL
+15,,accepted,DEFA-0001,F,,54,2025-01-06,ALB,=,43,converted from g/dL
+16,,accepted,DEFA-0001,F,,54,2025-01-06,GLU_F,=,8.2,
+17,,accepted,DEFA-0001,F,,54,2025-01-06,UREA,=,5.3,
+18,,accepted,DEFA-0001,F,,54,2025-01-06,CREA,=,88,
+19,,accepted,DEFA-0001,F,,54,2025-01-06,EGFR,=,77,
+20,,out_of_scope,,,,,,,,,out-of-scope test
+21,,needs_review,DEFA-0001,F,,,2025-07-07 10:30,,,,fault: missing_sex
+22,,accepted,DEFA-0001,F,,,2025-07-07 10:30,AST,=,22,
+23,,accepted,DEFA-0001,F,,,2025-07-07 10:30,ALP,=,70,
+24,,accepted,DEFA-0001,F,,,2025-07-07 10:30,TBIL,=,7,
+25,,accepted,DEFA-0001,F,,,2025-07-07 10:30,ALB,=,41,
+26,,needs_review,DEFA-0001,F,,,2025-07-07 10:30,,,,fault: undated copy of this test
+27,,needs_review,DEFA-0001,F,,,2025-07-07 10:30,,,,fault: missing_field
+28,,accepted,DEFA-0001,F,,,2025-07-07 10:30,CL,=,102,
+29,,accepted,DEFA-0001,F,,,2025-07-07 10:30,HCO3,=,23,
+30,,accepted,DEFA-0001,F,,,2025-07-07 10:30,UREA,=,5.0,converted from mg/dL
+31,,accepted,DEFA-0001,F,,,2025-07-07 10:30,CREA,=,89,
+32,,accepted,DEFA-0001,F,,,2025-07-07 10:30,EGFR,=,89,
+33,,accepted,DEFA-0001,F,,,2025-12-11,ALT,<,5,censored value
+34,,accepted,DEFA-0001,F,,,2025-12-11,AST,=,22,converted from IU/L
+35,,accepted,DEFA-0001,F,,,2025-12-11,ALP,=,85,
+36,,accepted,DEFA-0001,F,,,2025-12-11,TBIL,=,9,
+37,,accepted,DEFA-0001,F,,,2025-12-11,ALB,=,41,
+38,,needs_review,DEFA-0001,F,,,2025-12-11,,,,fault: ambiguous_date
+39,,accepted,DEFA-0001,F,,,2025-12-11,K,=,7.0,
+40,,accepted,DEFA-0001,F,,,2025-12-11,CL,=,102,
+41,,accepted,DEFA-0001,F,,,2025-12-11,HCO3,=,23,
+42,,accepted,DEFA-0001,F,,,2025-12-11,UREA,=,5.6,
+43,,accepted,DEFA-0001,F,,,2025-12-11,CREA,=,80,converted from mg/dL
+44,,accepted,DEFA-0001,F,,,2025-12-11,EGFR,=,85,
+45,,accepted,DEFA-0001,F,,,2025-12-11,GLU_F,=,8.2,
+46,,accepted,DEFA-0001,F,,,2025-12-11,CHOL,=,4.6,converted from mg/dL
+47,,accepted,DEFA-0001,F,,,2025-12-11,LDL,=,3.3,converted from mg/dL
+48,,accepted,DEFA-0001,F,,,2025-12-11,HDL,=,1.47,converted from mg/dL
+49,,accepted,DEFA-0001,F,,,2025-12-11,TG,=,2.28,
+50,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,ALT,=,27,converted from IU/L
+51,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,AST,=,28,
+52,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,ALP,=,95,converted from IU/L
+53,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,TBIL,=,12,
+54,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,ALB,=,39,
+55,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,UREA,=,5.3,converted from mg/dL
+56,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,CREA,=,100,
+57,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,EGFR,=,91,converted from mL/min/1.73m²
+58,,accepted,DEFA-0002,M,1970-09-09,54,2025-01-05 11:00,GLU_F,=,4.3,
+59,,out_of_scope,,,,,,,,,out-of-scope test
+60,,out_of_scope,,,,,,,,,out-of-scope test
+61,,accepted,DEFA-0003,F,,63,2024-01-30 09:45,UREA,=,3.8,
+62,,accepted,DEFA-0003,F,,63,2024-01-30 09:45,CREA,=,74,
+63,,accepted,DEFA-0003,F,,63,2024-01-30 09:45,EGFR,=,106,converted from mL/min/1.73m²
+64,,accepted,DEFA-0003,F,,64,2024-09-22,ALT,=,66,converted from IU/L
+65,,accepted,DEFA-0003,F,,64,2024-09-22,AST,=,55,
+66,,accepted,DEFA-0003,F,,64,2024-09-22,ALP,=,106,converted from IU/L
+67,,accepted,DEFA-0003,F,,64,2024-09-22,TBIL,=,9,
+68,,accepted,DEFA-0003,F,,64,2024-09-22,ALB,=,41,converted from g/dL
+69,,needs_review,DEFA-0003,F,,64,2024-09-22,,,,fault: missing_field
+70,,accepted,DEFA-0003,F,,64,2024-09-22,LDL,=,2.4,
+71,,accepted,DEFA-0003,F,,64,2024-09-22,HDL,=,1.09,
+72,,accepted,DEFA-0003,F,,64,2024-09-22,TG,=,1.57,converted from mg/dL
+73,,accepted,DEFA-0003,F,,64,2024-09-22,NA,=,143,
+74,,needs_review,DEFA-0003,F,,64,2024-09-22,,,,fault: extra_field
+75,,accepted,DEFA-0003,F,,64,2024-09-22,CL,=,99,
+76,,accepted,DEFA-0003,F,,64,2024-09-22,HCO3,=,25,
+77,,accepted,DEFA-0003,F,,64,2025-04-28,ALT,=,67,
+78,,accepted,DEFA-0003,F,,64,2025-04-28,AST,=,57,
+79,,needs_review,DEFA-0003,F,,64,2025-04-28,,,,fault: missing_field
+80,,accepted,DEFA-0003,F,,64,2025-04-28,TBIL,=,9,
+81,,accepted,DEFA-0003,F,,64,2025-04-28,ALB,=,39,
+82,,accepted,DEFA-0003,F,,64,2025-04-28,CHOL,=,5.2,
+83,,accepted,DEFA-0003,F,,64,2025-04-28,LDL,=,2.7,
+84,,accepted,DEFA-0003,F,,64,2025-04-28,HDL,=,0.98,
+85,,accepted,DEFA-0003,F,,64,2025-04-28,TG,=,1.99,converted from mg/dL
+86,,accepted,DEFA-0003,F,,64,2025-07-04 10:45,ALT,=,59,
+87,,accepted,DEFA-0003,F,,64,2025-07-04 10:45,AST,=,56,
+88,,accepted,DEFA-0003,F,,64,2025-07-04 10:45,ALP,=,117,converted from IU/L
+89,,accepted,DEFA-0003,F,,64,2025-07-04 10:45,TBIL,=,6,
+90,,accepted,DEFA-0003,F,,64,2025-07-04 10:45,ALB,=,40,converted from g/dL
+91,,accepted,DEFA-0003,F,,65,2026-02-01,GLU_R,=,6.3,converted from mg/dL
+92,,accepted,DEFA-0003,F,,65,2026-02-01,NA,=,144,converted from mEq/L
+93,,accepted,DEFA-0003,F,,65,2026-02-01,K,=,7.0,
+94,,accepted,DEFA-0003,F,,65,2026-02-01,CL,=,97,converted from mEq/L
+95,,accepted,DEFA-0003,F,,65,2026-02-01,HCO3,=,22,
+96,,accepted,DEFA-0003,F,,65,2026-02-01,UREA,=,5.3,
+97,,accepted,DEFA-0003,F,,65,2026-02-01,CREA,=,87,
+98,,accepted,DEFA-0003,F,,65,2026-02-01,EGFR,=,94,
+99,,accepted,DEFA-0003,F,,65,2026-02-01,ALT,=,58,converted from IU/L
+100,,accepted,DEFA-0003,F,,65,2026-02-01,AST,=,56,converted from IU/L
+101,,accepted,DEFA-0003,F,,65,2026-02-01,ALP,=,102,
+102,,accepted,DEFA-0003,F,,65,2026-02-01,TBIL,=,6,
+103,,accepted,DEFA-0003,F,,65,2026-02-01,ALB,=,40,
+104,,out_of_scope,,,,,,,,,out-of-scope test
+105,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,CHOL,=,5.4,converted from mg/dL
+106,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,LDL,=,3.1,
+107,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,HDL,=,0.65,
+108,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,TG,=,2.63,
+109,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,UREA,=,5.3,converted from mg/dL
+110,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,CREA,=,85,
+111,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,EGFR,>,90,censored value
+112,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,GLU_F,=,5.3,
+113,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,NA,=,143,converted from mEq/L
+114,,needs_review,DEFA-0003,F,,65,2026-07-30 08:15,,,,fault: missing_field
+115,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,CL,=,97,
+116,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,HCO3,=,21,
+117,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,ALT,=,58,
+118,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,AST,=,49,
+119,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,ALP,=,93,
+120,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,TBIL,=,8,
+121,,accepted,DEFA-0003,F,,65,2026-07-30 08:15,ALB,=,39,
+122,,out_of_scope,,,,,,,,,out-of-scope test
+123,,out_of_scope,,,,,,,,,out-of-scope test
+124,,out_of_scope,DEFA-0004,F,,7,2024-05-27 11:30,,,,child patient
+125,,out_of_scope,DEFA-0004,F,,7,2024-05-27 11:30,,,,child patient
+126,,out_of_scope,DEFA-0004,F,,7,2024-05-27 11:30,,,,child patient
+127,,out_of_scope,DEFA-0004,F,,7,2024-05-27 11:30,,,,child patient
+128,,out_of_scope,DEFA-0004,F,,7,2024-05-27 11:30,,,,child patient
+129,,accepted,DEFA-0005,M,,,2024-05-28 09:15,ALT,=,21,
+130,,needs_review,DEFA-0005,M,,,2024-05-28 09:15,,,,fault: undated copy of this test
+131,,accepted,DEFA-0005,M,,,2024-05-28 09:15,ALP,=,73,
+132,,accepted,DEFA-0005,M,,,2024-05-28 09:15,TBIL,=,12,
+133,,accepted,DEFA-0005,M,,,2024-05-28 09:15,ALB,=,40,converted from g/dL
+134,,accepted,DEFA-0005,M,,,2024-05-28 09:15,CHOL,=,5.5,converted from mg/dL
+135,,accepted,DEFA-0005,M,,,2024-05-28 09:15,LDL,=,2.5,converted from mg/dL
+136,,accepted,DEFA-0005,M,,,2024-05-28 09:15,HDL,=,1.29,converted from mg/dL
+137,,accepted,DEFA-0005,M,,,2024-05-28 09:15,TG,=,1.43,
+138,,needs_review,DEFA-0005,M,,,2024-05-28 09:15,,,,fault: ambiguous_date
+139,,accepted,DEFA-0005,M,,,2024-05-28 09:15,CREA,=,187,
+140,,accepted,DEFA-0005,M,,,2024-05-28 09:15,EGFR,=,33,
+141,,accepted,DEFA-0005,M,,,2024-05-28 09:15,NA,=,140,converted from mEq/L
+142,,accepted,DEFA-0005,M,,,2024-05-28 09:15,K,=,5.3,
+143,,accepted,DEFA-0005,M,,,2024-05-28 09:15,CL,=,103,converted from mEq/L
+144,,accepted,DEFA-0005,M,,,2024-05-28 09:15,HCO3,=,23,
+145,,accepted,DEFA-0005,M,,67,2024-07-26,ALT,=,21,
+146,,needs_review,DEFA-0005,M,,67,2024-07-26,,,,fault: future_date
+147,,accepted,DEFA-0005,M,,67,2024-07-26,ALP,=,79,converted from IU/L
+148,,accepted,DEFA-0005,M,,67,2024-07-26,TBIL,=,14,converted from mg/dL
+149,,accepted,DEFA-0005,M,,67,2024-07-26,ALB,=,40,converted from g/dL
+150,,needs_review,DEFA-0005,M,,67,2024-07-26,,,,fault: undated copy of this test
+151,,needs_review,DEFA-0005,M,,67,2024-07-26,,,,fault: non_numeric
+152,,needs_review,DEFA-0005,M,,67,2024-07-26,,,,fault: extra_field
+153,,accepted,DEFA-0005,M,,67,2024-07-26,CHOL,=,5.5,converted from mg/dL
+154,,accepted,DEFA-0005,M,,67,2024-07-26,LDL,=,2.8,
+155,,accepted,DEFA-0005,M,,67,2024-07-26,HDL,=,1.26,
+156,,accepted,DEFA-0005,M,,67,2024-07-26,TG,=,0.87,
+157,,accepted,DEFA-0005,M,,68,2024-10-24,CHOL,=,4.9,
+158,,accepted,DEFA-0005,M,,68,2024-10-24,LDL,=,2.1,
+159,,accepted,DEFA-0005,M,,68,2024-10-24,HDL,=,1.45,converted from mg/dL
+160,,accepted,DEFA-0005,M,,68,2024-10-24,TG,=,0.87,
+161,,accepted,DEFA-0005,M,,68,2024-10-24,GLU_R,=,5.1,converted from mg/dL
+162,,accepted,DEFA-0005,M,,,2025-03-26 08:45,GLU_R,=,5.1,
+163,,accepted,DEFA-0005,M,,,2025-03-26 08:45,NA,=,139,
+164,,accepted,DEFA-0005,M,,,2025-03-26 08:45,K,=,5.1,converted from mEq/L
+165,,accepted,DEFA-0005,M,,,2025-03-26 08:45,CL,=,104,converted from mEq/L
+166,,accepted,DEFA-0005,M,,,2025-03-26 08:45,HCO3,=,24,
+167,,needs_review,DEFA-0005,M,,,2025-03-26 08:45,,,,fault: missing_field
+168,,needs_review,DEFA-0005,M,,,2025-03-26 08:45,,,,fault: undated copy of this test
+169,,needs_review,DEFA-0005,M,,,2025-03-26 08:45,,,,fault: missing_field
+170,,accepted,DEFA-0005,M,,,2025-03-26 08:45,TBIL,=,12,
+171,,accepted,DEFA-0005,M,,,2025-03-26 08:45,ALB,=,38,
+172,,needs_review,DEFA-0005,M,,,2025-03-26 08:45,,,,fault: undated copy of this test
+173,,accepted,DEFA-0005,M,,,2025-03-26 08:45,CREA,=,198,
+174,,accepted,DEFA-0005,M,,,2025-03-26 08:45,EGFR,=,29,
+175,,needs_review,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,,,,fault: non_numeric
+176,,needs_review,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,,,,fault: decimal_slip
+177,,needs_review,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,,,,fault: non_numeric
+178,,accepted,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,GLU_F,=,5.2,converted from mg/dL
+179,,accepted,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,HBA1C,=,38,converted from %
+180,,needs_review,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,,,,fault: missing_unit
+181,,accepted,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,K,=,5.1,
+182,,accepted,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,CL,=,102,converted from mEq/L
+183,,accepted,DEFA-0006,M,1968-12-11,55,2024-05-25 10:45,HCO3,=,26,converted from mEq/L
+184,,out_of_scope,,,,,,,,,out-of-scope test
+185,,out_of_scope,,,,,,,,,out-of-scope test
+186,,accepted,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,NA,=,141,
+187,,accepted,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,K,=,4.9,converted from mEq/L
+188,,accepted,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,CL,=,100,
+189,,accepted,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,HCO3,=,25,
+190,,accepted,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,UREA,=,10.5,converted from mg/dL
+191,,needs_review,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,,,,fault: missing_field
+192,,accepted,DEFA-0006,M,1968-12-11,55,2024-07-06 11:30,EGFR,=,45,
+193,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,UREA,=,10.0,
+194,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,CREA,=,180,converted from mg/dL
+195,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,EGFR,=,32,converted from mL/min/1.73m²
+196,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,NA,=,140,converted from mEq/L
+197,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,K,=,5.0,
+198,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,CL,=,100,
+199,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,HCO3,=,25,converted from mEq/L
+200,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,CHOL,=,5.7,converted from mg/dL
+201,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,LDL,=,3.1,
+202,,needs_review,DEFA-0006,M,1968-12-11,55,2024-10-19,,,,fault: missing_sex
+203,,accepted,DEFA-0006,M,1968-12-11,55,2024-10-19,TG,=,1.23,
+204,,accepted,DEFA-0006,M,1968-12-11,56,2025-05-01,NA,=,139,
+205,,accepted,DEFA-0006,M,1968-12-11,56,2025-05-01,K,=,5.3,
+206,,accepted,DEFA-0006,M,1968-12-11,56,2025-05-01,CL,=,97,
+207,,accepted,DEFA-0006,M,1968-12-11,56,2025-05-01,HCO3,=,25,
+208,,out_of_scope,,,,,,,,,out-of-scope test
+209,,accepted,DEFA-0006,M,1968-12-11,56,2025-11-13,UREA,=,9.9,
+210,,accepted,DEFA-0006,M,1968-12-11,56,2025-11-13,CREA,=,185,
+211,,accepted,DEFA-0006,M,1968-12-11,56,2025-11-13,EGFR,=,43,
+212,,accepted,DEFA-0006,M,1968-12-11,56,2025-11-13,GLU_R,=,6.1,
+213,,accepted,DEFA-0006,M,1968-12-11,56,2025-11-13,HBA1C,=,39,
+214,,accepted,DEFA-0006,M,1968-12-11,57,2026-05-18 11:30,CHOL,=,6.4,
+215,,accepted,DEFA-0006,M,1968-12-11,57,2026-05-18 11:30,LDL,=,2.4,converted from mg/dL
+216,,accepted,DEFA-0006,M,1968-12-11,57,2026-05-18 11:30,HDL,=,1.15,
+217,,accepted,DEFA-0006,M,1968-12-11,57,2026-05-18 11:30,TG,=,1.73,converted from mg/dL
+218,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,CHOL,=,5.4,converted from mg/dL
+219,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,LDL,=,3.7,
+220,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,HDL,=,1.37,converted from mg/dL
+221,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,TG,=,1.46,converted from mg/dL
+222,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,NA,=,142,
+223,,needs_review,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,,,,fault: extra_field
+224,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,CL,=,102,
+225,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,HCO3,=,24,
+226,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,ALT,=,24,converted from IU/L
+227,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,AST,=,21,converted from IU/L
+228,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,ALP,=,67,
+229,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,TBIL,=,10,
+230,,accepted,DEFA-0007,M,1973-08-15,51,2024-12-29 09:45,ALB,=,39,
+231,,needs_review,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,,,,fault: decimal_slip
+232,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,K,=,7.0,
+233,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,CL,=,101,
+234,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,HCO3,=,23,
+235,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,GLU_F,=,5.3,
+236,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,HBA1C,=,40,
+237,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,UREA,=,6.3,
+238,,accepted,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,CREA,=,88,
+239,,needs_review,DEFA-0007,M,1973-08-15,52,2025-08-19 08:00,,,,fault: typo
+240,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,ALT,=,24,
+241,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,AST,=,15,
+242,,needs_review,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,,,,fault: missing_unit
+243,,needs_review,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,,,,fault: missing_field
+244,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,ALB,=,35,
+245,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,GLU_R,=,7.1,
+246,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,CHOL,=,5.4,
+247,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,LDL,=,3.2,converted from mg/dL
+248,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,HDL,=,1.66,
+249,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,TG,=,1.30,converted from mg/dL
+250,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,NA,=,142,
+251,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,K,=,4.4,
+252,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,CL,=,100,
+253,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,HCO3,=,23,
+254,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,UREA,=,6.4,
+255,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,CREA,=,85,
+256,,accepted,DEFA-0007,M,1973-08-15,52,2025-11-22 09:15,EGFR,=,98,
+257,,needs_review,DEFA-0007,M,1973-08-15,52,2026-07-02 11:45,,,,fault: missing_field
+258,,needs_review,DEFA-0007,M,1973-08-15,52,2026-07-02 11:45,,,,fault: missing_field
+259,,accepted,DEFA-0008,F,,74,2024-11-13 07:15,ALT,=,28,
+260,,accepted,DEFA-0008,F,,74,2024-11-13 07:15,AST,=,26,
+261,,accepted,DEFA-0008,F,,74,2024-11-13 07:15,ALP,=,89,
+262,,accepted,DEFA-0008,F,,74,2024-11-13 07:15,TBIL,<,2,censored value
+263,,accepted,DEFA-0008,F,,74,2024-11-13 07:15,ALB,=,42,
+264,,out_of_scope,,,,,,,,,out-of-scope test
+265,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,GLU_R,=,6.0,converted from mg/dL
+266,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,CHOL,=,4.6,
+267,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,LDL,=,2.8,
+268,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,HDL,=,1.03,
+269,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,TG,=,1.25,
+270,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,UREA,=,4.9,
+271,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,CREA,=,65,converted from mg/dL
+272,,accepted,DEFA-0008,F,,75,2025-07-06 11:15,EGFR,=,99,
+273,,out_of_scope,,,,,,,,,out-of-scope test
+274,,out_of_scope,,,,,,,,,out-of-scope test

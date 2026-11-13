@@ -1,0 +1,19 @@
+# Only what the container build needs goes to it (D-101): never secrets, never local data.
+**/.env
+**/.env.*
+!**/.env.example
+demo-accounts.txt
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.pyc
+**/dist
+**/.pytest_cache
+**/tsconfig.tsbuildinfo
+.git
+.claude
+data
+evaluation
+temp-screenshot-img
+backend/tests
+frontend/src/test

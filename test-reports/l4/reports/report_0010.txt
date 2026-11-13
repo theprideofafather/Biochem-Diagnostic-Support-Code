@@ -1,0 +1,22 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 8884            POS       : A-24
+PAT ID    : DEFS-0002       SEX       : F
+DOB       : 22/11/1977      DATE      : 06/01/2026
+TIME      : 09:45
+------------------------------------------
+ITEM              RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+Urea              4.2     mmol/L
+CRE               0.78    mg/dL          L
+eGFR (CKD-EPI)    102     mL/min/1.73m2
+GPT               33      U/L
+SGOT (AST)        31      U/L
+Alk. Phosphatase  29      U/L
+Bilirubin total   0.3     mg/dL
+Albumin           41      g/L
+Total protein     68.0    g/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

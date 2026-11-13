@@ -1,0 +1,10 @@
+biomarker_code,rank,label,source
+XPERT,1,MTB not detected,"WHO Xpert MTB/RIF implementation manual (2014): MTB detected or not detected; rifampicin resistance detected, not detected or indeterminate"
+XPERT,2,"MTB detected, rifampicin resistance not detected","WHO Xpert MTB/RIF implementation manual (2014): MTB detected or not detected; rifampicin resistance detected, not detected or indeterminate"
+XPERT,3,"MTB detected, rifampicin resistance indeterminate","WHO Xpert MTB/RIF implementation manual (2014): MTB detected or not detected; rifampicin resistance detected, not detected or indeterminate"
+XPERT,4,"MTB detected, rifampicin resistance detected","WHO Xpert MTB/RIF implementation manual (2014): MTB detected or not detected; rifampicin resistance detected, not detected or indeterminate"
+AFB,1,Negative,"WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4"
+AFB,2,Scanty,"WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4"
+AFB,3,1+,"WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4"
+AFB,4,2+,"WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4"
+AFB,5,3+,"WHO/IUATLD smear grading (scanty 1-9 AFB per 100 fields, 1+ 10-99 per 100 fields, 2+ 1-10 per field, 3+ more than 10 per field); MSF Tuberculosis guidelines, Appendix 4"

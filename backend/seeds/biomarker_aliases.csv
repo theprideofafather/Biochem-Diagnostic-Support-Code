@@ -1,0 +1,177 @@
+alias,biomarker_code,measured_as
+ALT,ALT,standard
+SGPT,ALT,standard
+Alanine aminotransferase,ALT,standard
+Alanine transaminase,ALT,standard
+GPT,ALT,standard
+ALT (SGPT),ALT,standard
+SGPT (ALT),ALT,standard
+"SGPT (ALT), Serum",ALT,standard
+Alanine Aminotransferase (ALT / SGPT),ALT,standard
+Alanine aminotransferase (ALT),ALT,standard
+AST,AST,standard
+SGOT,AST,standard
+Aspartate aminotransferase,AST,standard
+Aspartate transaminase,AST,standard
+GOT,AST,standard
+AST (SGOT),AST,standard
+SGOT (AST),AST,standard
+"SGOT (AST), Serum",AST,standard
+Aspartate Aminotransferase (AST / SGOT),AST,standard
+Aspartate aminotransferase (AST),AST,standard
+ALP,ALP,standard
+Alkaline phosphatase,ALP,standard
+Alk. Phos,ALP,standard
+Alk Phos,ALP,standard
+Alk. Phosphatase,ALP,standard
+Alk. Phosphatase (ALP),ALP,standard
+ALP (Alkaline Phosphatase),ALP,standard
+Alkaline Phosphatase (ALP),ALP,standard
+"Alkaline Phosphatase, Serum",ALP,standard
+Total bilirubin,TBIL,standard
+Bilirubin total,TBIL,standard
+"Bilirubin, total",TBIL,standard
+Bilirubin (Total),TBIL,standard
+T. bilirubin,TBIL,standard
+T.Bil,TBIL,standard
+T-Bil,TBIL,standard
+Total Bil.,TBIL,standard
+BIL-T,TBIL,standard
+TBIL,TBIL,standard
+TBIL (Bilirubin Total),TBIL,standard
+Bilirubin,TBIL,standard
+Albumin,ALB,standard
+ALB,ALB,standard
+Serum albumin,ALB,standard
+"Albumin, Serum",ALB,standard
+Urea,UREA,standard
+Blood urea,UREA,standard
+Serum urea,UREA,standard
+BUN,UREA,urea_nitrogen
+BUN (Blood Urea Nitrogen),UREA,urea_nitrogen
+Urea nitrogen,UREA,urea_nitrogen
+Blood urea nitrogen,UREA,urea_nitrogen
+Creatinine,CREA,standard
+Serum creatinine,CREA,standard
+CREAT,CREA,standard
+Creat.,CREA,standard
+CREA,CREA,standard
+CRE,CREA,standard
+Cr,CREA,standard
+eGFR,EGFR,standard
+eGFR (CKD-EPI),EGFR,standard
+Sodium,NA,standard
+Sodium (Na+),NA,standard
+Serum sodium,NA,standard
+Na,NA,standard
+Na+,NA,standard
+Potassium,K,standard
+Potassium (K+),K,standard
+Serum potassium,K,standard
+K,K,standard
+K+,K,standard
+Chloride,CL,standard
+Chloride (Cl-),CL,standard
+Serum chloride,CL,standard
+Cl,CL,standard
+Cl-,CL,standard
+Bicarbonate,HCO3,standard
+Bicarbonate (HCO3-),HCO3,standard
+Bicarb,HCO3,standard
+HCO3,HCO3,standard
+HCO3-,HCO3,standard
+Total CO2,HCO3,standard
+TCO2,HCO3,standard
+Total cholesterol,CHOL,standard
+Total Cholesterol (TC),CHOL,standard
+Cholesterol,CHOL,standard
+"Cholesterol, total",CHOL,standard
+Serum cholesterol,CHOL,standard
+Total Chol,CHOL,standard
+T.Chol,CHOL,standard
+CHOL,CHOL,standard
+TC,CHOL,standard
+Cholesterol Serum,CHOL,standard
+LDL,LDL,standard
+LDL cholesterol,LDL,standard
+LDL Cholesterol (Calculated),LDL,standard
+LDL-C,LDL,standard
+LDL-Chol,LDL,standard
+"LDL Cholesterol, Serum",LDL,standard
+HDL,HDL,standard
+HDL cholesterol,HDL,standard
+HDL-C,HDL,standard
+HDL-Chol,HDL,standard
+"HDL Cholesterol, Serum",HDL,standard
+Triglycerides,TG,standard
+Triglycerides (TG),TG,standard
+Triglyceride,TG,standard
+Triacylglycerol,TG,standard
+TG,TG,standard
+TGL,TG,standard
+TRIG,TG,standard
+TRIGS,TG,standard
+"Triglycerides, Serum",TG,standard
+FBS,GLU_F,standard
+FPG,GLU_F,standard
+Fasting blood sugar,GLU_F,standard
+Fasting Blood Sugar (FBS),GLU_F,standard
+Fasting blood glucose,GLU_F,standard
+Fasting plasma glucose,GLU_F,standard
+Fasting Plasma Glucose (FPG),GLU_F,standard
+Fasting glucose,GLU_F,standard
+Glucose (fasting),GLU_F,standard
+GLU (F),GLU_F,standard
+Glucose Fasting,GLU_F,standard
+Glucose,GLU_R,standard
+GLU,GLU_R,standard
+GLU (R),GLU_R,standard
+RBS,GLU_R,standard
+Random blood sugar,GLU_R,standard
+Random Blood Sugar (RBS),GLU_R,standard
+Random glucose,GLU_R,standard
+Random plasma glucose,GLU_R,standard
+Random Plasma Glucose (RPG),GLU_R,standard
+RPG,GLU_R,standard
+Casual blood glucose,GLU_R,standard
+Blood glucose,GLU_R,standard
+HbA1c,HBA1C,standard
+HbA1c (NGSP),HBA1C,ngsp
+HbA1c (IFCC),HBA1C,ifcc
+HbA1c (Glycated Haemoglobin),HBA1C,standard
+A1c,HBA1C,standard
+Glycated haemoglobin,HBA1C,standard
+Glycated hemoglobin,HBA1C,standard
+Glycosylated haemoglobin,HBA1C,standard
+Glycosylated hemoglobin,HBA1C,standard
+CRP,CRP,standard
+C-reactive protein,CRP,standard
+C reactive protein,CRP,standard
+C-reactive protein (CRP),CRP,standard
+CRP (quantitative),CRP,standard
+Serum CRP,CRP,standard
+PCT,PCT,standard
+Procalcitonin,PCT,standard
+Procalcitonin (PCT),PCT,standard
+Serum procalcitonin,PCT,standard
+ADA (pleural fluid),ADA_PF,standard
+Pleural fluid ADA,ADA_PF,standard
+Pleural ADA,ADA_PF,standard
+Adenosine deaminase (pleural fluid),ADA_PF,standard
+Pleural fluid adenosine deaminase,ADA_PF,standard
+GeneXpert MTB/RIF,XPERT,standard
+GeneXpert,XPERT,standard
+Xpert MTB/RIF,XPERT,standard
+Xpert MTB RIF,XPERT,standard
+GeneXpert MTB RIF,XPERT,standard
+Xpert,XPERT,standard
+Gene Xpert,XPERT,standard
+Sputum AFB smear,AFB,standard
+Sputum AFB,AFB,standard
+AFB smear,AFB,standard
+Sputum for AFB,AFB,standard
+Sputum ZN,AFB,standard
+ZN stain,AFB,standard
+Ziehl-Neelsen,AFB,standard
+Acid fast bacilli,AFB,standard
+AFB,AFB,standard

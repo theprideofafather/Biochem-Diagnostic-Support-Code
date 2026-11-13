@@ -1,0 +1,26 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9461            POS       : A-33
+PAT ID    : DEFS-0001       SEX       : F
+AGE       : 53              DOB       : 04/12/1972
+DATE      : 28/09/2026
+------------------------------------------
+ITEM                          RESULT  UNIT    FLAG  REF.R
+------------------------------------------
+Alanine transaminase          27      U/L     H
+GOT                           <5      U/L     H
+Alk. Phosphatase (ALP)        52      U/L
+T-Bil                         11      µmol/L
+Serum albumin                 45      g/L
+BUN                           34      mg/dL
+Cr                            213     µmol/L  L
+eGFR (CKD-EPI)                38              H
+Fasting blood sugar           102     mg/dL
+Cholesterol, total            226     mg/dL
+LDL Cholesterol (Calculated)  3.0     mmol/L  H
+HDL                           1.75    mmol/L  L
+TRIGS                         1.40    mmol/L
+==========================================
+      * END OF ANALYSER PRINT-OUT *

@@ -1,0 +1,208 @@
+source_row,source_column,expected,patient_ref,sex,dob,age,collected_at,biomarker_code,comparator,value,note
+2,CHOL [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,LDL [mg/dL],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,HDL [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Triglycerides (TG) [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Alanine aminotransferase [U/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,SGOT [U/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,ALP [IU/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Bilirubin (Total) [µmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Serum albumin [g/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Na+ [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Serum potassium [mEq/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Chloride [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,HCO3 [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Random Blood Sugar (RBS) [mmol/L],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Blood urea nitrogen [mg/dL],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Creat. [mg/dL],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,eGFR [mL/min/1.73m2],out_of_scope,DEFB-0001,M,,,2024-03-13,,,,child patient
+2,Coronary risk ratio [Ratio],out_of_scope,,,,,,,,,out-of-scope test
+3,T.Chol [mmol/L],out_of_scope,DEFB-0001,M,,13,2024-05-08 11:45,,,,child patient
+3,LDL-C [mg/dL],out_of_scope,DEFB-0001,M,,13,2024-05-08 11:45,,,,child patient
+3,HDL-C [mg/dL],out_of_scope,DEFB-0001,M,,13,2024-05-08 11:45,,,,child patient
+3,Triglycerides [mmol/L],out_of_scope,DEFB-0001,M,,13,2024-05-08 11:45,,,,child patient
+3,Coronary risk ratio [Ratio],out_of_scope,,,,,,,,,out-of-scope test
+4,Fasting Blood Sugar (FBS) [mg/dL],accepted,DEFB-0002,M,,72,2024-08-30 08:45,GLU_F,=,5.3,converted from mg/dL
+4,HbA1c (Glycated Haemoglobin) [mmol/mol],accepted,DEFB-0002,M,,72,2024-08-30 08:45,HBA1C,=,34,
+4,SGPT (ALT) [U/L],accepted,DEFB-0002,M,,72,2024-08-30 08:45,ALT,=,32,
+4,Aspartate transaminase [U/L],accepted,DEFB-0002,M,,72,2024-08-30 08:45,AST,=,22,
+4,Alk Phos [IU/L],accepted,DEFB-0002,M,,72,2024-08-30 08:45,ALP,=,72,converted from IU/L
+4,Bilirubin [µmol/L],accepted,DEFB-0002,M,,72,2024-08-30 08:45,TBIL,=,5,
+4,ALB [g/L],accepted,DEFB-0002,M,,72,2024-08-30 08:45,ALB,=,46,
+5,Fasting blood sugar [mg/dL],accepted,DEFB-0002,M,,72,2024-12-18 08:15,GLU_F,=,5.4,converted from mg/dL
+5,A1c [%],accepted,DEFB-0002,M,,72,2024-12-18 08:15,HBA1C,=,39,converted from %
+6,NA [mEq/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,NA,=,139,converted from mEq/L
+6,K [mmol/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,K,=,6.7,
+6,Chloride [mEq/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,CL,=,103,converted from mEq/L
+6,Total CO2 [mmol/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,HCO3,=,26,
+6,FBS [mmol/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,GLU_F,=,5.7,
+6,Glycosylated haemoglobin [%],accepted,DEFB-0002,M,,73,2025-04-07 08:15,HBA1C,=,38,converted from %
+6,Alanine aminotransferase [U/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,ALT,=,31,
+6,AST (SGOT) [IU/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,AST,=,19,converted from IU/L
+6,Alk. Phosphatase [U/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,ALP,=,75,
+6,BIL-T [mg/dL],accepted,DEFB-0002,M,,73,2025-04-07 08:15,TBIL,=,5,converted from mg/dL
+6,Serum albumin [g/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,ALB,=,43,
+6,Urea [mg/dL],accepted,DEFB-0002,M,,73,2025-04-07 08:15,UREA,=,7.0,converted from mg/dL
+6,CREAT [µmol/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,CREA,=,87,
+6,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,DEFB-0002,M,,73,2025-04-07 08:15,EGFR,>,90,censored value
+6,Total Chol [mg/dL],accepted,DEFB-0002,M,,73,2025-04-07 08:15,CHOL,=,5.8,converted from mg/dL
+6,LDL-C [mmol/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,LDL,=,3.8,
+6,HDL-Chol [mmol/L],accepted,DEFB-0002,M,,73,2025-04-07 08:15,HDL,=,1.26,
+6,TRIGS [mmol/L],needs_review,DEFB-0002,M,,73,2025-04-07 08:15,,,,fault: decimal_slip
+7,FBS [mmol/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,GLU_F,=,8.8,
+7,HbA1c (Glycated Haemoglobin) [mmol/mol],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,HBA1C,=,51,
+7,HbA1c (NGSP) [%],duplicate,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,,,,same result in the other unit
+7,Urea [mmol/L],needs_review,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,,,,fault: decimal_slip
+7,Serum creatinine [µmol/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,CREA,=,87,
+7,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,EGFR,=,105,
+7,"Cholesterol, total [mg/dL]",accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,CHOL,=,4.3,converted from mg/dL
+7,LDL [mmol/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,LDL,=,3.0,
+7,HDL-C [mmol/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,HDL,=,1.29,
+7,TRIG [mmol/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,TG,=,1.61,
+7,GPT [U/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,ALT,=,16,
+7,Aspartate transaminase [U/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,AST,=,27,
+7,Alk. Phosphatase [IU/L],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,ALP,=,55,converted from IU/L
+7,Bilirubin (Total) [mg/dL],accepted,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,TBIL,<,2,"censored value, converted from mg/dL"
+7,Serm albumin [g/L],needs_review,DEFB-0003,F,1981-07-21,43,2025-03-23 07:00,,,,fault: typo
+8,Alanine aminotransferase [U/L],accepted,DEFB-0003,F,1981-07-21,44,2025-10-18,ALT,=,25,
+8,Aspartate transaminase [U/L],accepted,DEFB-0003,F,1981-07-21,44,2025-10-18,AST,=,21,
+8,ALP (Alkaline Phosphatase) [U/L],accepted,DEFB-0003,F,1981-07-21,44,2025-10-18,ALP,=,67,
+8,T. bilirubin [mg/dL],accepted,DEFB-0003,F,1981-07-21,44,2025-10-18,TBIL,=,10,converted from mg/dL
+8,Serum albumin [g/L],accepted,DEFB-0003,F,1981-07-21,44,2025-10-18,ALB,=,40,
+9,T.Chol [mg/dL],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,CHOL,=,4.8,converted from mg/dL
+9,LDL Cholesterol (Calculated) [mg/dL],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,LDL,=,3.2,converted from mg/dL
+9,HDL [mmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,HDL,=,1.34,
+9,Triglycerides [mmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,TG,=,2.17,
+9,Alanine transaminase [IU/L],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,ALT,=,20,converted from IU/L
+9,GOT [U/L],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,AST,=,28,
+9,Alk. Phosphatase [U/L],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,ALP,=,68,
+9,"Bilirubin, total [µmol/L]",needs_review,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,,,,fault: non_numeric
+9,Albumin [g/dL],accepted,DEFB-0003,F,1981-07-21,44,2026-02-01 11:30,ALB,=,41,converted from g/dL
+10,GLU (F) [mmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,GLU_F,=,8.5,
+10,Glycated hemoglobin [%],needs_review,DEFB-0003,F,1981-07-21,44,2026-04-11,,,,fault: non_numeric
+10,Total cholesterol [mmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,CHOL,=,4.8,
+10,LDL cholesterol [mmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,LDL,=,3.0,
+10,HDL-Chol [mmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,HDL,=,1.25,
+10,Triglycerides [mmol/L],needs_review,DEFB-0003,F,1981-07-21,44,2026-04-11,,,,fault: decimal_slip
+10,SGPT [IU/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,ALT,=,20,converted from IU/L
+10,Aspartate aminotransferase [U/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,AST,=,26,
+10,Alk. Phos [U/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,ALP,=,63,
+10,Total Bil. [µmol/L],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,TBIL,=,11,
+10,ALB [g/dL],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,ALB,=,41,converted from g/dL
+10,Urea [mg/dL],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,UREA,=,4.7,converted from mg/dL
+10,CRE [mg/dL],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,CREA,=,84,converted from mg/dL
+10,eGFR [mL/min/1.73m2],accepted,DEFB-0003,F,1981-07-21,44,2026-04-11,EGFR,>,90,censored value
+10,GGT [U/L],out_of_scope,,,,,,,,,out-of-scope test
+11,Serum cholesterol [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,CHOL,=,4.4,
+11,LDL [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,LDL,=,3.2,
+11,HDL-C [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,HDL,=,1.47,
+11,TRIG [mg/dL],accepted,DEFB-0004,M,,37,2024-07-06 11:30,TG,=,1.67,converted from mg/dL
+11,GLU [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,GLU_R,=,10.7,
+11,Glycosylated haemoglobin [mmol/mol],accepted,DEFB-0004,M,,37,2024-07-06 11:30,HBA1C,=,57,
+11,Blood urea [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,UREA,=,5.4,
+11,Creatinine [µmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,CREA,=,79,
+11,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,DEFB-0004,M,,37,2024-07-06 11:30,EGFR,=,106,
+11,Na [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,NA,=,139,
+11,K+ [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,K,=,4.3,
+11,Serum chloride [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,CL,=,102,
+11,TCO2 [mmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,HCO3,=,25,
+11,SGPT [U/L],needs_review,DEFB-0004,M,,37,2024-07-06 11:30,,,,fault: non_numeric
+11,Aspartate aminotransferase [U/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,AST,=,15,
+11,ALP [U/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,ALP,=,74,
+11,BIL-T [µmol/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,TBIL,=,10,
+11,Serum albumin [g/L],accepted,DEFB-0004,M,,37,2024-07-06 11:30,ALB,=,43,
+12,Serum urea [mg/dL],accepted,DEFB-0004,M,,37,2024-11-06 07:15,UREA,=,5.8,converted from mg/dL
+12,Cr [µmol/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,CREA,=,81,
+12,eGFR [mL/min/1.73m2],needs_review,DEFB-0004,M,,37,2024-11-06 07:15,,,,fault: decimal_slip
+12,GPT [U/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,ALT,=,20,
+12,GOT [U/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,AST,=,15,
+12,Alk. Phosphatase [IU/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,ALP,=,86,converted from IU/L
+12,TBIL [µmol/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,TBIL,=,8,
+12,Serum albumin [g/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,ALB,=,44,
+12,T.Chol [mmol/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,CHOL,=,4.5,
+12,LDL-Chol [mg/dL],accepted,DEFB-0004,M,,37,2024-11-06 07:15,LDL,=,3.4,converted from mg/dL
+12,HDL cholesterol [mmol/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,HDL,=,1.29,
+12,Triacylglycerol [mmol/L],accepted,DEFB-0004,M,,37,2024-11-06 07:15,TG,=,1.70,
+13,Blood urea [mmol/L],accepted,DEFB-0004,M,,38,2025-04-03 07:15,UREA,=,6.0,
+13,CREA [mg/dL],accepted,DEFB-0004,M,,38,2025-04-03 07:15,CREA,=,77,converted from mg/dL
+13,eGFR (CKD-EPI) [mL/min/1.73m²],accepted,DEFB-0004,M,,38,2025-04-03 07:15,EGFR,=,94,converted from mL/min/1.73m²
+13,"Cholesterol, total [mmol/L]",accepted,DEFB-0004,M,,38,2025-04-03 07:15,CHOL,=,4.5,
+13,LDL Cholesterol (Calculated) [mg/dL],accepted,DEFB-0004,M,,38,2025-04-03 07:15,LDL,=,3.9,converted from mg/dL
+13,HDL-Chol [mg/dL],accepted,DEFB-0004,M,,38,2025-04-03 07:15,HDL,=,1.19,converted from mg/dL
+13,TRIG [mmol/L],accepted,DEFB-0004,M,,38,2025-04-03 07:15,TG,=,1.25,
+13,Na+ [mmol/L],accepted,DEFB-0004,M,,38,2025-04-03 07:15,NA,=,139,
+13,Potassium (K+) [mmol/L],accepted,DEFB-0004,M,,38,2025-04-03 07:15,K,=,4.4,
+13,Chloride (Cl-) [mmol/L],accepted,DEFB-0004,M,,38,2025-04-03 07:15,CL,=,103,
+13,TCO2 [mmol/L],accepted,DEFB-0004,M,,38,2025-04-03 07:15,HCO3,=,26,
+14,,needs_review,DEFB-0004,M,,38,2025-09-19 09:00,,,,fault: extra_field
+14,,needs_review,DEFB-0004,M,,38,2025-09-19 09:00,,,,fault: extra_field
+14,,needs_review,DEFB-0004,M,,38,2025-09-19 09:00,,,,fault: extra_field
+14,,needs_review,DEFB-0004,M,,38,2025-09-19 09:00,,,,fault: extra_field
+14,,needs_review,DEFB-0004,M,,38,2025-09-19 09:00,,,,fault: extra_field
+14,,needs_review,DEFB-0004,M,,38,2025-09-19 09:00,,,,fault: extra_field
+14,,needs_review,,,,,,,,,fault: extra_field
+15,Blood urea [mmol/L],accepted,DEFB-0004,M,,39,2026-03-14,UREA,=,5.1,
+15,CRE [µmol/L],accepted,DEFB-0004,M,,39,2026-03-14,CREA,=,63,
+15,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,DEFB-0004,M,,39,2026-03-14,EGFR,>,90,censored value
+15,NA [mEq/L],accepted,DEFB-0004,M,,39,2026-03-14,NA,=,138,converted from mEq/L
+15,K [mmol/L],accepted,DEFB-0004,M,,39,2026-03-14,K,=,4.8,
+15,Cl- [mmol/L],accepted,DEFB-0004,M,,39,2026-03-14,CL,=,101,
+15,Total CO2 [mEq/L],accepted,DEFB-0004,M,,39,2026-03-14,HCO3,=,27,converted from mEq/L
+15,Fasting Blood Sugar (FBS) [mg/dL],accepted,DEFB-0004,M,,39,2026-03-14,GLU_F,=,8.8,converted from mg/dL
+15,CHOL [mmol/L],accepted,DEFB-0004,M,,39,2026-03-14,CHOL,=,5.0,
+15,LDL-Chol [mmol/L],accepted,DEFB-0004,M,,39,2026-03-14,LDL,=,3.6,
+15,HDL choleserol [mmol/L],needs_review,DEFB-0004,M,,39,2026-03-14,,,,fault: typo
+15,Triglycerides [mmol/L],accepted,DEFB-0004,M,,39,2026-03-14,TG,=,1.53,
+16,Cholesterol [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,CHOL,=,4.5,
+16,LDL [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,LDL,=,4.7,
+16,HDL cholesterol [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,HDL,=,1.21,
+16,Triglyceride [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,TG,=,1.37,
+16,Sodium [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,NA,=,140,
+16,K [mEq/L],accepted,DEFB-0004,M,,39,2026-07-09,K,=,4.7,converted from mEq/L
+16,Chloride (Cl-) [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,CL,=,102,
+16,Bicarbonate [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,HCO3,=,26,
+16,Urea nitrogen [mg/dL],accepted,DEFB-0004,M,,39,2026-07-09,UREA,=,5.7,converted from mg/dL
+16,CREAT [µmol/L],accepted,DEFB-0004,M,,39,2026-07-09,CREA,=,53,
+16,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,DEFB-0004,M,,39,2026-07-09,EGFR,=,87,
+16,Random glucose [mmol/L],accepted,DEFB-0004,M,,39,2026-07-09,GLU_R,=,11.6,
+16,Direct bilirubin [µmol/L],out_of_scope,,,,,,,,,out-of-scope test
+17,Na [mmol/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,NA,=,138,
+17,Potassium [mEq/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,K,=,4.5,converted from mEq/L
+17,Chloride [mmol/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,CL,=,102,
+17,Bicarb [mEq/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,HCO3,=,23,converted from mEq/L
+17,Blood urea [mmol/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,UREA,=,5.6,
+17,CREA [µmol/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,CREA,=,83,
+17,eGFR [mL/min/1.73m²],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,EGFR,>,90,"censored value, converted from mL/min/1.73m²"
+17,Fasting blood glucose [mmol/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,GLU_F,=,4.5,
+17,Glycosylated haemoglobin [mmol/mol],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,HBA1C,=,33,
+17,GPT [U/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,ALT,=,17,
+17,SGOT [U/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,AST,=,21,
+17,Alkaline phosphatase [U/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,ALP,=,68,
+17,Bilirubin (Total) [µmol/L],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,TBIL,=,10,
+17,Albumin [g/dL],accepted,DEFB-0005,M,1983-10-13,40,2024-03-20,ALB,=,41,converted from g/dL
+18,Sodium (Na+) [mEq/L],accepted,DEFB-0006,F,,33,2024-12-17,NA,=,139,converted from mEq/L
+18,K+ [mmol/L],accepted,DEFB-0006,F,,33,2024-12-17,K,=,4.6,
+18,Serum chloride [mEq/L],accepted,DEFB-0006,F,,33,2024-12-17,CL,=,104,converted from mEq/L
+18,Total CO2 [mmol/L],accepted,DEFB-0006,F,,33,2024-12-17,HCO3,=,23,
+18,CHOL [mmol/L],accepted,DEFB-0006,F,,33,2024-12-17,CHOL,=,4.3,
+18,LDL cholesterol [mmol/L],accepted,DEFB-0006,F,,33,2024-12-17,LDL,=,2.6,
+18,HDL cholesterol [mmol/L],accepted,DEFB-0006,F,,33,2024-12-17,HDL,=,1.24,
+18,TGL [mmol/L],accepted,DEFB-0006,F,,33,2024-12-17,TG,=,1.62,
+19,Urea [mmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,UREA,=,4.0,
+19,Cr [µmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,CREA,=,77,
+19,eGFR (CKD-EPI) [mL/min/1.73m2],accepted,DEFB-0006,F,,33,2025-06-06 07:30,EGFR,>,90,censored value
+19,Total cholesterol [mmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,CHOL,=,4.8,
+19,LDL cholesterol [mmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,LDL,=,2.9,
+19,HDL-Chol [mg/dL],accepted,DEFB-0006,F,,33,2025-06-06 07:30,HDL,=,1.29,converted from mg/dL
+19,TGL [mmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,TG,=,1.52,
+19,Sodium (Na+) [mmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,NA,=,139,
+19,K+ [mEq/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,K,=,4.2,converted from mEq/L
+19,Chloride [mEq/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,CL,=,103,converted from mEq/L
+19,HCO3 [mEq/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,HCO3,=,23,converted from mEq/L
+19,SGPT [U/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,ALT,=,87,
+19,GOT [U/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,AST,=,58,
+19,Alk. Pos [U/L],needs_review,DEFB-0006,F,,33,2025-06-06 07:30,,,,fault: typo
+19,Total bilirubin [µmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,TBIL,=,9,
+19,Albumin [g/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,ALB,=,44,
+19,Random glucose [mmol/L],accepted,DEFB-0006,F,,33,2025-06-06 07:30,GLU_R,=,5.8,
+19,HbA1c [%],accepted,DEFB-0006,F,,33,2025-06-06 07:30,HBA1C,=,33,converted from %

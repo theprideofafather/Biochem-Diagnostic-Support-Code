@@ -1,0 +1,18 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 3128            POS       : A-27
+PAT ID    : DEFS-0002       SEX       : F
+DOB       : 22/11/1977      DATE      : 21/07/2024
+------------------------------------------
+ITEM                 RESULT  UNIT    FLAG  REF.R
+------------------------------------------
+Total cholesterol    5.3     mmol/L
+LDL cholesterol      98      mg/dL   H
+HDL-C                1.40    mmol/L
+Triglycerides        1.64    mmol/L
+Anion gap            15.0    mmol/L
+Coronary risk ratio  3.2     Ratio
+==========================================
+      * END OF ANALYSER PRINT-OUT *

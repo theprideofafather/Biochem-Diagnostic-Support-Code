@@ -1,0 +1,26 @@
+==========================================
+       MINDRAY BS-240 AUTO ANALYSER
+          BIOCHEMISTRY DEPT SLIP
+==========================================
+SAMPLE ID : 9709            POS       : A-31
+PAT ID    : DEFS-0001       SEX       : F
+AGE       : 53              DOB       : 04/12/1972
+DATE      : 16/04/2026      TIME      : 08:00
+------------------------------------------
+ITEM                    RESULT  UNIT           FLAG  REF.R
+------------------------------------------
+SGPT                    32      U/L
+Aspartate transaminase  25      IU/L           L
+Alk Phos                70      U/L
+Bilirubin, total        12      µmol/L
+Serum albumin           43      g/L
+Sodium (Na+)            139     mmol/L         H
+Serum potassium         5.5     mmol/L         L
+Chloride (Cl-)          100     mmol/L
+HCO3                    230000  mmol/L
+Urea                    12.5    mmol/L
+CREA                    220     µmol/L         H
+eGFR                    45      mL/min/1.73m2  H
+Glucose                 5.5     mmol/L         H
+==========================================
+      * END OF ANALYSER PRINT-OUT *
