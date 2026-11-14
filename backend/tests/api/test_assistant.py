@@ -60,6 +60,20 @@ def test_without_a_key_the_assistant_says_it_is_not_set_up_and_sends_nothing(cli
     assert db.scalar(select(func.count()).select_from(AiConversation)) == 0
 
 
+def test_the_instructions_keep_the_proposals_limits_and_set_the_layout():
+    """An edit to the instructions must not drop a safety rule (D-144); the layout rules are D-161."""
+    for limit in ("Use only the data given", "Never invent results, symptoms or history",
+                  "Never recommend a treatment, drug, dose or procedure",
+                  "treatment decisions belong to the clinician", "not a diagnosis"):
+        assert limit in SYSTEM_INSTRUCTION
+    for label in ("**Supporting results:**", "**Results against:**", "**To confirm or rule out:**"):
+        assert label in SYSTEM_INSTRUCTION
+    assert "blank line before and after every bold line" in SYSTEM_INSTRUCTION  # else the panel joins them
+    assert "never as LaTeX" in SYSTEM_INSTRUCTION
+    rules = [line.split(".", 1)[0] for line in SYSTEM_INSTRUCTION.splitlines() if line[:1].isdigit()]
+    assert rules == [str(n) for n in range(1, 10)]  # rules 1 to 7 keep their numbers
+
+
 def test_starting_sends_the_patient_without_identifiers_and_keeps_the_answer(client, as_lab, patient_id, fake):
     response = _start(client, as_lab, patient_id)
 
