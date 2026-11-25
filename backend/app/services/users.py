@@ -60,12 +60,14 @@ def password_matches(user: User, password: str) -> bool:
 
 
 def authenticate(session: Session, email: str, password: str) -> User | None:
-    """The active user with this email and password, or None. Unknown email, wrong password and
-    deactivated account all give None, so the caller shows one message for all three."""
+    """The user with this email and password, or None. Unknown email and wrong password both give
+    None, so the caller shows one message for both. A deactivated user with the right password is
+    returned, and the caller tells them the account is deactivated (D-162): only someone who knows
+    the password learns that."""
     user = find_user(session, email)
     if user is None:
         _hasher.verify(password, _NOBODY_HASH)
         return None
-    if not password_matches(user, password) or not user.is_active:
+    if not password_matches(user, password):
         return None
     return user

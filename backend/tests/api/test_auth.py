@@ -41,13 +41,18 @@ def test_a_wrong_email_or_password_gets_one_message(client, users, credentials):
     assert (response.status_code, response.json()) == (401, FAILED)
 
 
-def test_a_deactivated_user_gets_the_same_message(client, users, db):
+def test_a_deactivated_user_is_told_only_after_the_right_password(client, users, db):
+    # D-162: a wrong password still gets the one message, so a stranger learns nothing.
     users[Role.CLINICIAN].is_active = False
     db.flush()
 
-    response = client.post("/api/v1/auth/login", json={"email": "clinician@example.org", "password": PASSWORD})
+    wrong = client.post("/api/v1/auth/login", json={"email": "clinician@example.org", "password": "the wrong password"})
+    right = client.post("/api/v1/auth/login", json={"email": "clinician@example.org", "password": PASSWORD})
 
-    assert (response.status_code, response.json()) == (401, FAILED)
+    assert (wrong.status_code, wrong.json()) == (401, FAILED)
+    assert (right.status_code, right.json()) == (403, {"error": {
+        "code": "account_deactivated", "message": "This account has been deactivated. Contact your administrator."}})
+    assert "access_token" not in right.json()
 
 
 def test_deactivating_a_user_ends_their_session_at_once(client, login, users, db):

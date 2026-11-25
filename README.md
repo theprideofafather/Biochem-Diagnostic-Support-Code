@@ -32,13 +32,15 @@ All data in this zip is invented. No real patient appears anywhere.
 | `test-reports/` | The invented reports used in the demonstration. See **`TEST_REPORTS.md`** |
 | `Dockerfile`, `docker-compose.yml`, `.env.example` | Running the database locally, and building the hosted copy |
 
-## Test results (13 November 2026)
+## Test results
 
 | Suite | Result |
 |---|---|
-| Backend, pytest | **918 passed**, 0 failed |
-| Frontend, Vitest | **105 passed**, 0 failed |
-| Frontend production build | Succeeds |
+| Backend, pytest (24 November 2026) | **919 passed**, 0 failed |
+| Frontend, Vitest (14 November 2026) | **105 passed**, 0 failed |
+| Frontend production build (24 November 2026) | Succeeds |
+
+Since the Vitest run, the only frontend change is one comment in `LoginPage.tsx`.
 
 These were run on this zip's own contents. The tests of the evaluation scripts are not included
 here (they need the evaluation data, which is not core code). Two tests read a small invented file

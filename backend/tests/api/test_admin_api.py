@@ -59,7 +59,7 @@ def test_a_deactivated_user_can_no_longer_sign_in(client, as_admin, users):
 
     assert response.json()["is_active"] is False
     login = client.post("/api/v1/auth/login", json={"email": "clinician@example.org", "password": PASSWORD})
-    assert login.status_code == 401
+    assert (login.status_code, login.json()["error"]["code"]) == (403, "account_deactivated")  # D-162
 
 
 def test_a_password_reset_works_and_the_audit_log_never_holds_it(client, as_admin, users, db):

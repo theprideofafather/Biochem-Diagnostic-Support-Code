@@ -1,5 +1,6 @@
-"""Signing in (FR-SEC-1, FR-SEC-2). One message for every failed login (WIREFRAMES §1), and a limit
-on failed logins for one email (D-083)."""
+"""Signing in (FR-SEC-1, FR-SEC-2). One message for a wrong email or password (WIREFRAMES §1), a
+deactivated account told so once the password is right (D-162), and a limit on failed logins for
+one email (D-083)."""
 
 import logging
 
@@ -37,6 +38,11 @@ def login(body: LoginRequest, session: SessionDep, settings: SettingsDep) -> Tok
         session.commit()
         log.warning("Failed sign-in for %r", email)  # the password is never logged
         raise ApiError(401, "login_failed", "Email or password is incorrect.")
+    if not user.is_active:
+        # The password was right, so only the account's owner sees this (D-162).
+        log.warning("Sign-in refused for %r: account deactivated", email)
+        raise ApiError(403, "account_deactivated",
+                       "This account has been deactivated. Contact your administrator.")
     login_limit.clear(session, email)
     token, expires = tokens.issue(user.id, settings)
     audit.record(session, user, "login", "users", user.id)

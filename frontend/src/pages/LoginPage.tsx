@@ -1,5 +1,6 @@
 // The sign-in screen (WIREFRAMES §1). One message for a wrong email or password, so the form
-// can't be used to find out which emails have accounts.
+// can't be used to find out which emails have accounts; the API's own message is shown, so a
+// deactivated account is told so after the right password (D-162).
 
 import { useState, type FormEvent } from "react";
 import { Navigate } from "react-router";
