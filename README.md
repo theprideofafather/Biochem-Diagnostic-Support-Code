@@ -1,7 +1,7 @@
 # Intelligent Diagnostic Support System for Biochemical Laboratory Reports
 
 Final year project, Department of Computer Science, LAUTECH.
-Student: Adebiyi Emmanuel Moyinoluwa (Matric No. 2022001581). Supervisor: Prof. W. O. Ismaila.
+Student: Adebiyi Emmanuel Moyinoluwa. Supervisor: Prof. W. O. Ismaila.
 
 A web application that reads biochemical laboratory reports (CSV, text-based PDF and plain
 text), checks every result against the reference range for the patient's sex and age, flags
