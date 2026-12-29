@@ -272,6 +272,15 @@ def test_extra_rows_on_nigerian_forms_are_out_of_scope(ref, test):
     assert set_aside(raw(test, "1.0", "mmol/L"), ref).kind is SetAsideKind.OUT_OF_SCOPE
 
 
+def test_blood_count_and_malaria_rows_are_out_of_scope(ref):
+    # As labelled on a primary health centre's form, with common short forms (D-164).
+    for name in ("Hb in Adult women", "PCV in Adult women", "WBC in Adult", "Neutrophils", "Lymphocyte", "Monocyte",
+                 "Eosinophils", "Malaria Parasite", "HGB", "Platelet Count", "MP"):
+        assert set_aside(raw(name, "13.0", "g/dL"), ref).kind is SetAsideKind.OUT_OF_SCOPE, name
+    # HbA1c is in scope: names match whole, so "Hb" does not catch it.
+    assert accepted(raw("HbA1c", "6.5", "%"), ref).biomarker_code == "HBA1C"
+
+
 def test_na_in_the_result_column_is_not_a_value(ref):
     # "NA" is sodium in the test column but "not available" in the result column.
     assert "not a number" in set_aside(raw("Sodium", "NA", "mmol/L"), ref).reason
